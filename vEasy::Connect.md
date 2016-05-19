@@ -7,6 +7,8 @@
 
 * [new()](#new)
 * [DESTROY()](#destroy)
+* [getDatacenters()](#getdatacenters)
+* [getClusters()](#getclusters)
 * [getServiceContent()](#getservicecontent)
 * [getConnectionObject()](#getconnectionobject)
 * [checkIfConnectedToVcenter()](#checkifconnectedtovcenter)
@@ -53,6 +55,44 @@ Constructor for [vEasy::Connect](https://github.com/emergy/vEasy/wiki/vEasy::Con
 | Type | Description | Value |
 | :--- | :--- | :--- |
 | [vEasy::Connect](https://github.com/emergy/vEasy/wiki/vEasy::Connect) | Success: Returns [vEasy::Connect](https://github.com/emergy/vEasy/wiki/vEasy::Connect) object. | ref |
+| int | Failure | 0 |
+
+_________________________
+
+###getDatacenters()
+
+Constructor for [vEasy::Connect](https://github.com/emergy/vEasy/wiki/vEasy::Connect) object.
+
+######Paremeters
+
+| Type | Description | Mandatory |
+| :--- | :--- | :--- |
+| string | Package name, Automatically set. | Yes |
+
+######Return Values
+
+| Type | Description | Value |
+| :--- | :--- | :--- |
+| [vEasy::Datacenter](https://github.com/emergy/vEasy/wiki/vEasy::Datacenter) | Success: Returns [vEasy::Datacenter](https://github.com/emergy/vEasy/wiki/vEasy::Datacenter) object. | ref |
+| int | Failure | 0 |
+
+_________________________
+
+###getClusters()
+
+Constructor for [vEasy::Connect](https://github.com/emergy/vEasy/wiki/vEasy::Connect) object.
+
+######Paremeters
+
+| Type | Description | Mandatory |
+| :--- | :--- | :--- |
+| string | Package name, Automatically set. | Yes |
+
+######Return Values
+
+| Type | Description | Value |
+| :--- | :--- | :--- |
+| [vEasy::Cluster](https://github.com/emergy/vEasy/wiki/vEasy::Cluster) | Success: Returns [vEasy::Cluster](https://github.com/emergy/vEasy/wiki/vEasy::Cluster) object. | ref |
 | int | Failure | 0 |
 
 _________________________
