@@ -4,11 +4,11 @@ Representation of a single VMware vSphere Folder.
 
 ######Extends:
 
-* [vEasy::Entity](https://github.com/aaremiz/vEasy/wiki/vEasy::Entity)
+* [vEasy::Entity](https://github.com/emergy/vEasy/wiki/vEasy::Entity)
 
 ######Extended by:
 
-* [vEasy::DatastoreCluster](https://github.com/aaremiz/vEasy/wiki/vEasy::DatastoreCluster)
+* [vEasy::DatastoreCluster](https://github.com/emergy/vEasy/wiki/vEasy::DatastoreCluster)
 
 #####Functions
 
@@ -31,14 +31,14 @@ _________
 
 ###new()
 
-Constructor for [vEasy::Folder](https://github.com/aaremiz/vEasy/wiki/vEasy::Folder) object.
+Constructor for [vEasy::Folder](https://github.com/emergy/vEasy/wiki/vEasy::Folder) object.
 
 ######Paremeters
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
 | string | Package name, Automatically set. | Yes |
-| [vEasy::Connect](https://github.com/aaremiz/vEasy/wiki/vEasy::Connect) | [vEasy::Connect](https://github.com/aaremiz/vEasy/wiki/vEasy::Connect) object | Yes |
+| [vEasy::Connect](https://github.com/emergy/vEasy/wiki/vEasy::Connect) | [vEasy::Connect](https://github.com/emergy/vEasy/wiki/vEasy::Connect) object | Yes |
 | ManagedObjectReference, view to a Folder or the name of the Entity. | Entity identification info | Yes |
 | string | Entity type, this is needed for inheritance only. | No |
 
@@ -46,20 +46,20 @@ Constructor for [vEasy::Folder](https://github.com/aaremiz/vEasy/wiki/vEasy::Fol
 
 | Type | Description | Value |
 | :--- | :--- | :--- |
-| [vEasy::Folder](https://github.com/aaremiz/vEasy/wiki/vEasy::Folder) | Successfully created object. | ref |
+| [vEasy::Folder](https://github.com/emergy/vEasy/wiki/vEasy::Folder) | Successfully created object. | ref |
 | boolean | Failure | false |
 
 _________________________
 
 ###DESTROY()
 
-Destructor for [vEasy::Folder](https://github.com/aaremiz/vEasy/wiki/vEasy::Folder) object.
+Destructor for [vEasy::Folder](https://github.com/emergy/vEasy/wiki/vEasy::Folder) object.
 
 ######Paremeters
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::Folder](https://github.com/aaremiz/vEasy/wiki/vEasy::Folder) to make the function call. | Yes |
+| self | Reference to the [vEasy::Folder](https://github.com/emergy/vEasy/wiki/vEasy::Folder) to make the function call. | Yes |
 
 ######Return Values
 
@@ -76,13 +76,13 @@ Returns array reference that contains vEasy objects to the child entities of the
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::Folder](https://github.com/aaremiz/vEasy/wiki/vEasy::Folder) to make the fuction call. | Yes |
+| self | Reference to the [vEasy::Folder](https://github.com/emergy/vEasy/wiki/vEasy::Folder) to make the fuction call. | Yes |
 
 ######Return Values
 
 | Type | Description | Value |
 | :--- | :--- | :--- |
-| [vEasy::Entity](https://github.com/aaremiz/vEasy/wiki/vEasy::Entity)[] | Array reference | ref |
+| [vEasy::Entity](https://github.com/emergy/vEasy/wiki/vEasy::Entity)[] | Array reference | ref |
 
 _________________________
 
@@ -94,7 +94,7 @@ Returns valid child entity types that can be created into this folder.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::Folder](https://github.com/aaremiz/vEasy/wiki/vEasy::Folder) to make the fuction call. | Yes |
+| self | Reference to the [vEasy::Folder](https://github.com/emergy/vEasy/wiki/vEasy::Folder) to make the fuction call. | Yes |
 
 ######Return Values
 
@@ -113,14 +113,14 @@ Checks if this folder has child entity with particular name.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::Folder](https://github.com/aaremiz/vEasy/wiki/vEasy::Folder) to make the fuction call. | Yes |
+| self | Reference to the [vEasy::Folder](https://github.com/emergy/vEasy/wiki/vEasy::Folder) to make the fuction call. | Yes |
 | string | Name of the child entity | Yes |
 
 ######Return Values
 
 | Type | Description | Value |
 | :--- | :--- | :--- |
-| [vEasy::Entity](https://github.com/aaremiz/vEasy/wiki/vEasy::Entity) | [vEasy::Entity](https://github.com/aaremiz/vEasy/wiki/vEasy::Entity) object | ref |
+| [vEasy::Entity](https://github.com/emergy/vEasy/wiki/vEasy::Entity) | [vEasy::Entity](https://github.com/emergy/vEasy/wiki/vEasy::Entity) object | ref |
 | int | Not found | 0 |
 
 _________________________
@@ -133,7 +133,7 @@ Checks if some entity type can be placed in to this folder.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::Folder](https://github.com/aaremiz/vEasy/wiki/vEasy::Folder) to make the fuction call. | Yes |
+| self | Reference to the [vEasy::Folder](https://github.com/emergy/vEasy/wiki/vEasy::Folder) to make the fuction call. | Yes |
 | type | Entity type | Yes |
 
 ######Return Values
@@ -153,16 +153,16 @@ Creates a new virtual machine into this folder.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::Folder](https://github.com/aaremiz/vEasy/wiki/vEasy::Folder) to make the fuction call. | Yes |
+| self | Reference to the [vEasy::Folder](https://github.com/emergy/vEasy/wiki/vEasy::Folder) to make the fuction call. | Yes |
 | string | Name of the new VM | Yes |
-| [vEasy::ResourcePool](https://github.com/aaremiz/vEasy/wiki/vEasy::ResourcePool) | [vEasy::ResourcePool](https://github.com/aaremiz/vEasy/wiki/vEasy::ResourcePool) object | Yes |
-| [vEasy::Datastore](https://github.com/aaremiz/vEasy/wiki/vEasy::Datastore) | [vEasy::Datastore](https://github.com/aaremiz/vEasy/wiki/vEasy::Datastore) object | Yes |
+| [vEasy::ResourcePool](https://github.com/emergy/vEasy/wiki/vEasy::ResourcePool) | [vEasy::ResourcePool](https://github.com/emergy/vEasy/wiki/vEasy::ResourcePool) object | Yes |
+| [vEasy::Datastore](https://github.com/emergy/vEasy/wiki/vEasy::Datastore) | [vEasy::Datastore](https://github.com/emergy/vEasy/wiki/vEasy::Datastore) object | Yes |
 
 ######Return Values
 
 | Type | Description | Value |
 | :--- | :--- | :--- |
-| [vEasy::VirtualMachine](https://github.com/aaremiz/vEasy/wiki/vEasy::VirtualMachine) | [vEasy::VirtualMachine](https://github.com/aaremiz/vEasy/wiki/vEasy::VirtualMachine) object |  |
+| [vEasy::VirtualMachine](https://github.com/emergy/vEasy/wiki/vEasy::VirtualMachine) | [vEasy::VirtualMachine](https://github.com/emergy/vEasy/wiki/vEasy::VirtualMachine) object |  |
 | boolean | Failure | false |
 
 _________________________
@@ -175,14 +175,14 @@ Creates a new datacenter into this folder.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::Folder](https://github.com/aaremiz/vEasy/wiki/vEasy::Folder) to make the fuction call. | Yes |
+| self | Reference to the [vEasy::Folder](https://github.com/emergy/vEasy/wiki/vEasy::Folder) to make the fuction call. | Yes |
 | string | Name of the new DC | Yes |
 
 ######Return Values
 
 | Type | Description | Value |
 | :--- | :--- | :--- |
-| [vEasy::Datacenter](https://github.com/aaremiz/vEasy/wiki/vEasy::Datacenter) | [vEasy::Datacenter](https://github.com/aaremiz/vEasy/wiki/vEasy::Datacenter) object |  |
+| [vEasy::Datacenter](https://github.com/emergy/vEasy/wiki/vEasy::Datacenter) | [vEasy::Datacenter](https://github.com/emergy/vEasy/wiki/vEasy::Datacenter) object |  |
 | boolean | Failure | false |
 
 _________________________
@@ -195,14 +195,14 @@ Creates a new sub folder into this folder.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::Folder](https://github.com/aaremiz/vEasy/wiki/vEasy::Folder) to make the fuction call. | Yes |
+| self | Reference to the [vEasy::Folder](https://github.com/emergy/vEasy/wiki/vEasy::Folder) to make the fuction call. | Yes |
 | string | Name of the new sub folder | Yes |
 
 ######Return Values
 
 | Type | Description | Value |
 | :--- | :--- | :--- |
-| [vEasy::Folder](https://github.com/aaremiz/vEasy/wiki/vEasy::Folder) | [vEasy::Folder](https://github.com/aaremiz/vEasy/wiki/vEasy::Folder) object |  |
+| [vEasy::Folder](https://github.com/emergy/vEasy/wiki/vEasy::Folder) | [vEasy::Folder](https://github.com/emergy/vEasy/wiki/vEasy::Folder) object |  |
 | boolean | Failure | false |
 
 _________________________
@@ -215,14 +215,14 @@ Creates a new cluster into this folder.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::Folder](https://github.com/aaremiz/vEasy/wiki/vEasy::Folder) to make the fuction call. | Yes |
+| self | Reference to the [vEasy::Folder](https://github.com/emergy/vEasy/wiki/vEasy::Folder) to make the fuction call. | Yes |
 | string | Name of the new cluster | Yes |
 
 ######Return Values
 
 | Type | Description | Value |
 | :--- | :--- | :--- |
-| [vEasy::Cluster](https://github.com/aaremiz/vEasy/wiki/vEasy::Cluster) | [vEasy::Cluster](https://github.com/aaremiz/vEasy/wiki/vEasy::Cluster) object |  |
+| [vEasy::Cluster](https://github.com/emergy/vEasy/wiki/vEasy::Cluster) | [vEasy::Cluster](https://github.com/emergy/vEasy/wiki/vEasy::Cluster) object |  |
 | boolean | Failure | false |
 
 _________________________
@@ -235,7 +235,7 @@ Adds new hostsystem into this folder.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::Folder](https://github.com/aaremiz/vEasy/wiki/vEasy::Folder) to make the fuction call. | Yes |
+| self | Reference to the [vEasy::Folder](https://github.com/emergy/vEasy/wiki/vEasy::Folder) to make the fuction call. | Yes |
 | sting | FQDN/IP of the HostSystem | Yes |
 | string | Username | Yes |
 | sting | Password | Yes |
@@ -244,7 +244,7 @@ Adds new hostsystem into this folder.
 
 | Type | Description | Value |
 | :--- | :--- | :--- |
-| [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) | Success: [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) object. | ref |
+| [vEasy::Task](https://github.com/emergy/vEasy/wiki/vEasy::Task) | Success: [vEasy::Task](https://github.com/emergy/vEasy/wiki/vEasy::Task) object. | ref |
 | boolean | Failure | false |
 
 _________________________
@@ -257,14 +257,14 @@ Creates a new datastore cluster into the folder.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::Folder](https://github.com/aaremiz/vEasy/wiki/vEasy::Folder) to make the function call. | Yes |
+| ref | Reference to the [vEasy::Folder](https://github.com/emergy/vEasy/wiki/vEasy::Folder) to make the function call. | Yes |
 | string | Name | Yes |
 
 ######Return Values
 
 | Type | Description | Value |
 | :--- | :--- | :--- |
-| [vEasy::DatastoreCluster](https://github.com/aaremiz/vEasy/wiki/vEasy::DatastoreCluster) | [vEasy::DatastoreCluster](https://github.com/aaremiz/vEasy/wiki/vEasy::DatastoreCluster) object |  |
+| [vEasy::DatastoreCluster](https://github.com/emergy/vEasy/wiki/vEasy::DatastoreCluster) | [vEasy::DatastoreCluster](https://github.com/emergy/vEasy/wiki/vEasy::DatastoreCluster) object |  |
 | boolean | Failure | false |
 
 _________________________
@@ -277,14 +277,14 @@ Creates a new DistributedVirtualSwitch into the folder.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::Folder](https://github.com/aaremiz/vEasy/wiki/vEasy::Folder) to make the function call. | Yes |
+| ref | Reference to the [vEasy::Folder](https://github.com/emergy/vEasy/wiki/vEasy::Folder) to make the function call. | Yes |
 | string | Name | Yes |
 
 ######Return Values
 
 | Type | Description | Value |
 | :--- | :--- | :--- |
-| [vEasy::DistributedVirtualSwitch](https://github.com/aaremiz/vEasy/wiki/vEasy::DistributedVirtualSwitch) | [vEasy::DistributedVirtualSwitch](https://github.com/aaremiz/vEasy/wiki/vEasy::DistributedVirtualSwitch) object |  |
+| [vEasy::DistributedVirtualSwitch](https://github.com/emergy/vEasy/wiki/vEasy::DistributedVirtualSwitch) | [vEasy::DistributedVirtualSwitch](https://github.com/emergy/vEasy/wiki/vEasy::DistributedVirtualSwitch) object |  |
 | boolean | Failure | false |
 
 _________________________
@@ -297,14 +297,14 @@ Moves entity into this folder.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::Folder](https://github.com/aaremiz/vEasy/wiki/vEasy::Folder) to make the fuction call. | Yes |
-| [vEasy::Entity](https://github.com/aaremiz/vEasy/wiki/vEasy::Entity) | [vEasy::Entity](https://github.com/aaremiz/vEasy/wiki/vEasy::Entity) object | Yes |
+| self | Reference to the [vEasy::Folder](https://github.com/emergy/vEasy/wiki/vEasy::Folder) to make the fuction call. | Yes |
+| [vEasy::Entity](https://github.com/emergy/vEasy/wiki/vEasy::Entity) | [vEasy::Entity](https://github.com/emergy/vEasy/wiki/vEasy::Entity) object | Yes |
 
 ######Return Values
 
 | Type | Description | Value |
 | :--- | :--- | :--- |
-| [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) | Success: [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) object. | ref |
+| [vEasy::Task](https://github.com/emergy/vEasy/wiki/vEasy::Task) | Success: [vEasy::Task](https://github.com/emergy/vEasy/wiki/vEasy::Task) object. | ref |
 | boolean | Failure | false |
 
 _________________________

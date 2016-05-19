@@ -4,11 +4,11 @@ Representation of a single VMware vSphere ResourcePool.
 
 ######Extends:
 
-* [vEasy::Entity](https://github.com/aaremiz/vEasy/wiki/vEasy::Entity)
+* [vEasy::Entity](https://github.com/emergy/vEasy/wiki/vEasy::Entity)
 
 ######Extended by:
 
-* [vEasy::VirtualApp](https://github.com/aaremiz/vEasy/wiki/vEasy::VirtualApp)
+* [vEasy::VirtualApp](https://github.com/emergy/vEasy/wiki/vEasy::VirtualApp)
 
 #####Functions
 
@@ -57,14 +57,14 @@ _________
 
 ###new()
 
-Constructor for [vEasy::ResourcePool](https://github.com/aaremiz/vEasy/wiki/vEasy::ResourcePool) object.
+Constructor for [vEasy::ResourcePool](https://github.com/emergy/vEasy/wiki/vEasy::ResourcePool) object.
 
 ######Paremeters
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
 | string | Package name, Automatically set. | Yes |
-| [vEasy::Connect](https://github.com/aaremiz/vEasy/wiki/vEasy::Connect) | [vEasy::Connect](https://github.com/aaremiz/vEasy/wiki/vEasy::Connect) object | Yes |
+| [vEasy::Connect](https://github.com/emergy/vEasy/wiki/vEasy::Connect) | [vEasy::Connect](https://github.com/emergy/vEasy/wiki/vEasy::Connect) object | Yes |
 | ManagedObjectReference, view to a Network or the name of the Entity. | Entity identification info | Yes |
 | string | Entity type, this is needed for inheritance only. | No |
 
@@ -72,20 +72,20 @@ Constructor for [vEasy::ResourcePool](https://github.com/aaremiz/vEasy/wiki/vEas
 
 | Type | Description | Value |
 | :--- | :--- | :--- |
-| [vEasy::Network](https://github.com/aaremiz/vEasy/wiki/vEasy::Network) | Successfully created object. | ref |
+| [vEasy::Network](https://github.com/emergy/vEasy/wiki/vEasy::Network) | Successfully created object. | ref |
 | boolean | Failure | false |
 
 _________________________
 
 ###DESTROY()
 
-Destructor for [vEasy::ResourcePool](https://github.com/aaremiz/vEasy/wiki/vEasy::ResourcePool) object.
+Destructor for [vEasy::ResourcePool](https://github.com/emergy/vEasy/wiki/vEasy::ResourcePool) object.
 
 ######Paremeters
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::ResourcePool](https://github.com/aaremiz/vEasy/wiki/vEasy::ResourcePool) to make the function call. | Yes |
+| self | Reference to the [vEasy::ResourcePool](https://github.com/emergy/vEasy/wiki/vEasy::ResourcePool) to make the function call. | Yes |
 
 ######Return Values
 
@@ -102,7 +102,7 @@ Returns the memory limit of the resourcepool in Megabytes (-1 if there is no lim
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::ResourcePool](https://github.com/aaremiz/vEasy/wiki/vEasy::ResourcePool) to make the function call. | Yes |
+| self | Reference to the [vEasy::ResourcePool](https://github.com/emergy/vEasy/wiki/vEasy::ResourcePool) to make the function call. | Yes |
 
 ######Return Values
 
@@ -121,7 +121,7 @@ Returns the memory reservation of the resourcepool in Megabytes.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::ResourcePool](https://github.com/aaremiz/vEasy/wiki/vEasy::ResourcePool) to make the function call. | Yes |
+| self | Reference to the [vEasy::ResourcePool](https://github.com/emergy/vEasy/wiki/vEasy::ResourcePool) to make the function call. | Yes |
 
 ######Return Values
 
@@ -140,7 +140,7 @@ Returns the memory shares value of the resource pool.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::ResourcePool](https://github.com/aaremiz/vEasy/wiki/vEasy::ResourcePool) to make the function call. | Yes |
+| self | Reference to the [vEasy::ResourcePool](https://github.com/emergy/vEasy/wiki/vEasy::ResourcePool) to make the function call. | Yes |
 
 ######Return Values
 
@@ -159,7 +159,7 @@ Returns the memory shares level of the resource pool.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::ResourcePool](https://github.com/aaremiz/vEasy/wiki/vEasy::ResourcePool) to make the function call. | Yes |
+| self | Reference to the [vEasy::ResourcePool](https://github.com/emergy/vEasy/wiki/vEasy::ResourcePool) to make the function call. | Yes |
 
 ######Return Values
 
@@ -178,7 +178,7 @@ Checks if exandable memory reservation in enabled in the resource pool.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::ResourcePool](https://github.com/aaremiz/vEasy/wiki/vEasy::ResourcePool) to make the function call. | Yes |
+| self | Reference to the [vEasy::ResourcePool](https://github.com/emergy/vEasy/wiki/vEasy::ResourcePool) to make the function call. | Yes |
 
 ######Return Values
 
@@ -196,7 +196,7 @@ Returns the total runtime memory usage the running child VMs in the resource poo
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::ResourcePool](https://github.com/aaremiz/vEasy/wiki/vEasy::ResourcePool) to make the function call. | Yes |
+| self | Reference to the [vEasy::ResourcePool](https://github.com/emergy/vEasy/wiki/vEasy::ResourcePool) to make the function call. | Yes |
 
 ######Return Values
 
@@ -214,7 +214,7 @@ Returns the CPU limit of the resource pool in Megahertz (-1 if there is no limit
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::ResourcePool](https://github.com/aaremiz/vEasy/wiki/vEasy::ResourcePool) to make the function call. | Yes |
+| self | Reference to the [vEasy::ResourcePool](https://github.com/emergy/vEasy/wiki/vEasy::ResourcePool) to make the function call. | Yes |
 
 ######Return Values
 
@@ -233,7 +233,7 @@ Returns the CPU reservation of the resource pool in Megahertz.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::ResourcePool](https://github.com/aaremiz/vEasy/wiki/vEasy::ResourcePool) to make the function call. | Yes |
+| self | Reference to the [vEasy::ResourcePool](https://github.com/emergy/vEasy/wiki/vEasy::ResourcePool) to make the function call. | Yes |
 
 ######Return Values
 
@@ -252,7 +252,7 @@ Returns the CPU shares value of the resource pool.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::ResourcePool](https://github.com/aaremiz/vEasy/wiki/vEasy::ResourcePool) to make the function call. | Yes |
+| self | Reference to the [vEasy::ResourcePool](https://github.com/emergy/vEasy/wiki/vEasy::ResourcePool) to make the function call. | Yes |
 
 ######Return Values
 
@@ -271,7 +271,7 @@ Returns the CPU shares level of the resource pool.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::ResourcePool](https://github.com/aaremiz/vEasy/wiki/vEasy::ResourcePool) to make the function call. | Yes |
+| self | Reference to the [vEasy::ResourcePool](https://github.com/emergy/vEasy/wiki/vEasy::ResourcePool) to make the function call. | Yes |
 
 ######Return Values
 
@@ -290,7 +290,7 @@ Checks if exandable CPU reservation in enabled in the resource pool.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::ResourcePool](https://github.com/aaremiz/vEasy/wiki/vEasy::ResourcePool) to make the function call. | Yes |
+| self | Reference to the [vEasy::ResourcePool](https://github.com/emergy/vEasy/wiki/vEasy::ResourcePool) to make the function call. | Yes |
 
 ######Return Values
 
@@ -308,7 +308,7 @@ Returns the total CPU usage of the child VMs running in the resource pool.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::ResourcePool](https://github.com/aaremiz/vEasy/wiki/vEasy::ResourcePool) to make the function call. | Yes |
+| self | Reference to the [vEasy::ResourcePool](https://github.com/emergy/vEasy/wiki/vEasy::ResourcePool) to make the function call. | Yes |
 
 ######Return Values
 
@@ -326,7 +326,7 @@ Returns the total allocated memory amout of all VMs in the resource pool
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::ResourcePool](https://github.com/aaremiz/vEasy/wiki/vEasy::ResourcePool) to make the function call. | Yes |
+| self | Reference to the [vEasy::ResourcePool](https://github.com/emergy/vEasy/wiki/vEasy::ResourcePool) to make the function call. | Yes |
 
 ######Return Values
 
@@ -345,13 +345,13 @@ Returns child resource pools inside the resource pool.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::ResourcePool](https://github.com/aaremiz/vEasy/wiki/vEasy::ResourcePool) to make the function call. | Yes |
+| self | Reference to the [vEasy::ResourcePool](https://github.com/emergy/vEasy/wiki/vEasy::ResourcePool) to make the function call. | Yes |
 
 ######Return Values
 
 | Type | Description | Value |
 | :--- | :--- | :--- |
-| [vEasy::ResourcePool](https://github.com/aaremiz/vEasy/wiki/vEasy::ResourcePool)[] | Array reference to [vEasy::ResourcePool](https://github.com/aaremiz/vEasy/wiki/vEasy::ResourcePool) objects. | ref |
+| [vEasy::ResourcePool](https://github.com/emergy/vEasy/wiki/vEasy::ResourcePool)[] | Array reference to [vEasy::ResourcePool](https://github.com/emergy/vEasy/wiki/vEasy::ResourcePool) objects. | ref |
 
 _________________________
 
@@ -363,13 +363,13 @@ Returns virtual machines inside the resource pool.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::Cluster](https://github.com/aaremiz/vEasy/wiki/vEasy::Cluster) to make the function call. | Yes |
+| self | Reference to the [vEasy::Cluster](https://github.com/emergy/vEasy/wiki/vEasy::Cluster) to make the function call. | Yes |
 
 ######Return Values
 
 | Type | Description | Value |
 | :--- | :--- | :--- |
-| [vEasy::VirtualMachine](https://github.com/aaremiz/vEasy/wiki/vEasy::VirtualMachine)[] | Array reference to [vEasy::VirtualMachine](https://github.com/aaremiz/vEasy/wiki/vEasy::VirtualMachine) objects. | ref |
+| [vEasy::VirtualMachine](https://github.com/emergy/vEasy/wiki/vEasy::VirtualMachine)[] | Array reference to [vEasy::VirtualMachine](https://github.com/emergy/vEasy/wiki/vEasy::VirtualMachine) objects. | ref |
 
 _________________________
 
@@ -381,14 +381,14 @@ Returns the cluster or host that owns this resource pool.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::ResourcePool](https://github.com/aaremiz/vEasy/wiki/vEasy::ResourcePool) to make the function call. | Yes |
+| self | Reference to the [vEasy::ResourcePool](https://github.com/emergy/vEasy/wiki/vEasy::ResourcePool) to make the function call. | Yes |
 
 ######Return Values
 
 | Type | Description | Value |
 | :--- | :--- | :--- |
-| [vEasy::Cluster](https://github.com/aaremiz/vEasy/wiki/vEasy::Cluster) | [vEasy::Cluster](https://github.com/aaremiz/vEasy/wiki/vEasy::Cluster) object | ref |
-| [vEasy::HostSystem](https://github.com/aaremiz/vEasy/wiki/vEasy::HostSystem) | [vEasy::HostSystem](https://github.com/aaremiz/vEasy/wiki/vEasy::HostSystem) object | ref |
+| [vEasy::Cluster](https://github.com/emergy/vEasy/wiki/vEasy::Cluster) | [vEasy::Cluster](https://github.com/emergy/vEasy/wiki/vEasy::Cluster) object | ref |
+| [vEasy::HostSystem](https://github.com/emergy/vEasy/wiki/vEasy::HostSystem) | [vEasy::HostSystem](https://github.com/emergy/vEasy/wiki/vEasy::HostSystem) object | ref |
 | boolean | Failure | false |
 
 _________________________
@@ -401,14 +401,14 @@ Function that checks if child resource pool with particular name exist.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::ResourcePool](https://github.com/aaremiz/vEasy/wiki/vEasy::ResourcePool) to make the function call. | Yes |
+| self | Reference to the [vEasy::ResourcePool](https://github.com/emergy/vEasy/wiki/vEasy::ResourcePool) to make the function call. | Yes |
 | string | ResourcePool name | Yes |
 
 ######Return Values
 
 | Type | Description | Value |
 | :--- | :--- | :--- |
-| [vEasy::ResourcePool](https://github.com/aaremiz/vEasy/wiki/vEasy::ResourcePool) | [vEasy::ResourcePool](https://github.com/aaremiz/vEasy/wiki/vEasy::ResourcePool) object | ref |
+| [vEasy::ResourcePool](https://github.com/emergy/vEasy/wiki/vEasy::ResourcePool) | [vEasy::ResourcePool](https://github.com/emergy/vEasy/wiki/vEasy::ResourcePool) object | ref |
 | int | Does not exist | 0 |
 
 _________________________
@@ -421,14 +421,14 @@ Creates a new child resource pool.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::ResourcePool](https://github.com/aaremiz/vEasy/wiki/vEasy::ResourcePool) to make the function call. | Yes |
+| self | Reference to the [vEasy::ResourcePool](https://github.com/emergy/vEasy/wiki/vEasy::ResourcePool) to make the function call. | Yes |
 | string | ResourcePool name | Yes |
 
 ######Return Values
 
 | Type | Description | Value |
 | :--- | :--- | :--- |
-| [vEasy::ResourcePool](https://github.com/aaremiz/vEasy/wiki/vEasy::ResourcePool) | [vEasy::ResourcePool](https://github.com/aaremiz/vEasy/wiki/vEasy::ResourcePool) object | ref |
+| [vEasy::ResourcePool](https://github.com/emergy/vEasy/wiki/vEasy::ResourcePool) | [vEasy::ResourcePool](https://github.com/emergy/vEasy/wiki/vEasy::ResourcePool) object | ref |
 | int | Does not exist | 0 |
 
 _________________________
@@ -441,16 +441,16 @@ Creates a new virtual machine in to the resource pool.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::ResourcePool](https://github.com/aaremiz/vEasy/wiki/vEasy::ResourcePool) to make the function call. | Yes |
+| self | Reference to the [vEasy::ResourcePool](https://github.com/emergy/vEasy/wiki/vEasy::ResourcePool) to make the function call. | Yes |
 | string | Name of the new VM | Yes |
-| [vEasy::Folder](https://github.com/aaremiz/vEasy/wiki/vEasy::Folder) | [vEasy::Folder](https://github.com/aaremiz/vEasy/wiki/vEasy::Folder) where the VM should be placed. | Yes |
-| [vEasy::Datastore](https://github.com/aaremiz/vEasy/wiki/vEasy::Datastore) | [vEasy::Datastore](https://github.com/aaremiz/vEasy/wiki/vEasy::Datastore) where the VM should be placed. | Yes |
+| [vEasy::Folder](https://github.com/emergy/vEasy/wiki/vEasy::Folder) | [vEasy::Folder](https://github.com/emergy/vEasy/wiki/vEasy::Folder) where the VM should be placed. | Yes |
+| [vEasy::Datastore](https://github.com/emergy/vEasy/wiki/vEasy::Datastore) | [vEasy::Datastore](https://github.com/emergy/vEasy/wiki/vEasy::Datastore) where the VM should be placed. | Yes |
 
 ######Return Values
 
 | Type | Description | Value |
 | :--- | :--- | :--- |
-| [vEasy::VirtualMachine](https://github.com/aaremiz/vEasy/wiki/vEasy::VirtualMachine) | [vEasy::VirtualMachine](https://github.com/aaremiz/vEasy/wiki/vEasy::VirtualMachine) object | ref |
+| [vEasy::VirtualMachine](https://github.com/emergy/vEasy/wiki/vEasy::VirtualMachine) | [vEasy::VirtualMachine](https://github.com/emergy/vEasy/wiki/vEasy::VirtualMachine) object | ref |
 | boolean | Failure | false |
 
 _________________________
@@ -464,13 +464,13 @@ Creates a new VirtualApp under the resource pool.
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
 | string | Name of the new virtual app | Yes |
-| [vEasy::Folder](https://github.com/aaremiz/vEasy/wiki/vEasy::Folder) | Folder where the virtual app should be placed. | Yes |
+| [vEasy::Folder](https://github.com/emergy/vEasy/wiki/vEasy::Folder) | Folder where the virtual app should be placed. | Yes |
 
 ######Return Values
 
 | Type | Description | Value |
 | :--- | :--- | :--- |
-| [vEasy::VirtualApp](https://github.com/aaremiz/vEasy/wiki/vEasy::VirtualApp) | Success: [vEasy::VirtualApp](https://github.com/aaremiz/vEasy/wiki/vEasy::VirtualApp) object. | ref |
+| [vEasy::VirtualApp](https://github.com/emergy/vEasy/wiki/vEasy::VirtualApp) | Success: [vEasy::VirtualApp](https://github.com/emergy/vEasy/wiki/vEasy::VirtualApp) object. | ref |
 | boolean | Failure | false |
 
 _________________________
@@ -483,8 +483,8 @@ Moves entity into the resourcepool
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::ResourcePool](https://github.com/aaremiz/vEasy/wiki/vEasy::ResourcePool) to make the function call. | Yes |
-| [vEasy::VirtualMachine](https://github.com/aaremiz/vEasy/wiki/vEasy::VirtualMachine)/[vEasy::ResourcePool](https://github.com/aaremiz/vEasy/wiki/vEasy::ResourcePool)/[vEasy::VirtualApp](https://github.com/aaremiz/vEasy/wiki/vEasy::VirtualApp) | [vEasy::Entity](https://github.com/aaremiz/vEasy/wiki/vEasy::Entity) object | Yes |
+| self | Reference to the [vEasy::ResourcePool](https://github.com/emergy/vEasy/wiki/vEasy::ResourcePool) to make the function call. | Yes |
+| [vEasy::VirtualMachine](https://github.com/emergy/vEasy/wiki/vEasy::VirtualMachine)/[vEasy::ResourcePool](https://github.com/emergy/vEasy/wiki/vEasy::ResourcePool)/[vEasy::VirtualApp](https://github.com/emergy/vEasy/wiki/vEasy::VirtualApp) | [vEasy::Entity](https://github.com/emergy/vEasy/wiki/vEasy::Entity) object | Yes |
 
 ######Return Values
 
@@ -503,7 +503,7 @@ Function used internally. Reconfigures the resource pool.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::ResourcePool](https://github.com/aaremiz/vEasy/wiki/vEasy::ResourcePool) to make the function call. | Yes |
+| self | Reference to the [vEasy::ResourcePool](https://github.com/emergy/vEasy/wiki/vEasy::ResourcePool) to make the function call. | Yes |
 | ResourceConfigSpec | vSphere API Object | Yes |
 
 ######Return Values
@@ -523,7 +523,7 @@ Sets memory limit value to the resource pool.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::ResourcePool](https://github.com/aaremiz/vEasy/wiki/vEasy::ResourcePool) to make the function call. | Yes |
+| self | Reference to the [vEasy::ResourcePool](https://github.com/emergy/vEasy/wiki/vEasy::ResourcePool) to make the function call. | Yes |
 | int | Limit in Megabytes | Yes |
 
 ######Return Values
@@ -543,7 +543,7 @@ Sets memory reservation value to the resource pool.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::ResourcePool](https://github.com/aaremiz/vEasy/wiki/vEasy::ResourcePool) to make the function call. | Yes |
+| self | Reference to the [vEasy::ResourcePool](https://github.com/emergy/vEasy/wiki/vEasy::ResourcePool) to make the function call. | Yes |
 | int | Reservation in Megabytes | Yes |
 
 ######Return Values
@@ -563,7 +563,7 @@ Function used mostly internally.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::ResourcePool](https://github.com/aaremiz/vEasy/wiki/vEasy::ResourcePool) to make the function call. | Yes |
+| ref | Reference to the [vEasy::ResourcePool](https://github.com/emergy/vEasy/wiki/vEasy::ResourcePool) to make the function call. | Yes |
 | boolean | Boolean value | Yes |
 
 ######Return Values
@@ -583,7 +583,7 @@ Enables extendable memory reservation in the resource pool.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::ResourcePool](https://github.com/aaremiz/vEasy/wiki/vEasy::ResourcePool) to make the function call. | Yes |
+| self | Reference to the [vEasy::ResourcePool](https://github.com/emergy/vEasy/wiki/vEasy::ResourcePool) to make the function call. | Yes |
 
 ######Return Values
 
@@ -602,7 +602,7 @@ Disables extendable memory reservation in the resource pool.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::ResourcePool](https://github.com/aaremiz/vEasy/wiki/vEasy::ResourcePool) to make the function call. | Yes |
+| self | Reference to the [vEasy::ResourcePool](https://github.com/emergy/vEasy/wiki/vEasy::ResourcePool) to make the function call. | Yes |
 
 ######Return Values
 
@@ -621,7 +621,7 @@ Sets memory shares to the resource pool.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::ResourcePool](https://github.com/aaremiz/vEasy/wiki/vEasy::ResourcePool) to make the function call. | Yes |
+| self | Reference to the [vEasy::ResourcePool](https://github.com/emergy/vEasy/wiki/vEasy::ResourcePool) to make the function call. | Yes |
 | custom/high/low/normal | Pre-defined levels or custom | Yes |
 | int | Custom level value | Yes |
 
@@ -642,7 +642,7 @@ Removes memory limit from the resource pool.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::ResourcePool](https://github.com/aaremiz/vEasy/wiki/vEasy::ResourcePool) to make the function call. | Yes |
+| self | Reference to the [vEasy::ResourcePool](https://github.com/emergy/vEasy/wiki/vEasy::ResourcePool) to make the function call. | Yes |
 
 ######Return Values
 
@@ -661,7 +661,7 @@ Removes memory reservation from the resource pool.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::ResourcePool](https://github.com/aaremiz/vEasy/wiki/vEasy::ResourcePool) to make the function call. | Yes |
+| self | Reference to the [vEasy::ResourcePool](https://github.com/emergy/vEasy/wiki/vEasy::ResourcePool) to make the function call. | Yes |
 
 ######Return Values
 
@@ -680,7 +680,7 @@ Sets CPU limit to the resource pool.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::ResourcePool](https://github.com/aaremiz/vEasy/wiki/vEasy::ResourcePool) to make the function call. | Yes |
+| self | Reference to the [vEasy::ResourcePool](https://github.com/emergy/vEasy/wiki/vEasy::ResourcePool) to make the function call. | Yes |
 | int | Limit in Megahertz | Yes |
 
 ######Return Values
@@ -700,7 +700,7 @@ Sets CPU reservation to the resource pool.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::ResourcePool](https://github.com/aaremiz/vEasy/wiki/vEasy::ResourcePool) to make the function call. | Yes |
+| self | Reference to the [vEasy::ResourcePool](https://github.com/emergy/vEasy/wiki/vEasy::ResourcePool) to make the function call. | Yes |
 | int | Reservation in Megahertz | Yes |
 
 ######Return Values
@@ -720,7 +720,7 @@ _________________________
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::ResourcePool](https://github.com/aaremiz/vEasy/wiki/vEasy::ResourcePool) to make the function call. | Yes |
+| ref | Reference to the [vEasy::ResourcePool](https://github.com/emergy/vEasy/wiki/vEasy::ResourcePool) to make the function call. | Yes |
 | enabled |  | No |
 
 ######Return Values
@@ -740,7 +740,7 @@ Enables extendable CPU reservation in the resource pool.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::ResourcePool](https://github.com/aaremiz/vEasy/wiki/vEasy::ResourcePool) to make the function call. | Yes |
+| self | Reference to the [vEasy::ResourcePool](https://github.com/emergy/vEasy/wiki/vEasy::ResourcePool) to make the function call. | Yes |
 
 ######Return Values
 
@@ -759,7 +759,7 @@ Disables extendable CPU reservation in the resource pool.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::ResourcePool](https://github.com/aaremiz/vEasy/wiki/vEasy::ResourcePool) to make the function call. | Yes |
+| self | Reference to the [vEasy::ResourcePool](https://github.com/emergy/vEasy/wiki/vEasy::ResourcePool) to make the function call. | Yes |
 
 ######Return Values
 
@@ -778,7 +778,7 @@ Sets CPU shares to the resource pool.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::ResourcePool](https://github.com/aaremiz/vEasy/wiki/vEasy::ResourcePool) to make the function call. | Yes |
+| self | Reference to the [vEasy::ResourcePool](https://github.com/emergy/vEasy/wiki/vEasy::ResourcePool) to make the function call. | Yes |
 | custom/high/low/normal | Pre-defined levels or custom | Yes |
 | int | Custom level value | Yes |
 
@@ -799,7 +799,7 @@ Removes CPU limit from the resource pool.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::ResourcePool](https://github.com/aaremiz/vEasy/wiki/vEasy::ResourcePool) to make the function call. | Yes |
+| self | Reference to the [vEasy::ResourcePool](https://github.com/emergy/vEasy/wiki/vEasy::ResourcePool) to make the function call. | Yes |
 
 ######Return Values
 
@@ -818,7 +818,7 @@ Removes CPU reservation from the resource pool.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::ResourcePool](https://github.com/aaremiz/vEasy/wiki/vEasy::ResourcePool) to make the function call. | Yes |
+| self | Reference to the [vEasy::ResourcePool](https://github.com/emergy/vEasy/wiki/vEasy::ResourcePool) to make the function call. | Yes |
 
 ######Return Values
 

@@ -4,7 +4,7 @@ Representation of a single VMware vSphere Cluster.
 
 ######Extends:
 
-* [vEasy::Entity](https://github.com/aaremiz/vEasy/wiki/vEasy::Entity)
+* [vEasy::Entity](https://github.com/emergy/vEasy/wiki/vEasy::Entity)
 
 
 #####Functions
@@ -53,34 +53,34 @@ _________
 
 ###new()
 
-Constructor for [vEasy::Cluster](https://github.com/aaremiz/vEasy/wiki/vEasy::Cluster) object.
+Constructor for [vEasy::Cluster](https://github.com/emergy/vEasy/wiki/vEasy::Cluster) object.
 
 ######Paremeters
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
 | class | Automatically set. | Yes |
-| vim | [vEasy::Connect](https://github.com/aaremiz/vEasy/wiki/vEasy::Connect) object | Yes |
+| vim | [vEasy::Connect](https://github.com/emergy/vEasy/wiki/vEasy::Connect) object | Yes |
 | arg | ManagedObjectReference or view to a ClusterComputeResource or name of the Cluster Entity. | Yes |
 
 ######Return Values
 
 | Type | Description | Value |
 | :--- | :--- | :--- |
-| [vEasy::Cluster](https://github.com/aaremiz/vEasy/wiki/vEasy::Cluster) | Success: Returns [vEasy::Cluster](https://github.com/aaremiz/vEasy/wiki/vEasy::Cluster) object. | ref |
+| [vEasy::Cluster](https://github.com/emergy/vEasy/wiki/vEasy::Cluster) | Success: Returns [vEasy::Cluster](https://github.com/emergy/vEasy/wiki/vEasy::Cluster) object. | ref |
 | boolean | Failure | false |
 
 _________________________
 
 ###DESTROY()
 
-Destructor for [vEasy::Cluster](https://github.com/aaremiz/vEasy/wiki/vEasy::Cluster) object.
+Destructor for [vEasy::Cluster](https://github.com/emergy/vEasy/wiki/vEasy::Cluster) object.
 
 ######Paremeters
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::Cluster](https://github.com/aaremiz/vEasy/wiki/vEasy::Cluster) to make the function call. | Yes |
+| self | Reference to the [vEasy::Cluster](https://github.com/emergy/vEasy/wiki/vEasy::Cluster) to make the function call. | Yes |
 
 ######Return Values
 
@@ -97,13 +97,13 @@ Function that returns HostSystem related to this Cluster.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::Cluster](https://github.com/aaremiz/vEasy/wiki/vEasy::Cluster) to make the function call. | Yes |
+| self | Reference to the [vEasy::Cluster](https://github.com/emergy/vEasy/wiki/vEasy::Cluster) to make the function call. | Yes |
 
 ######Return Values
 
 | Type | Description | Value |
 | :--- | :--- | :--- |
-| [vEasy::HostSystem](https://github.com/aaremiz/vEasy/wiki/vEasy::HostSystem)[] | Array reference to [vEasy::HostSystem](https://github.com/aaremiz/vEasy/wiki/vEasy::HostSystem) objects. | ref |
+| [vEasy::HostSystem](https://github.com/emergy/vEasy/wiki/vEasy::HostSystem)[] | Array reference to [vEasy::HostSystem](https://github.com/emergy/vEasy/wiki/vEasy::HostSystem) objects. | ref |
 
 _________________________
 
@@ -115,13 +115,13 @@ Function that returns Networks related to this Cluster.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::Cluster](https://github.com/aaremiz/vEasy/wiki/vEasy::Cluster) to make the function call. | Yes |
+| self | Reference to the [vEasy::Cluster](https://github.com/emergy/vEasy/wiki/vEasy::Cluster) to make the function call. | Yes |
 
 ######Return Values
 
 | Type | Description | Value |
 | :--- | :--- | :--- |
-| [vEasy::Network](https://github.com/aaremiz/vEasy/wiki/vEasy::Network)[] | Array reference to [vEasy::Network](https://github.com/aaremiz/vEasy/wiki/vEasy::Network) objects. | ref |
+| [vEasy::Network](https://github.com/emergy/vEasy/wiki/vEasy::Network)[] | Array reference to [vEasy::Network](https://github.com/emergy/vEasy/wiki/vEasy::Network) objects. | ref |
 
 _________________________
 
@@ -133,13 +133,13 @@ Function that returns Datastores related to this Cluster.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::Cluster](https://github.com/aaremiz/vEasy/wiki/vEasy::Cluster) to make the function call. | Yes |
+| self | Reference to the [vEasy::Cluster](https://github.com/emergy/vEasy/wiki/vEasy::Cluster) to make the function call. | Yes |
 
 ######Return Values
 
 | Type | Description | Value |
 | :--- | :--- | :--- |
-| [vEasy::Datastore](https://github.com/aaremiz/vEasy/wiki/vEasy::Datastore)[] | Array reference to [vEasy::Datastore](https://github.com/aaremiz/vEasy/wiki/vEasy::Datastore) objects. | ref |
+| [vEasy::Datastore](https://github.com/emergy/vEasy/wiki/vEasy::Datastore)[] | Array reference to [vEasy::Datastore](https://github.com/emergy/vEasy/wiki/vEasy::Datastore) objects. | ref |
 
 _________________________
 
@@ -151,13 +151,13 @@ Function that returns VirtualMachines related to this Cluster.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::Cluster](https://github.com/aaremiz/vEasy/wiki/vEasy::Cluster) to make the function call. | Yes |
+| self | Reference to the [vEasy::Cluster](https://github.com/emergy/vEasy/wiki/vEasy::Cluster) to make the function call. | Yes |
 
 ######Return Values
 
 | Type | Description | Value |
 | :--- | :--- | :--- |
-| [vEasy::VirtualMachine](https://github.com/aaremiz/vEasy/wiki/vEasy::VirtualMachine)[] | Array reference to [vEasy::VirtualMachine](https://github.com/aaremiz/vEasy/wiki/vEasy::VirtualMachine) objects. | ref |
+| [vEasy::VirtualMachine](https://github.com/emergy/vEasy/wiki/vEasy::VirtualMachine)[] | Array reference to [vEasy::VirtualMachine](https://github.com/emergy/vEasy/wiki/vEasy::VirtualMachine) objects. | ref |
 
 _________________________
 
@@ -169,13 +169,13 @@ Returns clusters root resourcepool.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::Cluster](https://github.com/aaremiz/vEasy/wiki/vEasy::Cluster) to make the function call. | Yes |
+| self | Reference to the [vEasy::Cluster](https://github.com/emergy/vEasy/wiki/vEasy::Cluster) to make the function call. | Yes |
 
 ######Return Values
 
 | Type | Description | Value |
 | :--- | :--- | :--- |
-| [vEasy::ResourcePool](https://github.com/aaremiz/vEasy/wiki/vEasy::ResourcePool) | [vEasy::ResourcePool](https://github.com/aaremiz/vEasy/wiki/vEasy::ResourcePool) object. | ref |
+| [vEasy::ResourcePool](https://github.com/emergy/vEasy/wiki/vEasy::ResourcePool) | [vEasy::ResourcePool](https://github.com/emergy/vEasy/wiki/vEasy::ResourcePool) object. | ref |
 
 _________________________
 
@@ -187,7 +187,7 @@ Returns total memory amount allocated to VMs in the cluster (MB).
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::Cluster](https://github.com/aaremiz/vEasy/wiki/vEasy::Cluster) to make the function call. | Yes |
+| self | Reference to the [vEasy::Cluster](https://github.com/emergy/vEasy/wiki/vEasy::Cluster) to make the function call. | Yes |
 
 ######Return Values
 
@@ -205,7 +205,7 @@ Returns how much memory is used at the moment.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::Cluster](https://github.com/aaremiz/vEasy/wiki/vEasy::Cluster) to make the function call. | Yes |
+| self | Reference to the [vEasy::Cluster](https://github.com/emergy/vEasy/wiki/vEasy::Cluster) to make the function call. | Yes |
 
 ######Return Values
 
@@ -223,7 +223,7 @@ How much effective memory is available in the cluster.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::Cluster](https://github.com/aaremiz/vEasy/wiki/vEasy::Cluster) to make the function call. | Yes |
+| self | Reference to the [vEasy::Cluster](https://github.com/emergy/vEasy/wiki/vEasy::Cluster) to make the function call. | Yes |
 
 ######Return Values
 
@@ -241,7 +241,7 @@ Returns total memory amount in the cluster in Megabytes
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::Cluster](https://github.com/aaremiz/vEasy/wiki/vEasy::Cluster) to make the function call. | Yes |
+| self | Reference to the [vEasy::Cluster](https://github.com/emergy/vEasy/wiki/vEasy::Cluster) to make the function call. | Yes |
 
 ######Return Values
 
@@ -259,7 +259,7 @@ Returns current CPU usage in Megahertz
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::Cluster](https://github.com/aaremiz/vEasy/wiki/vEasy::Cluster) to make the function call. | Yes |
+| self | Reference to the [vEasy::Cluster](https://github.com/emergy/vEasy/wiki/vEasy::Cluster) to make the function call. | Yes |
 
 ######Return Values
 
@@ -277,7 +277,7 @@ Returns how much effective CPU capacity is available in the cluster in Megahertz
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::Cluster](https://github.com/aaremiz/vEasy/wiki/vEasy::Cluster) to make the function call. | Yes |
+| self | Reference to the [vEasy::Cluster](https://github.com/emergy/vEasy/wiki/vEasy::Cluster) to make the function call. | Yes |
 
 ######Return Values
 
@@ -295,7 +295,7 @@ Returns how much total CPU capacity is available in the cluster in Megahertz.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::Cluster](https://github.com/aaremiz/vEasy/wiki/vEasy::Cluster) to make the function call. | Yes |
+| self | Reference to the [vEasy::Cluster](https://github.com/emergy/vEasy/wiki/vEasy::Cluster) to make the function call. | Yes |
 
 ######Return Values
 
@@ -313,7 +313,7 @@ Returns the total CPU core amount in the cluster.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::Cluster](https://github.com/aaremiz/vEasy/wiki/vEasy::Cluster) to make the function call. | Yes |
+| self | Reference to the [vEasy::Cluster](https://github.com/emergy/vEasy/wiki/vEasy::Cluster) to make the function call. | Yes |
 
 ######Return Values
 
@@ -331,7 +331,7 @@ Returns the total CPU thread amount in the cluster.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::Cluster](https://github.com/aaremiz/vEasy/wiki/vEasy::Cluster) to make the function call. | Yes |
+| self | Reference to the [vEasy::Cluster](https://github.com/emergy/vEasy/wiki/vEasy::Cluster) to make the function call. | Yes |
 
 ######Return Values
 
@@ -349,7 +349,7 @@ Returns effective host amount in the cluster.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::Cluster](https://github.com/aaremiz/vEasy/wiki/vEasy::Cluster) to make the function call. | Yes |
+| self | Reference to the [vEasy::Cluster](https://github.com/emergy/vEasy/wiki/vEasy::Cluster) to make the function call. | Yes |
 
 ######Return Values
 
@@ -367,7 +367,7 @@ Returns total host amount in the cluster.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::Cluster](https://github.com/aaremiz/vEasy/wiki/vEasy::Cluster) to make the function call. | Yes |
+| self | Reference to the [vEasy::Cluster](https://github.com/emergy/vEasy/wiki/vEasy::Cluster) to make the function call. | Yes |
 
 ######Return Values
 
@@ -385,7 +385,7 @@ Checks if High Availability is enabled in the cluster.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::Cluster](https://github.com/aaremiz/vEasy/wiki/vEasy::Cluster) to make the function call. | Yes |
+| self | Reference to the [vEasy::Cluster](https://github.com/emergy/vEasy/wiki/vEasy::Cluster) to make the function call. | Yes |
 
 ######Return Values
 
@@ -405,7 +405,7 @@ Checks if Dynamic Resource Scheduler is enabled in the cluster.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::Cluster](https://github.com/aaremiz/vEasy/wiki/vEasy::Cluster) to make the function call. | Yes |
+| self | Reference to the [vEasy::Cluster](https://github.com/emergy/vEasy/wiki/vEasy::Cluster) to make the function call. | Yes |
 
 ######Return Values
 
@@ -425,14 +425,14 @@ Function used mostly internally.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::Cluster](https://github.com/aaremiz/vEasy/wiki/vEasy::Cluster) to make the function call. | Yes |
+| ref | Reference to the [vEasy::Cluster](https://github.com/emergy/vEasy/wiki/vEasy::Cluster) to make the function call. | Yes |
 | ClusterConfigSpecEx | API Object | Yes |
 
 ######Return Values
 
 | Type | Description | Value |
 | :--- | :--- | :--- |
-| [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) | Success: [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) object | ref |
+| [vEasy::Task](https://github.com/emergy/vEasy/wiki/vEasy::Task) | Success: [vEasy::Task](https://github.com/emergy/vEasy/wiki/vEasy::Task) object | ref |
 | boolean | Failure | false |
 
 _________________________
@@ -445,13 +445,13 @@ Enable Dynamic Resource Scheduler
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::Cluster](https://github.com/aaremiz/vEasy/wiki/vEasy::Cluster) to make the function call. | Yes |
+| self | Reference to the [vEasy::Cluster](https://github.com/emergy/vEasy/wiki/vEasy::Cluster) to make the function call. | Yes |
 
 ######Return Values
 
 | Type | Description | Value |
 | :--- | :--- | :--- |
-| [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) | Success: [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) object. | ref |
+| [vEasy::Task](https://github.com/emergy/vEasy/wiki/vEasy::Task) | Success: [vEasy::Task](https://github.com/emergy/vEasy/wiki/vEasy::Task) object. | ref |
 | boolean | Failure | false |
 
 _________________________
@@ -464,13 +464,13 @@ Disable Dynamic Resource Scheduler
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::Cluster](https://github.com/aaremiz/vEasy/wiki/vEasy::Cluster) to make the function call. | Yes |
+| self | Reference to the [vEasy::Cluster](https://github.com/emergy/vEasy/wiki/vEasy::Cluster) to make the function call. | Yes |
 
 ######Return Values
 
 | Type | Description | Value |
 | :--- | :--- | :--- |
-| [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) | Success: [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) object. | ref |
+| [vEasy::Task](https://github.com/emergy/vEasy/wiki/vEasy::Task) | Success: [vEasy::Task](https://github.com/emergy/vEasy/wiki/vEasy::Task) object. | ref |
 | boolean | Failure | false |
 
 _________________________
@@ -483,14 +483,14 @@ Set level how aggressively VMs are migrated. 1 = Aggressive, 5 = Conservative
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::Cluster](https://github.com/aaremiz/vEasy/wiki/vEasy::Cluster) to make the function call. | Yes |
+| self | Reference to the [vEasy::Cluster](https://github.com/emergy/vEasy/wiki/vEasy::Cluster) to make the function call. | Yes |
 | level | int 1-5 | Yes |
 
 ######Return Values
 
 | Type | Description | Value |
 | :--- | :--- | :--- |
-| [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) | Success: [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) object. | ref |
+| [vEasy::Task](https://github.com/emergy/vEasy/wiki/vEasy::Task) | Success: [vEasy::Task](https://github.com/emergy/vEasy/wiki/vEasy::Task) object. | ref |
 | boolean | Failure | false |
 
 _________________________
@@ -503,14 +503,14 @@ Function used mostly internally.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::Cluster](https://github.com/aaremiz/vEasy/wiki/vEasy::Cluster) to make the function call. | Yes |
+| ref | Reference to the [vEasy::Cluster](https://github.com/emergy/vEasy/wiki/vEasy::Cluster) to make the function call. | Yes |
 | string | DRS Mode | Yes |
 
 ######Return Values
 
 | Type | Description | Value |
 | :--- | :--- | :--- |
-| [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) | Success: [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) object. | ref |
+| [vEasy::Task](https://github.com/emergy/vEasy/wiki/vEasy::Task) | Success: [vEasy::Task](https://github.com/emergy/vEasy/wiki/vEasy::Task) object. | ref |
 | boolean | Failure | false |
 
 _________________________
@@ -523,13 +523,13 @@ Set DRS to fully automated mode.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::Cluster](https://github.com/aaremiz/vEasy/wiki/vEasy::Cluster) to make the function call. | Yes |
+| self | Reference to the [vEasy::Cluster](https://github.com/emergy/vEasy/wiki/vEasy::Cluster) to make the function call. | Yes |
 
 ######Return Values
 
 | Type | Description | Value |
 | :--- | :--- | :--- |
-| [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) | Success: [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) object. | ref |
+| [vEasy::Task](https://github.com/emergy/vEasy/wiki/vEasy::Task) | Success: [vEasy::Task](https://github.com/emergy/vEasy/wiki/vEasy::Task) object. | ref |
 | boolean | Failure | false |
 
 _________________________
@@ -542,13 +542,13 @@ Set DRS to partially automated mode.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::Cluster](https://github.com/aaremiz/vEasy/wiki/vEasy::Cluster) to make the function call. | Yes |
+| self | Reference to the [vEasy::Cluster](https://github.com/emergy/vEasy/wiki/vEasy::Cluster) to make the function call. | Yes |
 
 ######Return Values
 
 | Type | Description | Value |
 | :--- | :--- | :--- |
-| [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) | Success: [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) object. | ref |
+| [vEasy::Task](https://github.com/emergy/vEasy/wiki/vEasy::Task) | Success: [vEasy::Task](https://github.com/emergy/vEasy/wiki/vEasy::Task) object. | ref |
 | boolean | Failure | false |
 
 _________________________
@@ -561,13 +561,13 @@ Set DRS to manual mode
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::Cluster](https://github.com/aaremiz/vEasy/wiki/vEasy::Cluster) to make the function call. | Yes |
+| self | Reference to the [vEasy::Cluster](https://github.com/emergy/vEasy/wiki/vEasy::Cluster) to make the function call. | Yes |
 
 ######Return Values
 
 | Type | Description | Value |
 | :--- | :--- | :--- |
-| [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) | Success: [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) object. | ref |
+| [vEasy::Task](https://github.com/emergy/vEasy/wiki/vEasy::Task) | Success: [vEasy::Task](https://github.com/emergy/vEasy/wiki/vEasy::Task) object. | ref |
 | boolean | Failure | false |
 
 _________________________
@@ -580,7 +580,7 @@ Enable High Availability.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::Cluster](https://github.com/aaremiz/vEasy/wiki/vEasy::Cluster) to make the function call. | Yes |
+| self | Reference to the [vEasy::Cluster](https://github.com/emergy/vEasy/wiki/vEasy::Cluster) to make the function call. | Yes |
 | int | Enable Admission Control? true/false. Default is enabled. | No |
 | int | Enable Host Monitoring? true/false. Default is enabled. | No |
 
@@ -588,7 +588,7 @@ Enable High Availability.
 
 | Type | Description | Value |
 | :--- | :--- | :--- |
-| [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) | Success: [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) object. | ref |
+| [vEasy::Task](https://github.com/emergy/vEasy/wiki/vEasy::Task) | Success: [vEasy::Task](https://github.com/emergy/vEasy/wiki/vEasy::Task) object. | ref |
 | boolean | Failure | false |
 
 _________________________
@@ -601,13 +601,13 @@ Disable High Availability.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::Cluster](https://github.com/aaremiz/vEasy/wiki/vEasy::Cluster) to make the function call. | Yes |
+| self | Reference to the [vEasy::Cluster](https://github.com/emergy/vEasy/wiki/vEasy::Cluster) to make the function call. | Yes |
 
 ######Return Values
 
 | Type | Description | Value |
 | :--- | :--- | :--- |
-| [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) | Success: [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) object. | ref |
+| [vEasy::Task](https://github.com/emergy/vEasy/wiki/vEasy::Task) | Success: [vEasy::Task](https://github.com/emergy/vEasy/wiki/vEasy::Task) object. | ref |
 | boolean | Failure | false |
 
 _________________________
@@ -620,14 +620,14 @@ Adds host as a High availability failover host. VMs are not run in the host in n
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::Cluster](https://github.com/aaremiz/vEasy/wiki/vEasy::Cluster) to make the function call. | Yes |
-| [vEasy::HostSystem](https://github.com/aaremiz/vEasy/wiki/vEasy::HostSystem) | [vEasy::HostSystem](https://github.com/aaremiz/vEasy/wiki/vEasy::HostSystem) object | Yes |
+| ref | Reference to the [vEasy::Cluster](https://github.com/emergy/vEasy/wiki/vEasy::Cluster) to make the function call. | Yes |
+| [vEasy::HostSystem](https://github.com/emergy/vEasy/wiki/vEasy::HostSystem) | [vEasy::HostSystem](https://github.com/emergy/vEasy/wiki/vEasy::HostSystem) object | Yes |
 
 ######Return Values
 
 | Type | Description | Value |
 | :--- | :--- | :--- |
-| [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) | Success: [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) object. | ref |
+| [vEasy::Task](https://github.com/emergy/vEasy/wiki/vEasy::Task) | Success: [vEasy::Task](https://github.com/emergy/vEasy/wiki/vEasy::Task) object. | ref |
 | boolean | Failure | false |
 
 _________________________
@@ -640,14 +640,14 @@ Set the level how many host failures the cluster should tolerate.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::Cluster](https://github.com/aaremiz/vEasy/wiki/vEasy::Cluster) to make the function call. | Yes |
+| self | Reference to the [vEasy::Cluster](https://github.com/emergy/vEasy/wiki/vEasy::Cluster) to make the function call. | Yes |
 | int | Host amount | Yes |
 
 ######Return Values
 
 | Type | Description | Value |
 | :--- | :--- | :--- |
-| [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) | Success: [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) object. | ref |
+| [vEasy::Task](https://github.com/emergy/vEasy/wiki/vEasy::Task) | Success: [vEasy::Task](https://github.com/emergy/vEasy/wiki/vEasy::Task) object. | ref |
 | boolean | Failure | false |
 
 _________________________
@@ -660,7 +660,7 @@ Set CPU and Memory percentages how much of clusters resources should be reserved
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::Cluster](https://github.com/aaremiz/vEasy/wiki/vEasy::Cluster) to make the function call. | Yes |
+| self | Reference to the [vEasy::Cluster](https://github.com/emergy/vEasy/wiki/vEasy::Cluster) to make the function call. | Yes |
 | int | Value between 0-100 | Yes |
 | int | Value between 0-100 | Yes |
 
@@ -668,7 +668,7 @@ Set CPU and Memory percentages how much of clusters resources should be reserved
 
 | Type | Description | Value |
 | :--- | :--- | :--- |
-| [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) | Success: [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) object. | ref |
+| [vEasy::Task](https://github.com/emergy/vEasy/wiki/vEasy::Task) | Success: [vEasy::Task](https://github.com/emergy/vEasy/wiki/vEasy::Task) object. | ref |
 | boolean | Failure | false |
 
 _________________________
@@ -681,7 +681,7 @@ Add HostSystem to cluster. Requires that openssl is installed in the system.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::Cluster](https://github.com/aaremiz/vEasy/wiki/vEasy::Cluster) to make the function call. | Yes |
+| self | Reference to the [vEasy::Cluster](https://github.com/emergy/vEasy/wiki/vEasy::Cluster) to make the function call. | Yes |
 | sting | FQDN/IP of the HostSystem | Yes |
 | string | Username | Yes |
 | sting | Password | Yes |
@@ -690,7 +690,7 @@ Add HostSystem to cluster. Requires that openssl is installed in the system.
 
 | Type | Description | Value |
 | :--- | :--- | :--- |
-| [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) | Success: [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) object. | ref |
+| [vEasy::Task](https://github.com/emergy/vEasy/wiki/vEasy::Task) | Success: [vEasy::Task](https://github.com/emergy/vEasy/wiki/vEasy::Task) object. | ref |
 | boolean | Failure | false |
 
 _________________________
@@ -703,14 +703,14 @@ Creates a new child resourcepool to the cluster.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::Cluster](https://github.com/aaremiz/vEasy/wiki/vEasy::Cluster) to make the function call. | Yes |
+| self | Reference to the [vEasy::Cluster](https://github.com/emergy/vEasy/wiki/vEasy::Cluster) to make the function call. | Yes |
 | string | Name of the new resourcepool | Yes |
 
 ######Return Values
 
 | Type | Description | Value |
 | :--- | :--- | :--- |
-| [vEasy::ResourcePool](https://github.com/aaremiz/vEasy/wiki/vEasy::ResourcePool) | Success: [vEasy::ResourcePool](https://github.com/aaremiz/vEasy/wiki/vEasy::ResourcePool) object. | ref |
+| [vEasy::ResourcePool](https://github.com/emergy/vEasy/wiki/vEasy::ResourcePool) | Success: [vEasy::ResourcePool](https://github.com/emergy/vEasy/wiki/vEasy::ResourcePool) object. | ref |
 | boolean | Failure | false |
 
 _________________________
@@ -723,16 +723,16 @@ Creates a new VirtualMachine under the root resource pool.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::Cluster](https://github.com/aaremiz/vEasy/wiki/vEasy::Cluster) to make the function call. | Yes |
+| self | Reference to the [vEasy::Cluster](https://github.com/emergy/vEasy/wiki/vEasy::Cluster) to make the function call. | Yes |
 | string | Name of the VM | Yes |
-| [vEasy::Folder](https://github.com/aaremiz/vEasy/wiki/vEasy::Folder) | Folder where the VM should be placed. | Yes |
-| [vEasy::Datastore](https://github.com/aaremiz/vEasy/wiki/vEasy::Datastore) | Datastore where the VM should be placed. | Yes |
+| [vEasy::Folder](https://github.com/emergy/vEasy/wiki/vEasy::Folder) | Folder where the VM should be placed. | Yes |
+| [vEasy::Datastore](https://github.com/emergy/vEasy/wiki/vEasy::Datastore) | Datastore where the VM should be placed. | Yes |
 
 ######Return Values
 
 | Type | Description | Value |
 | :--- | :--- | :--- |
-| [vEasy::VirtualMachine](https://github.com/aaremiz/vEasy/wiki/vEasy::VirtualMachine) | Success: [vEasy::VirtualMachine](https://github.com/aaremiz/vEasy/wiki/vEasy::VirtualMachine) object. | ref |
+| [vEasy::VirtualMachine](https://github.com/emergy/vEasy/wiki/vEasy::VirtualMachine) | Success: [vEasy::VirtualMachine](https://github.com/emergy/vEasy/wiki/vEasy::VirtualMachine) object. | ref |
 | boolean | Failure | false |
 
 _________________________
@@ -746,13 +746,13 @@ Creates a new VirtualApp under the root resource pool.
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
 | string | Name of the new virtual app | Yes |
-| [vEasy::Folder](https://github.com/aaremiz/vEasy/wiki/vEasy::Folder) | Folder where the virtual app should be placed. | Yes |
+| [vEasy::Folder](https://github.com/emergy/vEasy/wiki/vEasy::Folder) | Folder where the virtual app should be placed. | Yes |
 
 ######Return Values
 
 | Type | Description | Value |
 | :--- | :--- | :--- |
-| [vEasy::VirtualApp](https://github.com/aaremiz/vEasy/wiki/vEasy::VirtualApp) | Success: [vEasy::VirtualApp](https://github.com/aaremiz/vEasy/wiki/vEasy::VirtualApp) object. | ref |
+| [vEasy::VirtualApp](https://github.com/emergy/vEasy/wiki/vEasy::VirtualApp) | Success: [vEasy::VirtualApp](https://github.com/emergy/vEasy/wiki/vEasy::VirtualApp) object. | ref |
 | boolean | Failure | false |
 
 _________________________
@@ -765,7 +765,7 @@ Rescan the Cluster's hosts for new storage devices.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::Cluster](https://github.com/aaremiz/vEasy/wiki/vEasy::Cluster) to make the function call. | Yes |
+| self | Reference to the [vEasy::Cluster](https://github.com/emergy/vEasy/wiki/vEasy::Cluster) to make the function call. | Yes |
 
 ######Return Values
 
@@ -783,7 +783,7 @@ Rescan the Cluster's hosts for new VMFS Datastores.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::Cluster](https://github.com/aaremiz/vEasy/wiki/vEasy::Cluster) to make the function call. | Yes |
+| self | Reference to the [vEasy::Cluster](https://github.com/emergy/vEasy/wiki/vEasy::Cluster) to make the function call. | Yes |
 
 ######Return Values
 

@@ -4,7 +4,7 @@ Representation of a single VMware vSphere Datastore Cluster.
 
 ######Extends:
 
-* [vEasy::Folder](https://github.com/aaremiz/vEasy/wiki/vEasy::Folder)
+* [vEasy::Folder](https://github.com/emergy/vEasy/wiki/vEasy::Folder)
 
 
 #####Functions
@@ -41,34 +41,34 @@ _________
 
 ###new()
 
-Constructor for [vEasy::DatastoreCluster](https://github.com/aaremiz/vEasy/wiki/vEasy::DatastoreCluster) object.
+Constructor for [vEasy::DatastoreCluster](https://github.com/emergy/vEasy/wiki/vEasy::DatastoreCluster) object.
 
 ######Paremeters
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
 | string | Package name, Automatically set. | Yes |
-| [vEasy::Connect](https://github.com/aaremiz/vEasy/wiki/vEasy::Connect) | [vEasy::Connect](https://github.com/aaremiz/vEasy/wiki/vEasy::Connect) object | Yes |
+| [vEasy::Connect](https://github.com/emergy/vEasy/wiki/vEasy::Connect) | [vEasy::Connect](https://github.com/emergy/vEasy/wiki/vEasy::Connect) object | Yes |
 | ManagedObjectReference, view to a StoragePod or the name of the Entity. | Entity identification info | Yes |
 
 ######Return Values
 
 | Type | Description | Value |
 | :--- | :--- | :--- |
-| [vEasy::DatastoreCluster](https://github.com/aaremiz/vEasy/wiki/vEasy::DatastoreCluster) | Successfully created object. | ref |
+| [vEasy::DatastoreCluster](https://github.com/emergy/vEasy/wiki/vEasy::DatastoreCluster) | Successfully created object. | ref |
 | int | Failure | 0 |
 
 _________________________
 
 ###DESTROY()
 
-Destructor for [vEasy::DatastoreCluster](https://github.com/aaremiz/vEasy/wiki/vEasy::DatastoreCluster) object.
+Destructor for [vEasy::DatastoreCluster](https://github.com/emergy/vEasy/wiki/vEasy::DatastoreCluster) object.
 
 ######Paremeters
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::DatastoreCluster](https://github.com/aaremiz/vEasy/wiki/vEasy::DatastoreCluster) to make the function call. | Yes |
+| self | Reference to the [vEasy::DatastoreCluster](https://github.com/emergy/vEasy/wiki/vEasy::DatastoreCluster) to make the function call. | Yes |
 
 ######Return Values
 
@@ -85,7 +85,7 @@ Returns total capacity of all the datastores in the datastore cluster in Megabyt
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::DatastoreCluster](https://github.com/aaremiz/vEasy/wiki/vEasy::DatastoreCluster) to make the function call. | Yes |
+| ref | Reference to the [vEasy::DatastoreCluster](https://github.com/emergy/vEasy/wiki/vEasy::DatastoreCluster) to make the function call. | Yes |
 
 ######Return Values
 
@@ -104,7 +104,7 @@ Returns total free capacity on all the datastores in the datastore cluster in Me
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::DatastoreCluster](https://github.com/aaremiz/vEasy/wiki/vEasy::DatastoreCluster) to make the function call. | Yes |
+| ref | Reference to the [vEasy::DatastoreCluster](https://github.com/emergy/vEasy/wiki/vEasy::DatastoreCluster) to make the function call. | Yes |
 
 ######Return Values
 
@@ -123,7 +123,7 @@ Returns total used capacity on all the datastores in the datastore cluster in Me
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::DatastoreCluster](https://github.com/aaremiz/vEasy/wiki/vEasy::DatastoreCluster) to make the function call. | Yes |
+| ref | Reference to the [vEasy::DatastoreCluster](https://github.com/emergy/vEasy/wiki/vEasy::DatastoreCluster) to make the function call. | Yes |
 
 ######Return Values
 
@@ -142,7 +142,7 @@ Returns datastore clusters space utilization threshold. Storage DRS makes storag
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::DatastoreCluster](https://github.com/aaremiz/vEasy/wiki/vEasy::DatastoreCluster) to make the function call. | Yes |
+| ref | Reference to the [vEasy::DatastoreCluster](https://github.com/emergy/vEasy/wiki/vEasy::DatastoreCluster) to make the function call. | Yes |
 
 ######Return Values
 
@@ -161,7 +161,7 @@ Returns datastore cluster's minimum space utilization difference which tells tha
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::DatastoreCluster](https://github.com/aaremiz/vEasy/wiki/vEasy::DatastoreCluster) to make the function call. | Yes |
+| ref | Reference to the [vEasy::DatastoreCluster](https://github.com/emergy/vEasy/wiki/vEasy::DatastoreCluster) to make the function call. | Yes |
 
 ######Return Values
 
@@ -180,7 +180,7 @@ Returns datastore cluster's I/O latency threshold which tells that Storage DRS m
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::DatastoreCluster](https://github.com/aaremiz/vEasy/wiki/vEasy::DatastoreCluster) to make the function call. | Yes |
+| ref | Reference to the [vEasy::DatastoreCluster](https://github.com/emergy/vEasy/wiki/vEasy::DatastoreCluster) to make the function call. | Yes |
 
 ######Return Values
 
@@ -199,7 +199,7 @@ Returns datastore cluster's I/O load imbalance threshold which tells that Storag
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::DatastoreCluster](https://github.com/aaremiz/vEasy/wiki/vEasy::DatastoreCluster) to make the function call. | Yes |
+| ref | Reference to the [vEasy::DatastoreCluster](https://github.com/emergy/vEasy/wiki/vEasy::DatastoreCluster) to make the function call. | Yes |
 
 ######Return Values
 
@@ -218,7 +218,7 @@ Checks if Storage DRS is enabled in the datastore cluster.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::DatastoreCluster](https://github.com/aaremiz/vEasy/wiki/vEasy::DatastoreCluster) to make the function call. | Yes |
+| ref | Reference to the [vEasy::DatastoreCluster](https://github.com/emergy/vEasy/wiki/vEasy::DatastoreCluster) to make the function call. | Yes |
 
 ######Return Values
 
@@ -237,7 +237,7 @@ Checks if I/O load balancing is enabled in the datastore cluster.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::DatastoreCluster](https://github.com/aaremiz/vEasy/wiki/vEasy::DatastoreCluster) to make the function call. | Yes |
+| ref | Reference to the [vEasy::DatastoreCluster](https://github.com/emergy/vEasy/wiki/vEasy::DatastoreCluster) to make the function call. | Yes |
 
 ######Return Values
 
@@ -256,7 +256,7 @@ Returns the level of automation used in virtual machine migration between datast
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::DatastoreCluster](https://github.com/aaremiz/vEasy/wiki/vEasy::DatastoreCluster) to make the function call. | Yes |
+| ref | Reference to the [vEasy::DatastoreCluster](https://github.com/emergy/vEasy/wiki/vEasy::DatastoreCluster) to make the function call. | Yes |
 
 ######Return Values
 
@@ -275,8 +275,8 @@ Adds a new datastore to the datastore cluster.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::DatastoreCluster](https://github.com/aaremiz/vEasy/wiki/vEasy::DatastoreCluster) to make the function call. | Yes |
-| [vEasy::Datastore](https://github.com/aaremiz/vEasy/wiki/vEasy::Datastore) | [vEasy::Datastore](https://github.com/aaremiz/vEasy/wiki/vEasy::Datastore) object | Yes |
+| ref | Reference to the [vEasy::DatastoreCluster](https://github.com/emergy/vEasy/wiki/vEasy::DatastoreCluster) to make the function call. | Yes |
+| [vEasy::Datastore](https://github.com/emergy/vEasy/wiki/vEasy::Datastore) | [vEasy::Datastore](https://github.com/emergy/vEasy/wiki/vEasy::Datastore) object | Yes |
 
 ######Return Values
 
@@ -295,14 +295,14 @@ Function used internally to reconfigure datastore cluster.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::DatastoreCluster](https://github.com/aaremiz/vEasy/wiki/vEasy::DatastoreCluster) to make the function call. | Yes |
+| ref | Reference to the [vEasy::DatastoreCluster](https://github.com/emergy/vEasy/wiki/vEasy::DatastoreCluster) to make the function call. | Yes |
 | StorageDrsConfigSpec | VMware API object | Yes |
 
 ######Return Values
 
 | Type | Description | Value |
 | :--- | :--- | :--- |
-| [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) | [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) object | ref |
+| [vEasy::Task](https://github.com/emergy/vEasy/wiki/vEasy::Task) | [vEasy::Task](https://github.com/emergy/vEasy/wiki/vEasy::Task) object | ref |
 | boolean | Failure | 0 |
 
 _________________________
@@ -315,13 +315,13 @@ Enables Storage DRS in the datastore cluster.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::DatastoreCluster](https://github.com/aaremiz/vEasy/wiki/vEasy::DatastoreCluster) to make the function call. | Yes |
+| ref | Reference to the [vEasy::DatastoreCluster](https://github.com/emergy/vEasy/wiki/vEasy::DatastoreCluster) to make the function call. | Yes |
 
 ######Return Values
 
 | Type | Description | Value |
 | :--- | :--- | :--- |
-| [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) | [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) object | ref |
+| [vEasy::Task](https://github.com/emergy/vEasy/wiki/vEasy::Task) | [vEasy::Task](https://github.com/emergy/vEasy/wiki/vEasy::Task) object | ref |
 | boolean | Failure | 0 |
 
 _________________________
@@ -334,13 +334,13 @@ Disables Storage DRS in the datastore cluster.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::DatastoreCluster](https://github.com/aaremiz/vEasy/wiki/vEasy::DatastoreCluster) to make the function call. | Yes |
+| ref | Reference to the [vEasy::DatastoreCluster](https://github.com/emergy/vEasy/wiki/vEasy::DatastoreCluster) to make the function call. | Yes |
 
 ######Return Values
 
 | Type | Description | Value |
 | :--- | :--- | :--- |
-| [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) | [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) object | ref |
+| [vEasy::Task](https://github.com/emergy/vEasy/wiki/vEasy::Task) | [vEasy::Task](https://github.com/emergy/vEasy/wiki/vEasy::Task) object | ref |
 | boolean | Failure | 0 |
 
 _________________________
@@ -353,13 +353,13 @@ Enables I/O load balancing in the datastore cluster.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::DatastoreCluster](https://github.com/aaremiz/vEasy/wiki/vEasy::DatastoreCluster) to make the function call. | Yes |
+| ref | Reference to the [vEasy::DatastoreCluster](https://github.com/emergy/vEasy/wiki/vEasy::DatastoreCluster) to make the function call. | Yes |
 
 ######Return Values
 
 | Type | Description | Value |
 | :--- | :--- | :--- |
-| [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) | [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) object | ref |
+| [vEasy::Task](https://github.com/emergy/vEasy/wiki/vEasy::Task) | [vEasy::Task](https://github.com/emergy/vEasy/wiki/vEasy::Task) object | ref |
 | boolean | Failure | 0 |
 
 _________________________
@@ -372,13 +372,13 @@ Disable I/O load balancing in the datastore cluster.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::DatastoreCluster](https://github.com/aaremiz/vEasy/wiki/vEasy::DatastoreCluster) to make the function call. | Yes |
+| ref | Reference to the [vEasy::DatastoreCluster](https://github.com/emergy/vEasy/wiki/vEasy::DatastoreCluster) to make the function call. | Yes |
 
 ######Return Values
 
 | Type | Description | Value |
 | :--- | :--- | :--- |
-| [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) | [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) object | ref |
+| [vEasy::Task](https://github.com/emergy/vEasy/wiki/vEasy::Task) | [vEasy::Task](https://github.com/emergy/vEasy/wiki/vEasy::Task) object | ref |
 | boolean | Failure | 0 |
 
 _________________________
@@ -391,13 +391,13 @@ Sets Storage DRS level to automated.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::DatastoreCluster](https://github.com/aaremiz/vEasy/wiki/vEasy::DatastoreCluster) to make the function call. | Yes |
+| ref | Reference to the [vEasy::DatastoreCluster](https://github.com/emergy/vEasy/wiki/vEasy::DatastoreCluster) to make the function call. | Yes |
 
 ######Return Values
 
 | Type | Description | Value |
 | :--- | :--- | :--- |
-| [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) | [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) object | ref |
+| [vEasy::Task](https://github.com/emergy/vEasy/wiki/vEasy::Task) | [vEasy::Task](https://github.com/emergy/vEasy/wiki/vEasy::Task) object | ref |
 | boolean | Failure | 0 |
 
 _________________________
@@ -410,13 +410,13 @@ Sets Storage DRS level to manual.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::DatastoreCluster](https://github.com/aaremiz/vEasy/wiki/vEasy::DatastoreCluster) to make the function call. | Yes |
+| ref | Reference to the [vEasy::DatastoreCluster](https://github.com/emergy/vEasy/wiki/vEasy::DatastoreCluster) to make the function call. | Yes |
 
 ######Return Values
 
 | Type | Description | Value |
 | :--- | :--- | :--- |
-| [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) | [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) object | ref |
+| [vEasy::Task](https://github.com/emergy/vEasy/wiki/vEasy::Task) | [vEasy::Task](https://github.com/emergy/vEasy/wiki/vEasy::Task) object | ref |
 | boolean | Failure | 0 |
 
 _________________________
@@ -429,13 +429,13 @@ Storage DRS should move entire virtual machines when doing capacity load balanci
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::DatastoreCluster](https://github.com/aaremiz/vEasy/wiki/vEasy::DatastoreCluster) to make the function call. | Yes |
+| ref | Reference to the [vEasy::DatastoreCluster](https://github.com/emergy/vEasy/wiki/vEasy::DatastoreCluster) to make the function call. | Yes |
 
 ######Return Values
 
 | Type | Description | Value |
 | :--- | :--- | :--- |
-| [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) | [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) object | ref |
+| [vEasy::Task](https://github.com/emergy/vEasy/wiki/vEasy::Task) | [vEasy::Task](https://github.com/emergy/vEasy/wiki/vEasy::Task) object | ref |
 | boolean | Failure | 0 |
 
 _________________________
@@ -448,13 +448,13 @@ Storage DRS can move individual virtual disks when doing capacity load balancing
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::DatastoreCluster](https://github.com/aaremiz/vEasy/wiki/vEasy::DatastoreCluster) to make the function call. | Yes |
+| ref | Reference to the [vEasy::DatastoreCluster](https://github.com/emergy/vEasy/wiki/vEasy::DatastoreCluster) to make the function call. | Yes |
 
 ######Return Values
 
 | Type | Description | Value |
 | :--- | :--- | :--- |
-| [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) | [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) object | ref |
+| [vEasy::Task](https://github.com/emergy/vEasy/wiki/vEasy::Task) | [vEasy::Task](https://github.com/emergy/vEasy/wiki/vEasy::Task) object | ref |
 | boolean | Failure | 0 |
 
 _________________________
@@ -467,14 +467,14 @@ Specify the interval that storage DRS runs to load balance the datastore cluster
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::DatastoreCluster](https://github.com/aaremiz/vEasy/wiki/vEasy::DatastoreCluster) to make the function call. | Yes |
+| ref | Reference to the [vEasy::DatastoreCluster](https://github.com/emergy/vEasy/wiki/vEasy::DatastoreCluster) to make the function call. | Yes |
 | int | Time interval | Yes |
 
 ######Return Values
 
 | Type | Description | Value |
 | :--- | :--- | :--- |
-| [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) | [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) object | ref |
+| [vEasy::Task](https://github.com/emergy/vEasy/wiki/vEasy::Task) | [vEasy::Task](https://github.com/emergy/vEasy/wiki/vEasy::Task) object | ref |
 | boolean | Failure | 0 |
 
 _________________________
@@ -487,14 +487,14 @@ Changes datastore cluster's minimum space utilization difference which tells tha
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::DatastoreCluster](https://github.com/aaremiz/vEasy/wiki/vEasy::DatastoreCluster) to make the function call. | Yes |
+| ref | Reference to the [vEasy::DatastoreCluster](https://github.com/emergy/vEasy/wiki/vEasy::DatastoreCluster) to make the function call. | Yes |
 | int | Percentage 1-50% | Yes |
 
 ######Return Values
 
 | Type | Description | Value |
 | :--- | :--- | :--- |
-| [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) | [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) object | ref |
+| [vEasy::Task](https://github.com/emergy/vEasy/wiki/vEasy::Task) | [vEasy::Task](https://github.com/emergy/vEasy/wiki/vEasy::Task) object | ref |
 | boolean | Failure | 0 |
 
 _________________________
@@ -507,14 +507,14 @@ Changes datastore clusters space utilization threshold. Storage DRS makes storag
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::DatastoreCluster](https://github.com/aaremiz/vEasy/wiki/vEasy::DatastoreCluster) to make the function call. | Yes |
+| ref | Reference to the [vEasy::DatastoreCluster](https://github.com/emergy/vEasy/wiki/vEasy::DatastoreCluster) to make the function call. | Yes |
 | int | Percentage 50-100% | Yes |
 
 ######Return Values
 
 | Type | Description | Value |
 | :--- | :--- | :--- |
-| [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) | [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) object | ref |
+| [vEasy::Task](https://github.com/emergy/vEasy/wiki/vEasy::Task) | [vEasy::Task](https://github.com/emergy/vEasy/wiki/vEasy::Task) object | ref |
 | boolean | Failure | 0 |
 
 _________________________
@@ -527,14 +527,14 @@ Changes datastore cluster's I/O latency threshold which tells that Storage DRS m
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::DatastoreCluster](https://github.com/aaremiz/vEasy/wiki/vEasy::DatastoreCluster) to make the function call. | Yes |
+| ref | Reference to the [vEasy::DatastoreCluster](https://github.com/emergy/vEasy/wiki/vEasy::DatastoreCluster) to make the function call. | Yes |
 | int | Milliseconds, 5-100 ms | Yes |
 
 ######Return Values
 
 | Type | Description | Value |
 | :--- | :--- | :--- |
-| [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) | [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) object | ref |
+| [vEasy::Task](https://github.com/emergy/vEasy/wiki/vEasy::Task) | [vEasy::Task](https://github.com/emergy/vEasy/wiki/vEasy::Task) object | ref |
 | boolean | Failure | 0 |
 
 _________________________
@@ -547,14 +547,14 @@ Changes datastore cluster's I/O load imbalance threshold which tells that Storag
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::DatastoreCluster](https://github.com/aaremiz/vEasy/wiki/vEasy::DatastoreCluster) to make the function call. | Yes |
+| ref | Reference to the [vEasy::DatastoreCluster](https://github.com/emergy/vEasy/wiki/vEasy::DatastoreCluster) to make the function call. | Yes |
 | int | Value between 1-25, 1 = agressive, 25 = conservative | Yes |
 
 ######Return Values
 
 | Type | Description | Value |
 | :--- | :--- | :--- |
-| [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) | [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) object | ref |
+| [vEasy::Task](https://github.com/emergy/vEasy/wiki/vEasy::Task) | [vEasy::Task](https://github.com/emergy/vEasy/wiki/vEasy::Task) object | ref |
 | boolean | Failure | 0 |
 
 _________________________

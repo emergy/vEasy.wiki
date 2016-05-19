@@ -4,7 +4,7 @@ Representation of a single VMware vSphere DistributedVirtualSwitch.
 
 ######Extends:
 
-* [vEasy::Entity](https://github.com/aaremiz/vEasy/wiki/vEasy::Entity)
+* [vEasy::Entity](https://github.com/emergy/vEasy/wiki/vEasy::Entity)
 
 
 #####Functions
@@ -47,34 +47,34 @@ _________
 
 ###new()
 
-Constructor for [vEasy::DistributedVirtualSwitch](https://github.com/aaremiz/vEasy/wiki/vEasy::DistributedVirtualSwitch) object.
+Constructor for [vEasy::DistributedVirtualSwitch](https://github.com/emergy/vEasy/wiki/vEasy::DistributedVirtualSwitch) object.
 
 ######Paremeters
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
 | string | Package name, Automatically set. | Yes |
-| [vEasy::Connect](https://github.com/aaremiz/vEasy/wiki/vEasy::Connect) | [vEasy::Connect](https://github.com/aaremiz/vEasy/wiki/vEasy::Connect) object | Yes |
+| [vEasy::Connect](https://github.com/emergy/vEasy/wiki/vEasy::Connect) | [vEasy::Connect](https://github.com/emergy/vEasy/wiki/vEasy::Connect) object | Yes |
 | ManagedObjectReference, view to a DistributedVirtualSwitch or the name of the Entity. | Entity identification info | Yes |
 
 ######Return Values
 
 | Type | Description | Value |
 | :--- | :--- | :--- |
-| [vEasy::DistributedVirtualSwitch](https://github.com/aaremiz/vEasy/wiki/vEasy::DistributedVirtualSwitch) | Successfully created object. | ref |
+| [vEasy::DistributedVirtualSwitch](https://github.com/emergy/vEasy/wiki/vEasy::DistributedVirtualSwitch) | Successfully created object. | ref |
 | int | Failure | 0 |
 
 _________________________
 
 ###DESTROY()
 
-Destructor for [vEasy::DistributedVirtualSwitch](https://github.com/aaremiz/vEasy/wiki/vEasy::DistributedVirtualSwitch) object.
+Destructor for [vEasy::DistributedVirtualSwitch](https://github.com/emergy/vEasy/wiki/vEasy::DistributedVirtualSwitch) object.
 
 ######Paremeters
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::DistributedVirtualSwitch](https://github.com/aaremiz/vEasy/wiki/vEasy::DistributedVirtualSwitch) to make the fuction call. | Yes |
+| ref | Reference to the [vEasy::DistributedVirtualSwitch](https://github.com/emergy/vEasy/wiki/vEasy::DistributedVirtualSwitch) to make the fuction call. | Yes |
 
 ######Return Values
 
@@ -91,13 +91,13 @@ Function that returns HostSystem related to this DistributedVirtualSwitch.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::DistributedVirtualSwitch](https://github.com/aaremiz/vEasy/wiki/vEasy::DistributedVirtualSwitch) to make the function call. | Yes |
+| self | Reference to the [vEasy::DistributedVirtualSwitch](https://github.com/emergy/vEasy/wiki/vEasy::DistributedVirtualSwitch) to make the function call. | Yes |
 
 ######Return Values
 
 | Type | Description | Value |
 | :--- | :--- | :--- |
-| [vEasy::HostSystem](https://github.com/aaremiz/vEasy/wiki/vEasy::HostSystem)[] | Array reference to [vEasy::HostSystem](https://github.com/aaremiz/vEasy/wiki/vEasy::HostSystem) objects. | ref |
+| [vEasy::HostSystem](https://github.com/emergy/vEasy/wiki/vEasy::HostSystem)[] | Array reference to [vEasy::HostSystem](https://github.com/emergy/vEasy/wiki/vEasy::HostSystem) objects. | ref |
 
 _________________________
 
@@ -109,13 +109,13 @@ Function that returns VirtualMachines related to this DistributedVirtualSwitch.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::DistributedVirtualSwitch](https://github.com/aaremiz/vEasy/wiki/vEasy::DistributedVirtualSwitch) to make the function call. | Yes |
+| self | Reference to the [vEasy::DistributedVirtualSwitch](https://github.com/emergy/vEasy/wiki/vEasy::DistributedVirtualSwitch) to make the function call. | Yes |
 
 ######Return Values
 
 | Type | Description | Value |
 | :--- | :--- | :--- |
-| [vEasy::VirtualMachine](https://github.com/aaremiz/vEasy/wiki/vEasy::VirtualMachine)[] | Array reference to [vEasy::VirtualMachine](https://github.com/aaremiz/vEasy/wiki/vEasy::VirtualMachine) objects. | ref |
+| [vEasy::VirtualMachine](https://github.com/emergy/vEasy/wiki/vEasy::VirtualMachine)[] | Array reference to [vEasy::VirtualMachine](https://github.com/emergy/vEasy/wiki/vEasy::VirtualMachine) objects. | ref |
 
 _________________________
 
@@ -127,13 +127,13 @@ Function that returns distributed virtual porthgroups related to the Distributed
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::DistributedVirtualSwitch](https://github.com/aaremiz/vEasy/wiki/vEasy::DistributedVirtualSwitch) to make the function call. | Yes |
+| ref | Reference to the [vEasy::DistributedVirtualSwitch](https://github.com/emergy/vEasy/wiki/vEasy::DistributedVirtualSwitch) to make the function call. | Yes |
 
 ######Return Values
 
 | Type | Description | Value |
 | :--- | :--- | :--- |
-| [vEasy::DistributedVirtualPortgroup](https://github.com/aaremiz/vEasy/wiki/vEasy::DistributedVirtualPortgroup)[] | Array reference to [vEasy::VirtualMachine](https://github.com/aaremiz/vEasy/wiki/vEasy::VirtualMachine) objects. | ref |
+| [vEasy::DistributedVirtualPortgroup](https://github.com/emergy/vEasy/wiki/vEasy::DistributedVirtualPortgroup)[] | Array reference to [vEasy::VirtualMachine](https://github.com/emergy/vEasy/wiki/vEasy::VirtualMachine) objects. | ref |
 
 _________________________
 
@@ -145,7 +145,7 @@ _________________________
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::DistributedVirtualSwitch](https://github.com/aaremiz/vEasy/wiki/vEasy::DistributedVirtualSwitch) to make the function call. | Yes |
+| ref | Reference to the [vEasy::DistributedVirtualSwitch](https://github.com/emergy/vEasy/wiki/vEasy::DistributedVirtualSwitch) to make the function call. | Yes |
 | name |  | No |
 
 ######Return Values
@@ -165,7 +165,7 @@ Returns the value of the name field of Administrator contact information for the
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::DistributedVirtualSwitch](https://github.com/aaremiz/vEasy/wiki/vEasy::DistributedVirtualSwitch) to make the function call. | Yes |
+| ref | Reference to the [vEasy::DistributedVirtualSwitch](https://github.com/emergy/vEasy/wiki/vEasy::DistributedVirtualSwitch) to make the function call. | Yes |
 
 ######Return Values
 
@@ -184,7 +184,7 @@ Returns the value of the other details field of Administrator contact informatio
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::DistributedVirtualSwitch](https://github.com/aaremiz/vEasy/wiki/vEasy::DistributedVirtualSwitch) to make the function call. | Yes |
+| ref | Reference to the [vEasy::DistributedVirtualSwitch](https://github.com/emergy/vEasy/wiki/vEasy::DistributedVirtualSwitch) to make the function call. | Yes |
 
 ######Return Values
 
@@ -203,7 +203,7 @@ Returns the value of the annotation notes of the DistributedVirtualSwitch.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::DistributedVirtualSwitch](https://github.com/aaremiz/vEasy/wiki/vEasy::DistributedVirtualSwitch) to make the function call. | Yes |
+| ref | Reference to the [vEasy::DistributedVirtualSwitch](https://github.com/emergy/vEasy/wiki/vEasy::DistributedVirtualSwitch) to make the function call. | Yes |
 
 ######Return Values
 
@@ -222,7 +222,7 @@ Returns the current amount of ports in the DistributedVirtualSwitch.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::DistributedVirtualSwitch](https://github.com/aaremiz/vEasy/wiki/vEasy::DistributedVirtualSwitch) to make the function call. | Yes |
+| ref | Reference to the [vEasy::DistributedVirtualSwitch](https://github.com/emergy/vEasy/wiki/vEasy::DistributedVirtualSwitch) to make the function call. | Yes |
 
 ######Return Values
 
@@ -240,7 +240,7 @@ Returns the maximum allowed amount of ports in the DistributedVirtualSwitch.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::DistributedVirtualSwitch](https://github.com/aaremiz/vEasy/wiki/vEasy::DistributedVirtualSwitch) to make the function call. | Yes |
+| ref | Reference to the [vEasy::DistributedVirtualSwitch](https://github.com/emergy/vEasy/wiki/vEasy::DistributedVirtualSwitch) to make the function call. | Yes |
 
 ######Return Values
 
@@ -258,7 +258,7 @@ Returns the version of the DistributedVirtualSwitch.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::DistributedVirtualSwitch](https://github.com/aaremiz/vEasy/wiki/vEasy::DistributedVirtualSwitch) to make the function call. | Yes |
+| ref | Reference to the [vEasy::DistributedVirtualSwitch](https://github.com/emergy/vEasy/wiki/vEasy::DistributedVirtualSwitch) to make the function call. | Yes |
 
 ######Return Values
 
@@ -277,7 +277,7 @@ Returns the date when the DistributedVirtualSwitch was created.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::DistributedVirtualSwitch](https://github.com/aaremiz/vEasy/wiki/vEasy::DistributedVirtualSwitch) to make the function call. | Yes |
+| ref | Reference to the [vEasy::DistributedVirtualSwitch](https://github.com/emergy/vEasy/wiki/vEasy::DistributedVirtualSwitch) to make the function call. | Yes |
 
 ######Return Values
 
@@ -295,7 +295,7 @@ Returns the UUID of the DistributedVirtualSwitch.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::DistributedVirtualSwitch](https://github.com/aaremiz/vEasy/wiki/vEasy::DistributedVirtualSwitch) to make the fuction call. | Yes |
+| ref | Reference to the [vEasy::DistributedVirtualSwitch](https://github.com/emergy/vEasy/wiki/vEasy::DistributedVirtualSwitch) to make the fuction call. | Yes |
 
 ######Return Values
 
@@ -313,7 +313,7 @@ Checks if network I/O control is enabled in the DistributedVirtualSwitch.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::DistributedVirtualSwitch](https://github.com/aaremiz/vEasy/wiki/vEasy::DistributedVirtualSwitch) to make the function call. | Yes |
+| ref | Reference to the [vEasy::DistributedVirtualSwitch](https://github.com/emergy/vEasy/wiki/vEasy::DistributedVirtualSwitch) to make the function call. | Yes |
 
 ######Return Values
 
@@ -332,7 +332,7 @@ Returns array reference containing all VLANs used in the DistributedVirtualSwitc
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::DistributedVirtualSwitch](https://github.com/aaremiz/vEasy/wiki/vEasy::DistributedVirtualSwitch) to make the function call. | Yes |
+| ref | Reference to the [vEasy::DistributedVirtualSwitch](https://github.com/emergy/vEasy/wiki/vEasy::DistributedVirtualSwitch) to make the function call. | Yes |
 
 ######Return Values
 
@@ -351,8 +351,8 @@ Function used mostly internally.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::DistributedVirtualSwitch](https://github.com/aaremiz/vEasy/wiki/vEasy::DistributedVirtualSwitch) to make the function call. | Yes |
-| [vEasy::HostSystem](https://github.com/aaremiz/vEasy/wiki/vEasy::HostSystem) | [vEasy::HostSystem](https://github.com/aaremiz/vEasy/wiki/vEasy::HostSystem) object | Yes |
+| ref | Reference to the [vEasy::DistributedVirtualSwitch](https://github.com/emergy/vEasy/wiki/vEasy::DistributedVirtualSwitch) to make the function call. | Yes |
+| [vEasy::HostSystem](https://github.com/emergy/vEasy/wiki/vEasy::HostSystem) | [vEasy::HostSystem](https://github.com/emergy/vEasy/wiki/vEasy::HostSystem) object | Yes |
 
 ######Return Values
 
@@ -371,8 +371,8 @@ Function used mostly internally.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::DistributedVirtualSwitch](https://github.com/aaremiz/vEasy/wiki/vEasy::DistributedVirtualSwitch) to make the function call. | Yes |
-| [vEasy::HostSystem](https://github.com/aaremiz/vEasy/wiki/vEasy::HostSystem) | [vEasy::HostSystem](https://github.com/aaremiz/vEasy/wiki/vEasy::HostSystem) object | Yes |
+| ref | Reference to the [vEasy::DistributedVirtualSwitch](https://github.com/emergy/vEasy/wiki/vEasy::DistributedVirtualSwitch) to make the function call. | Yes |
+| [vEasy::HostSystem](https://github.com/emergy/vEasy/wiki/vEasy::HostSystem) | [vEasy::HostSystem](https://github.com/emergy/vEasy/wiki/vEasy::HostSystem) object | Yes |
 | string | Host Physical NIC | Yes |
 
 ######Return Values
@@ -392,14 +392,14 @@ Function that creates a new DistributedVirtualPortgroup
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::DistributedVirtualSwitch](https://github.com/aaremiz/vEasy/wiki/vEasy::DistributedVirtualSwitch) to make the function call. | Yes |
+| ref | Reference to the [vEasy::DistributedVirtualSwitch](https://github.com/emergy/vEasy/wiki/vEasy::DistributedVirtualSwitch) to make the function call. | Yes |
 | string | Name of the portgroup | Yes |
 
 ######Return Values
 
 | Type | Description | Value |
 | :--- | :--- | :--- |
-| [vEasy::DistributedVirtualPortgroup](https://github.com/aaremiz/vEasy/wiki/vEasy::DistributedVirtualPortgroup) | [vEasy::DistributedVirtualPortgroup](https://github.com/aaremiz/vEasy/wiki/vEasy::DistributedVirtualPortgroup) object | ref |
+| [vEasy::DistributedVirtualPortgroup](https://github.com/emergy/vEasy/wiki/vEasy::DistributedVirtualPortgroup) | [vEasy::DistributedVirtualPortgroup](https://github.com/emergy/vEasy/wiki/vEasy::DistributedVirtualPortgroup) object | ref |
 | boolean | Failure | false |
 
 _________________________
@@ -412,7 +412,7 @@ Creates a new network resource pool.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::DistributedVirtualSwitch](https://github.com/aaremiz/vEasy/wiki/vEasy::DistributedVirtualSwitch) to make the function call. | Yes |
+| ref | Reference to the [vEasy::DistributedVirtualSwitch](https://github.com/emergy/vEasy/wiki/vEasy::DistributedVirtualSwitch) to make the function call. | Yes |
 | string | Resourcepool name | Yes |
 
 ######Return Values
@@ -432,7 +432,7 @@ Removes an existing network resource pool.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::DistributedVirtualSwitch](https://github.com/aaremiz/vEasy/wiki/vEasy::DistributedVirtualSwitch) to make the function call. | Yes |
+| ref | Reference to the [vEasy::DistributedVirtualSwitch](https://github.com/emergy/vEasy/wiki/vEasy::DistributedVirtualSwitch) to make the function call. | Yes |
 | string | Resourcepool name | Yes |
 
 ######Return Values
@@ -452,7 +452,7 @@ Enabled network I/O control in the DistributedVirtualSwitch.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::DistributedVirtualSwitch](https://github.com/aaremiz/vEasy/wiki/vEasy::DistributedVirtualSwitch) to make the function call. | Yes |
+| ref | Reference to the [vEasy::DistributedVirtualSwitch](https://github.com/emergy/vEasy/wiki/vEasy::DistributedVirtualSwitch) to make the function call. | Yes |
 
 ######Return Values
 
@@ -471,7 +471,7 @@ Disables network I/O control in the DistributedVirtualSwitch.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::DistributedVirtualSwitch](https://github.com/aaremiz/vEasy/wiki/vEasy::DistributedVirtualSwitch) to make the function call. | Yes |
+| ref | Reference to the [vEasy::DistributedVirtualSwitch](https://github.com/emergy/vEasy/wiki/vEasy::DistributedVirtualSwitch) to make the function call. | Yes |
 
 ######Return Values
 
@@ -490,13 +490,13 @@ Updates DistributedVirtualSwitch's configs to host proxy switches.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::DistributedVirtualSwitch](https://github.com/aaremiz/vEasy/wiki/vEasy::DistributedVirtualSwitch) to make the function call. | Yes |
+| ref | Reference to the [vEasy::DistributedVirtualSwitch](https://github.com/emergy/vEasy/wiki/vEasy::DistributedVirtualSwitch) to make the function call. | Yes |
 
 ######Return Values
 
 | Type | Description | Value |
 | :--- | :--- | :--- |
-| [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) | [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) object | ref |
+| [vEasy::Task](https://github.com/emergy/vEasy/wiki/vEasy::Task) | [vEasy::Task](https://github.com/emergy/vEasy/wiki/vEasy::Task) object | ref |
 | boolean | Failure | false |
 
 _________________________
@@ -509,14 +509,14 @@ Function used mostly internally.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::DistributedVirtualSwitch](https://github.com/aaremiz/vEasy/wiki/vEasy::DistributedVirtualSwitch) to make the function call. | Yes |
+| ref | Reference to the [vEasy::DistributedVirtualSwitch](https://github.com/emergy/vEasy/wiki/vEasy::DistributedVirtualSwitch) to make the function call. | Yes |
 | VMwareDVSConfigSpec | API object | Yes |
 
 ######Return Values
 
 | Type | Description | Value |
 | :--- | :--- | :--- |
-| [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) | [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) object | ref |
+| [vEasy::Task](https://github.com/emergy/vEasy/wiki/vEasy::Task) | [vEasy::Task](https://github.com/emergy/vEasy/wiki/vEasy::Task) object | ref |
 | boolean | Failure | false |
 
 _________________________
@@ -529,14 +529,14 @@ Adds annotation notes to the DistributedVirtualSwitch.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::DistributedVirtualSwitch](https://github.com/aaremiz/vEasy/wiki/vEasy::DistributedVirtualSwitch) to make the function call. | Yes |
+| ref | Reference to the [vEasy::DistributedVirtualSwitch](https://github.com/emergy/vEasy/wiki/vEasy::DistributedVirtualSwitch) to make the function call. | Yes |
 | string | Note | Yes |
 
 ######Return Values
 
 | Type | Description | Value |
 | :--- | :--- | :--- |
-| [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) | [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) object | ref |
+| [vEasy::Task](https://github.com/emergy/vEasy/wiki/vEasy::Task) | [vEasy::Task](https://github.com/emergy/vEasy/wiki/vEasy::Task) object | ref |
 | boolean | Failure | false |
 
 _________________________
@@ -549,14 +549,14 @@ Sets administration contact information name to the DistributedVirtualSwitch.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::DistributedVirtualSwitch](https://github.com/aaremiz/vEasy/wiki/vEasy::DistributedVirtualSwitch) to make the function call. | Yes |
+| ref | Reference to the [vEasy::DistributedVirtualSwitch](https://github.com/emergy/vEasy/wiki/vEasy::DistributedVirtualSwitch) to make the function call. | Yes |
 | string | Admin name | Yes |
 
 ######Return Values
 
 | Type | Description | Value |
 | :--- | :--- | :--- |
-| [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) | [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) object | ref |
+| [vEasy::Task](https://github.com/emergy/vEasy/wiki/vEasy::Task) | [vEasy::Task](https://github.com/emergy/vEasy/wiki/vEasy::Task) object | ref |
 | boolean | Failure | false |
 
 _________________________
@@ -569,14 +569,14 @@ Sets administration contact information Other details value to the DistributedVi
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::DistributedVirtualSwitch](https://github.com/aaremiz/vEasy/wiki/vEasy::DistributedVirtualSwitch) to make the function call. | Yes |
+| ref | Reference to the [vEasy::DistributedVirtualSwitch](https://github.com/emergy/vEasy/wiki/vEasy::DistributedVirtualSwitch) to make the function call. | Yes |
 | string | Other details field | Yes |
 
 ######Return Values
 
 | Type | Description | Value |
 | :--- | :--- | :--- |
-| [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) | [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) object | ref |
+| [vEasy::Task](https://github.com/emergy/vEasy/wiki/vEasy::Task) | [vEasy::Task](https://github.com/emergy/vEasy/wiki/vEasy::Task) object | ref |
 | boolean | Failure | false |
 
 _________________________
@@ -589,7 +589,7 @@ Sets amount host proxy switch uplinks in the DistributedVirtualSwitch
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::DistributedVirtualSwitch](https://github.com/aaremiz/vEasy/wiki/vEasy::DistributedVirtualSwitch) to make the function call. | Yes |
+| ref | Reference to the [vEasy::DistributedVirtualSwitch](https://github.com/emergy/vEasy/wiki/vEasy::DistributedVirtualSwitch) to make the function call. | Yes |
 | int | Amount of uplinks per proxy switch | Yes |
 | string | Prefix for the uplink naming (default Uplink) | No |
 
@@ -597,7 +597,7 @@ Sets amount host proxy switch uplinks in the DistributedVirtualSwitch
 
 | Type | Description | Value |
 | :--- | :--- | :--- |
-| [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) | [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) object | ref |
+| [vEasy::Task](https://github.com/emergy/vEasy/wiki/vEasy::Task) | [vEasy::Task](https://github.com/emergy/vEasy/wiki/vEasy::Task) object | ref |
 | boolean | Failure | false |
 
 _________________________
@@ -610,14 +610,14 @@ Adds host to the DistributedVirtualSwitch. This function only creates the HostPr
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::DistributedVirtualSwitch](https://github.com/aaremiz/vEasy/wiki/vEasy::DistributedVirtualSwitch) to make the function call. | Yes |
-| [vEasy::HostSystem](https://github.com/aaremiz/vEasy/wiki/vEasy::HostSystem) | [vEasy::HostSystem](https://github.com/aaremiz/vEasy/wiki/vEasy::HostSystem) object | Yes |
+| ref | Reference to the [vEasy::DistributedVirtualSwitch](https://github.com/emergy/vEasy/wiki/vEasy::DistributedVirtualSwitch) to make the function call. | Yes |
+| [vEasy::HostSystem](https://github.com/emergy/vEasy/wiki/vEasy::HostSystem) | [vEasy::HostSystem](https://github.com/emergy/vEasy/wiki/vEasy::HostSystem) object | Yes |
 
 ######Return Values
 
 | Type | Description | Value |
 | :--- | :--- | :--- |
-| [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) | [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) object | ref |
+| [vEasy::Task](https://github.com/emergy/vEasy/wiki/vEasy::Task) | [vEasy::Task](https://github.com/emergy/vEasy/wiki/vEasy::Task) object | ref |
 | boolean | Failure | false |
 
 _________________________
@@ -630,14 +630,14 @@ Removes host from DistributedVirtualSwitch.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::DistributedVirtualSwitch](https://github.com/aaremiz/vEasy/wiki/vEasy::DistributedVirtualSwitch) to make the function call. | Yes |
-| [vEasy::HostSystem](https://github.com/aaremiz/vEasy/wiki/vEasy::HostSystem) | [vEasy::HostSystem](https://github.com/aaremiz/vEasy/wiki/vEasy::HostSystem) object | Yes |
+| ref | Reference to the [vEasy::DistributedVirtualSwitch](https://github.com/emergy/vEasy/wiki/vEasy::DistributedVirtualSwitch) to make the function call. | Yes |
+| [vEasy::HostSystem](https://github.com/emergy/vEasy/wiki/vEasy::HostSystem) | [vEasy::HostSystem](https://github.com/emergy/vEasy/wiki/vEasy::HostSystem) object | Yes |
 
 ######Return Values
 
 | Type | Description | Value |
 | :--- | :--- | :--- |
-| [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) | [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) object | ref |
+| [vEasy::Task](https://github.com/emergy/vEasy/wiki/vEasy::Task) | [vEasy::Task](https://github.com/emergy/vEasy/wiki/vEasy::Task) object | ref |
 | boolean | Failure | false |
 
 _________________________
@@ -650,15 +650,15 @@ Adds host's uplink port to the DistributedVirtualSwitch.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::DistributedVirtualSwitch](https://github.com/aaremiz/vEasy/wiki/vEasy::DistributedVirtualSwitch) to make the function call. | Yes |
-| [vEasy::HostSystem](https://github.com/aaremiz/vEasy/wiki/vEasy::HostSystem) | [vEasy::HostSystem](https://github.com/aaremiz/vEasy/wiki/vEasy::HostSystem) object | Yes |
+| ref | Reference to the [vEasy::DistributedVirtualSwitch](https://github.com/emergy/vEasy/wiki/vEasy::DistributedVirtualSwitch) to make the function call. | Yes |
+| [vEasy::HostSystem](https://github.com/emergy/vEasy/wiki/vEasy::HostSystem) | [vEasy::HostSystem](https://github.com/emergy/vEasy/wiki/vEasy::HostSystem) object | Yes |
 | string | Physical NIC, i.e. vmnic1 | Yes |
 
 ######Return Values
 
 | Type | Description | Value |
 | :--- | :--- | :--- |
-| [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) | [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) object | ref |
+| [vEasy::Task](https://github.com/emergy/vEasy/wiki/vEasy::Task) | [vEasy::Task](https://github.com/emergy/vEasy/wiki/vEasy::Task) object | ref |
 | boolean | Failure | false |
 
 _________________________
@@ -671,15 +671,15 @@ Removes host's uplink port to the DistributedVirtualSwitch.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::DistributedVirtualSwitch](https://github.com/aaremiz/vEasy/wiki/vEasy::DistributedVirtualSwitch) to make the function call. | Yes |
-| [vEasy::HostSystem](https://github.com/aaremiz/vEasy/wiki/vEasy::HostSystem) | [vEasy::HostSystem](https://github.com/aaremiz/vEasy/wiki/vEasy::HostSystem) object | Yes |
+| ref | Reference to the [vEasy::DistributedVirtualSwitch](https://github.com/emergy/vEasy/wiki/vEasy::DistributedVirtualSwitch) to make the function call. | Yes |
+| [vEasy::HostSystem](https://github.com/emergy/vEasy/wiki/vEasy::HostSystem) | [vEasy::HostSystem](https://github.com/emergy/vEasy/wiki/vEasy::HostSystem) object | Yes |
 | string | Physical NIC, i.e. vmnic1 | Yes |
 
 ######Return Values
 
 | Type | Description | Value |
 | :--- | :--- | :--- |
-| [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) | [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) object | ref |
+| [vEasy::Task](https://github.com/emergy/vEasy/wiki/vEasy::Task) | [vEasy::Task](https://github.com/emergy/vEasy/wiki/vEasy::Task) object | ref |
 | boolean | Failure | false |
 
 _________________________

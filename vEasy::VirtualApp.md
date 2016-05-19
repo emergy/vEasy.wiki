@@ -4,7 +4,7 @@ Representation of a single VMware vSphere VirtualApp.
 
 ######Extends:
 
-* [vEasy::ResourcePool](https://github.com/aaremiz/vEasy/wiki/vEasy::ResourcePool)
+* [vEasy::ResourcePool](https://github.com/emergy/vEasy/wiki/vEasy::ResourcePool)
 
 
 #####Functions
@@ -57,34 +57,34 @@ _________
 
 ###new()
 
-Constructor for [vEasy::VirtualApp](https://github.com/aaremiz/vEasy/wiki/vEasy::VirtualApp) object.
+Constructor for [vEasy::VirtualApp](https://github.com/emergy/vEasy/wiki/vEasy::VirtualApp) object.
 
 ######Paremeters
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
 | string | Package name, Automatically set. | Yes |
-| [vEasy::Connect](https://github.com/aaremiz/vEasy/wiki/vEasy::Connect) | [vEasy::Connect](https://github.com/aaremiz/vEasy/wiki/vEasy::Connect) object | Yes |
+| [vEasy::Connect](https://github.com/emergy/vEasy/wiki/vEasy::Connect) | [vEasy::Connect](https://github.com/emergy/vEasy/wiki/vEasy::Connect) object | Yes |
 | ManagedObjectReference, view to a VirtualApp or the name of the Entity. | Entity identification info | Yes |
 
 ######Return Values
 
 | Type | Description | Value |
 | :--- | :--- | :--- |
-| [vEasy::VirtualApp](https://github.com/aaremiz/vEasy/wiki/vEasy::VirtualApp) | Successfully created object. | ref |
+| [vEasy::VirtualApp](https://github.com/emergy/vEasy/wiki/vEasy::VirtualApp) | Successfully created object. | ref |
 | int | Failure | 0 |
 
 _________________________
 
 ###DESTROY()
 
-Destructor for [vEasy::VirtualApp](https://github.com/aaremiz/vEasy/wiki/vEasy::VirtualApp) object.
+Destructor for [vEasy::VirtualApp](https://github.com/emergy/vEasy/wiki/vEasy::VirtualApp) object.
 
 ######Paremeters
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::VirtualApp](https://github.com/aaremiz/vEasy/wiki/vEasy::VirtualApp) to make the function call. | Yes |
+| self | Reference to the [vEasy::VirtualApp](https://github.com/emergy/vEasy/wiki/vEasy::VirtualApp) to make the function call. | Yes |
 
 ######Return Values
 
@@ -101,13 +101,13 @@ Function that returns Networks related to the VirtualApp.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::VirtualApp](https://github.com/aaremiz/vEasy/wiki/vEasy::VirtualApp) to make the function call. | Yes |
+| self | Reference to the [vEasy::VirtualApp](https://github.com/emergy/vEasy/wiki/vEasy::VirtualApp) to make the function call. | Yes |
 
 ######Return Values
 
 | Type | Description | Value |
 | :--- | :--- | :--- |
-| [vEasy::Network](https://github.com/aaremiz/vEasy/wiki/vEasy::Network)[] | Array reference to [vEasy::Network](https://github.com/aaremiz/vEasy/wiki/vEasy::Network) objects. | ref |
+| [vEasy::Network](https://github.com/emergy/vEasy/wiki/vEasy::Network)[] | Array reference to [vEasy::Network](https://github.com/emergy/vEasy/wiki/vEasy::Network) objects. | ref |
 
 _________________________
 
@@ -119,13 +119,13 @@ Function that returns Datastores related to this VirtualApp.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::VirtualApp](https://github.com/aaremiz/vEasy/wiki/vEasy::VirtualApp) to make the function call. | Yes |
+| self | Reference to the [vEasy::VirtualApp](https://github.com/emergy/vEasy/wiki/vEasy::VirtualApp) to make the function call. | Yes |
 
 ######Return Values
 
 | Type | Description | Value |
 | :--- | :--- | :--- |
-| [vEasy::Datastore](https://github.com/aaremiz/vEasy/wiki/vEasy::Datastore)[] | Array reference to [vEasy::Datastore](https://github.com/aaremiz/vEasy/wiki/vEasy::Datastore) objects. | ref |
+| [vEasy::Datastore](https://github.com/emergy/vEasy/wiki/vEasy::Datastore)[] | Array reference to [vEasy::Datastore](https://github.com/emergy/vEasy/wiki/vEasy::Datastore) objects. | ref |
 
 _________________________
 
@@ -137,13 +137,13 @@ Returns the parent VirtualApp. This is only available for nested vApps.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::VirtualApp](https://github.com/aaremiz/vEasy/wiki/vEasy::VirtualApp) to make the function call. | Yes |
+| ref | Reference to the [vEasy::VirtualApp](https://github.com/emergy/vEasy/wiki/vEasy::VirtualApp) to make the function call. | Yes |
 
 ######Return Values
 
 | Type | Description | Value |
 | :--- | :--- | :--- |
-| [vEasy::VirtualApp](https://github.com/aaremiz/vEasy/wiki/vEasy::VirtualApp) | [vEasy::VirtualApp](https://github.com/aaremiz/vEasy/wiki/vEasy::VirtualApp) object | ref |
+| [vEasy::VirtualApp](https://github.com/emergy/vEasy/wiki/vEasy::VirtualApp) | [vEasy::VirtualApp](https://github.com/emergy/vEasy/wiki/vEasy::VirtualApp) object | ref |
 | boolean | Failure | false |
 
 _________________________
@@ -156,13 +156,13 @@ Returns the folder were the parent virtual app is located.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::VirtualApp](https://github.com/aaremiz/vEasy/wiki/vEasy::VirtualApp) to make the function call. | Yes |
+| ref | Reference to the [vEasy::VirtualApp](https://github.com/emergy/vEasy/wiki/vEasy::VirtualApp) to make the function call. | Yes |
 
 ######Return Values
 
 | Type | Description | Value |
 | :--- | :--- | :--- |
-| [vEasy::Folder](https://github.com/aaremiz/vEasy/wiki/vEasy::Folder) | [vEasy::Folder](https://github.com/aaremiz/vEasy/wiki/vEasy::Folder) object. | ref |
+| [vEasy::Folder](https://github.com/emergy/vEasy/wiki/vEasy::Folder) | [vEasy::Folder](https://github.com/emergy/vEasy/wiki/vEasy::Folder) object. | ref |
 
 _________________________
 
@@ -174,7 +174,7 @@ Returns the annotation notes of the virtual app.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::VirtualApp](https://github.com/aaremiz/vEasy/wiki/vEasy::VirtualApp) to make the function call. | Yes |
+| ref | Reference to the [vEasy::VirtualApp](https://github.com/emergy/vEasy/wiki/vEasy::VirtualApp) to make the function call. | Yes |
 
 ######Return Values
 
@@ -193,7 +193,7 @@ Returns the UUID of the virtual app.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::VirtualApp](https://github.com/aaremiz/vEasy/wiki/vEasy::VirtualApp) to make the function call. | Yes |
+| ref | Reference to the [vEasy::VirtualApp](https://github.com/emergy/vEasy/wiki/vEasy::VirtualApp) to make the function call. | Yes |
 
 ######Return Values
 
@@ -212,7 +212,7 @@ Returns the value of the application url field of the virtual app.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::VirtualApp](https://github.com/aaremiz/vEasy/wiki/vEasy::VirtualApp) to make the function call. | Yes |
+| ref | Reference to the [vEasy::VirtualApp](https://github.com/emergy/vEasy/wiki/vEasy::VirtualApp) to make the function call. | Yes |
 
 ######Return Values
 
@@ -231,7 +231,7 @@ Returns the value of the full version field of the virtual app.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::VirtualApp](https://github.com/aaremiz/vEasy/wiki/vEasy::VirtualApp) to make the function call. | Yes |
+| ref | Reference to the [vEasy::VirtualApp](https://github.com/emergy/vEasy/wiki/vEasy::VirtualApp) to make the function call. | Yes |
 
 ######Return Values
 
@@ -250,7 +250,7 @@ Returns product name of the virtual app.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::VirtualApp](https://github.com/aaremiz/vEasy/wiki/vEasy::VirtualApp) to make the function call. | Yes |
+| ref | Reference to the [vEasy::VirtualApp](https://github.com/emergy/vEasy/wiki/vEasy::VirtualApp) to make the function call. | Yes |
 
 ######Return Values
 
@@ -269,7 +269,7 @@ Returns the value of the product url field of the virtual app.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::VirtualApp](https://github.com/aaremiz/vEasy/wiki/vEasy::VirtualApp) to make the function call. | Yes |
+| ref | Reference to the [vEasy::VirtualApp](https://github.com/emergy/vEasy/wiki/vEasy::VirtualApp) to make the function call. | Yes |
 
 ######Return Values
 
@@ -288,7 +288,7 @@ Returns the value of the vendor field of the virtual app.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::VirtualApp](https://github.com/aaremiz/vEasy/wiki/vEasy::VirtualApp) to make the function call. | Yes |
+| ref | Reference to the [vEasy::VirtualApp](https://github.com/emergy/vEasy/wiki/vEasy::VirtualApp) to make the function call. | Yes |
 
 ######Return Values
 
@@ -307,7 +307,7 @@ Returns the value of the vendor url field of the virtual app.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::VirtualApp](https://github.com/aaremiz/vEasy/wiki/vEasy::VirtualApp) to make the function call. | Yes |
+| ref | Reference to the [vEasy::VirtualApp](https://github.com/emergy/vEasy/wiki/vEasy::VirtualApp) to make the function call. | Yes |
 
 ######Return Values
 
@@ -326,7 +326,7 @@ Returns the value of the major version field of the virtual app.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::VirtualApp](https://github.com/aaremiz/vEasy/wiki/vEasy::VirtualApp) to make the function call. | Yes |
+| ref | Reference to the [vEasy::VirtualApp](https://github.com/emergy/vEasy/wiki/vEasy::VirtualApp) to make the function call. | Yes |
 
 ######Return Values
 
@@ -345,13 +345,13 @@ Powers on the virtual app.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::VirtualApp](https://github.com/aaremiz/vEasy/wiki/vEasy::VirtualApp) to make the function call. | Yes |
+| ref | Reference to the [vEasy::VirtualApp](https://github.com/emergy/vEasy/wiki/vEasy::VirtualApp) to make the function call. | Yes |
 
 ######Return Values
 
 | Type | Description | Value |
 | :--- | :--- | :--- |
-| [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) | [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) object. | ref |
+| [vEasy::Task](https://github.com/emergy/vEasy/wiki/vEasy::Task) | [vEasy::Task](https://github.com/emergy/vEasy/wiki/vEasy::Task) object. | ref |
 | boolean | Failure | false |
 
 _________________________
@@ -364,14 +364,14 @@ Powers off the virtual app.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::VirtualApp](https://github.com/aaremiz/vEasy/wiki/vEasy::VirtualApp) to make the function call. | Yes |
+| ref | Reference to the [vEasy::VirtualApp](https://github.com/emergy/vEasy/wiki/vEasy::VirtualApp) to make the function call. | Yes |
 | boolean | Force power off | No |
 
 ######Return Values
 
 | Type | Description | Value |
 | :--- | :--- | :--- |
-| [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) | [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) object. | ref |
+| [vEasy::Task](https://github.com/emergy/vEasy/wiki/vEasy::Task) | [vEasy::Task](https://github.com/emergy/vEasy/wiki/vEasy::Task) object. | ref |
 | boolean | Failure | false |
 
 _________________________
@@ -384,13 +384,13 @@ Suspends the virtual app.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::VirtualApp](https://github.com/aaremiz/vEasy/wiki/vEasy::VirtualApp) to make the function call. | Yes |
+| ref | Reference to the [vEasy::VirtualApp](https://github.com/emergy/vEasy/wiki/vEasy::VirtualApp) to make the function call. | Yes |
 
 ######Return Values
 
 | Type | Description | Value |
 | :--- | :--- | :--- |
-| [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) | [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) object. | ref |
+| [vEasy::Task](https://github.com/emergy/vEasy/wiki/vEasy::Task) | [vEasy::Task](https://github.com/emergy/vEasy/wiki/vEasy::Task) object. | ref |
 | boolean | Failure | false |
 
 _________________________
@@ -403,13 +403,13 @@ Removes the virtual app from vCenter/host inventory
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::VirtualApp](https://github.com/aaremiz/vEasy/wiki/vEasy::VirtualApp) to make the function call. | Yes |
+| ref | Reference to the [vEasy::VirtualApp](https://github.com/emergy/vEasy/wiki/vEasy::VirtualApp) to make the function call. | Yes |
 
 ######Return Values
 
 | Type | Description | Value |
 | :--- | :--- | :--- |
-| [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) | [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) object. | ref |
+| [vEasy::Task](https://github.com/emergy/vEasy/wiki/vEasy::Task) | [vEasy::Task](https://github.com/emergy/vEasy/wiki/vEasy::Task) object. | ref |
 | boolean | Failure | false |
 
 _________________________
@@ -422,8 +422,8 @@ Moves existing virtual machine or virtual app under this virtual app.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::VirtualApp](https://github.com/aaremiz/vEasy/wiki/vEasy::VirtualApp) to make the function call. | Yes |
-| [vEasy::VirtualMachine](https://github.com/aaremiz/vEasy/wiki/vEasy::VirtualMachine)/[vEasy::VirtualApp](https://github.com/aaremiz/vEasy/wiki/vEasy::VirtualApp) | [vEasy::VirtualMachine](https://github.com/aaremiz/vEasy/wiki/vEasy::VirtualMachine) or [vEasy::VirtualApp](https://github.com/aaremiz/vEasy/wiki/vEasy::VirtualApp) object. | Yes |
+| ref | Reference to the [vEasy::VirtualApp](https://github.com/emergy/vEasy/wiki/vEasy::VirtualApp) to make the function call. | Yes |
+| [vEasy::VirtualMachine](https://github.com/emergy/vEasy/wiki/vEasy::VirtualMachine)/[vEasy::VirtualApp](https://github.com/emergy/vEasy/wiki/vEasy::VirtualApp) | [vEasy::VirtualMachine](https://github.com/emergy/vEasy/wiki/vEasy::VirtualMachine) or [vEasy::VirtualApp](https://github.com/emergy/vEasy/wiki/vEasy::VirtualApp) object. | Yes |
 
 ######Return Values
 
@@ -442,15 +442,15 @@ Creates a new virtual machine under the virtual app.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::VirtualApp](https://github.com/aaremiz/vEasy/wiki/vEasy::VirtualApp) to make the function call. | Yes |
+| ref | Reference to the [vEasy::VirtualApp](https://github.com/emergy/vEasy/wiki/vEasy::VirtualApp) to make the function call. | Yes |
 | string | Name of the VM | Yes |
-| [vEasy::Datastore](https://github.com/aaremiz/vEasy/wiki/vEasy::Datastore) | Datastore where the VM should be placed. | Yes |
+| [vEasy::Datastore](https://github.com/emergy/vEasy/wiki/vEasy::Datastore) | Datastore where the VM should be placed. | Yes |
 
 ######Return Values
 
 | Type | Description | Value |
 | :--- | :--- | :--- |
-| [vEasy::VirtualMachine](https://github.com/aaremiz/vEasy/wiki/vEasy::VirtualMachine) | Success: [vEasy::VirtualMachine](https://github.com/aaremiz/vEasy/wiki/vEasy::VirtualMachine) object. | ref |
+| [vEasy::VirtualMachine](https://github.com/emergy/vEasy/wiki/vEasy::VirtualMachine) | Success: [vEasy::VirtualMachine](https://github.com/emergy/vEasy/wiki/vEasy::VirtualMachine) object. | ref |
 | int | Failure | 0 |
 
 _________________________
@@ -463,7 +463,7 @@ Function that is used mostly internally.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::VirtualApp](https://github.com/aaremiz/vEasy/wiki/vEasy::VirtualApp) to make the function call. | Yes |
+| ref | Reference to the [vEasy::VirtualApp](https://github.com/emergy/vEasy/wiki/vEasy::VirtualApp) to make the function call. | Yes |
 | VAppConfigSpec | vSphere API object. | Yes |
 
 ######Return Values
@@ -483,7 +483,7 @@ Adds annotation notes to the virtual app.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::VirtualApp](https://github.com/aaremiz/vEasy/wiki/vEasy::VirtualApp) to make the function call. | Yes |
+| ref | Reference to the [vEasy::VirtualApp](https://github.com/emergy/vEasy/wiki/vEasy::VirtualApp) to make the function call. | Yes |
 | string | Notes | Yes |
 
 ######Return Values
@@ -503,7 +503,7 @@ Function that is used mostly internally.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::VirtualApp](https://github.com/aaremiz/vEasy/wiki/vEasy::VirtualApp) to make the function call. | Yes |
+| ref | Reference to the [vEasy::VirtualApp](https://github.com/emergy/vEasy/wiki/vEasy::VirtualApp) to make the function call. | Yes |
 | string | vSphere API hash key | Yes |
 | string | vSphere API hash value | Yes |
 
@@ -524,7 +524,7 @@ Sets product full version value for the virtual app.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::VirtualApp](https://github.com/aaremiz/vEasy/wiki/vEasy::VirtualApp) to make the function call. | Yes |
+| ref | Reference to the [vEasy::VirtualApp](https://github.com/emergy/vEasy/wiki/vEasy::VirtualApp) to make the function call. | Yes |
 | string | Field value | Yes |
 
 ######Return Values
@@ -544,7 +544,7 @@ Sets product version value for the virtual app.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::VirtualApp](https://github.com/aaremiz/vEasy/wiki/vEasy::VirtualApp) to make the function call. | Yes |
+| ref | Reference to the [vEasy::VirtualApp](https://github.com/emergy/vEasy/wiki/vEasy::VirtualApp) to make the function call. | Yes |
 | string | Field value | Yes |
 
 ######Return Values
@@ -564,7 +564,7 @@ Sets product name for the virtual app.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::VirtualApp](https://github.com/aaremiz/vEasy/wiki/vEasy::VirtualApp) to make the function call. | Yes |
+| ref | Reference to the [vEasy::VirtualApp](https://github.com/emergy/vEasy/wiki/vEasy::VirtualApp) to make the function call. | Yes |
 | string | Field value | Yes |
 
 ######Return Values
@@ -584,7 +584,7 @@ Sets product vendor for the virtual app.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::VirtualApp](https://github.com/aaremiz/vEasy/wiki/vEasy::VirtualApp) to make the function call. | Yes |
+| ref | Reference to the [vEasy::VirtualApp](https://github.com/emergy/vEasy/wiki/vEasy::VirtualApp) to make the function call. | Yes |
 | string | Field value | Yes |
 
 ######Return Values
@@ -604,7 +604,7 @@ Sets product URL for the virtual app.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::VirtualApp](https://github.com/aaremiz/vEasy/wiki/vEasy::VirtualApp) to make the function call. | Yes |
+| ref | Reference to the [vEasy::VirtualApp](https://github.com/emergy/vEasy/wiki/vEasy::VirtualApp) to make the function call. | Yes |
 | string | Field value | Yes |
 
 ######Return Values
@@ -624,7 +624,7 @@ Sets product vendor URL for the virtual app.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::VirtualApp](https://github.com/aaremiz/vEasy/wiki/vEasy::VirtualApp) to make the function call. | Yes |
+| ref | Reference to the [vEasy::VirtualApp](https://github.com/emergy/vEasy/wiki/vEasy::VirtualApp) to make the function call. | Yes |
 | string | Field value | Yes |
 
 ######Return Values
@@ -644,7 +644,7 @@ Sets product application URL for the virtual app.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::VirtualApp](https://github.com/aaremiz/vEasy/wiki/vEasy::VirtualApp) to make the function call. | Yes |
+| ref | Reference to the [vEasy::VirtualApp](https://github.com/emergy/vEasy/wiki/vEasy::VirtualApp) to make the function call. | Yes |
 | string | Field value | Yes |
 
 ######Return Values
@@ -664,8 +664,8 @@ Function that is used mostly internally.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::VirtualApp](https://github.com/aaremiz/vEasy/wiki/vEasy::VirtualApp) to make the function call. | Yes |
-| [vEasy::VirtualMachine](https://github.com/aaremiz/vEasy/wiki/vEasy::VirtualMachine)/[vEasy::VirtualApp](https://github.com/aaremiz/vEasy/wiki/vEasy::VirtualApp) | [vEasy::VirtualMachine](https://github.com/aaremiz/vEasy/wiki/vEasy::VirtualMachine) or [vEasy::VirtualApp](https://github.com/aaremiz/vEasy/wiki/vEasy::VirtualApp) object. | Yes |
+| ref | Reference to the [vEasy::VirtualApp](https://github.com/emergy/vEasy/wiki/vEasy::VirtualApp) to make the function call. | Yes |
+| [vEasy::VirtualMachine](https://github.com/emergy/vEasy/wiki/vEasy::VirtualMachine)/[vEasy::VirtualApp](https://github.com/emergy/vEasy/wiki/vEasy::VirtualApp) | [vEasy::VirtualMachine](https://github.com/emergy/vEasy/wiki/vEasy::VirtualMachine) or [vEasy::VirtualApp](https://github.com/emergy/vEasy/wiki/vEasy::VirtualApp) object. | Yes |
 | string | vSphere API hash key | Yes |
 | string/int | vSphere API hash value | Yes |
 
@@ -686,8 +686,8 @@ Sets the startup order the child entity. VirtualMachines/VirtualApps are started
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::VirtualApp](https://github.com/aaremiz/vEasy/wiki/vEasy::VirtualApp) to make the function call. | Yes |
-| [vEasy::VirtualMachine](https://github.com/aaremiz/vEasy/wiki/vEasy::VirtualMachine)/[vEasy::VirtualApp](https://github.com/aaremiz/vEasy/wiki/vEasy::VirtualApp) | [vEasy::VirtualMachine](https://github.com/aaremiz/vEasy/wiki/vEasy::VirtualMachine) or [vEasy::VirtualApp](https://github.com/aaremiz/vEasy/wiki/vEasy::VirtualApp) object. | Yes |
+| ref | Reference to the [vEasy::VirtualApp](https://github.com/emergy/vEasy/wiki/vEasy::VirtualApp) to make the function call. | Yes |
+| [vEasy::VirtualMachine](https://github.com/emergy/vEasy/wiki/vEasy::VirtualMachine)/[vEasy::VirtualApp](https://github.com/emergy/vEasy/wiki/vEasy::VirtualApp) | [vEasy::VirtualMachine](https://github.com/emergy/vEasy/wiki/vEasy::VirtualMachine) or [vEasy::VirtualApp](https://github.com/emergy/vEasy/wiki/vEasy::VirtualApp) object. | Yes |
 | int | Order number | Yes |
 
 ######Return Values
@@ -707,8 +707,8 @@ Configures the child entity to power on when the virtual app is powered on.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::VirtualApp](https://github.com/aaremiz/vEasy/wiki/vEasy::VirtualApp) to make the function call. | Yes |
-| [vEasy::VirtualMachine](https://github.com/aaremiz/vEasy/wiki/vEasy::VirtualMachine)/[vEasy::VirtualApp](https://github.com/aaremiz/vEasy/wiki/vEasy::VirtualApp) | [vEasy::VirtualMachine](https://github.com/aaremiz/vEasy/wiki/vEasy::VirtualMachine) or [vEasy::VirtualApp](https://github.com/aaremiz/vEasy/wiki/vEasy::VirtualApp) object. | Yes |
+| ref | Reference to the [vEasy::VirtualApp](https://github.com/emergy/vEasy/wiki/vEasy::VirtualApp) to make the function call. | Yes |
+| [vEasy::VirtualMachine](https://github.com/emergy/vEasy/wiki/vEasy::VirtualMachine)/[vEasy::VirtualApp](https://github.com/emergy/vEasy/wiki/vEasy::VirtualApp) | [vEasy::VirtualMachine](https://github.com/emergy/vEasy/wiki/vEasy::VirtualMachine) or [vEasy::VirtualApp](https://github.com/emergy/vEasy/wiki/vEasy::VirtualApp) object. | Yes |
 
 ######Return Values
 
@@ -727,8 +727,8 @@ Configures the child entity to do nothing when the virtual app is powered on.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::VirtualApp](https://github.com/aaremiz/vEasy/wiki/vEasy::VirtualApp) to make the function call. | Yes |
-| [vEasy::VirtualMachine](https://github.com/aaremiz/vEasy/wiki/vEasy::VirtualMachine)/[vEasy::VirtualApp](https://github.com/aaremiz/vEasy/wiki/vEasy::VirtualApp) | [vEasy::VirtualMachine](https://github.com/aaremiz/vEasy/wiki/vEasy::VirtualMachine) or [vEasy::VirtualApp](https://github.com/aaremiz/vEasy/wiki/vEasy::VirtualApp) object. | Yes |
+| ref | Reference to the [vEasy::VirtualApp](https://github.com/emergy/vEasy/wiki/vEasy::VirtualApp) to make the function call. | Yes |
+| [vEasy::VirtualMachine](https://github.com/emergy/vEasy/wiki/vEasy::VirtualMachine)/[vEasy::VirtualApp](https://github.com/emergy/vEasy/wiki/vEasy::VirtualApp) | [vEasy::VirtualMachine](https://github.com/emergy/vEasy/wiki/vEasy::VirtualMachine) or [vEasy::VirtualApp](https://github.com/emergy/vEasy/wiki/vEasy::VirtualApp) object. | Yes |
 
 ######Return Values
 
@@ -747,8 +747,8 @@ Configures the child entity to power off when the virtual app is powered shut do
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::VirtualApp](https://github.com/aaremiz/vEasy/wiki/vEasy::VirtualApp) to make the function call. | Yes |
-| [vEasy::VirtualMachine](https://github.com/aaremiz/vEasy/wiki/vEasy::VirtualMachine)/[vEasy::VirtualApp](https://github.com/aaremiz/vEasy/wiki/vEasy::VirtualApp) | [vEasy::VirtualMachine](https://github.com/aaremiz/vEasy/wiki/vEasy::VirtualMachine) or [vEasy::VirtualApp](https://github.com/aaremiz/vEasy/wiki/vEasy::VirtualApp) object. | Yes |
+| ref | Reference to the [vEasy::VirtualApp](https://github.com/emergy/vEasy/wiki/vEasy::VirtualApp) to make the function call. | Yes |
+| [vEasy::VirtualMachine](https://github.com/emergy/vEasy/wiki/vEasy::VirtualMachine)/[vEasy::VirtualApp](https://github.com/emergy/vEasy/wiki/vEasy::VirtualApp) | [vEasy::VirtualMachine](https://github.com/emergy/vEasy/wiki/vEasy::VirtualMachine) or [vEasy::VirtualApp](https://github.com/emergy/vEasy/wiki/vEasy::VirtualApp) object. | Yes |
 
 ######Return Values
 
@@ -767,8 +767,8 @@ Configures the child entity to do nothing when the virtual app is shut down/powe
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::VirtualApp](https://github.com/aaremiz/vEasy/wiki/vEasy::VirtualApp) to make the function call. | Yes |
-| [vEasy::VirtualMachine](https://github.com/aaremiz/vEasy/wiki/vEasy::VirtualMachine)/[vEasy::VirtualApp](https://github.com/aaremiz/vEasy/wiki/vEasy::VirtualApp) | [vEasy::VirtualMachine](https://github.com/aaremiz/vEasy/wiki/vEasy::VirtualMachine) or [vEasy::VirtualApp](https://github.com/aaremiz/vEasy/wiki/vEasy::VirtualApp) object. | Yes |
+| ref | Reference to the [vEasy::VirtualApp](https://github.com/emergy/vEasy/wiki/vEasy::VirtualApp) to make the function call. | Yes |
+| [vEasy::VirtualMachine](https://github.com/emergy/vEasy/wiki/vEasy::VirtualMachine)/[vEasy::VirtualApp](https://github.com/emergy/vEasy/wiki/vEasy::VirtualApp) | [vEasy::VirtualMachine](https://github.com/emergy/vEasy/wiki/vEasy::VirtualMachine) or [vEasy::VirtualApp](https://github.com/emergy/vEasy/wiki/vEasy::VirtualApp) object. | Yes |
 
 ######Return Values
 
@@ -787,8 +787,8 @@ Configures the child entity to shut down when the virtual app is shut down/power
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::VirtualApp](https://github.com/aaremiz/vEasy/wiki/vEasy::VirtualApp) to make the function call. | Yes |
-| [vEasy::VirtualMachine](https://github.com/aaremiz/vEasy/wiki/vEasy::VirtualMachine)/[vEasy::VirtualApp](https://github.com/aaremiz/vEasy/wiki/vEasy::VirtualApp) | [vEasy::VirtualMachine](https://github.com/aaremiz/vEasy/wiki/vEasy::VirtualMachine) or [vEasy::VirtualApp](https://github.com/aaremiz/vEasy/wiki/vEasy::VirtualApp) object. | Yes |
+| ref | Reference to the [vEasy::VirtualApp](https://github.com/emergy/vEasy/wiki/vEasy::VirtualApp) to make the function call. | Yes |
+| [vEasy::VirtualMachine](https://github.com/emergy/vEasy/wiki/vEasy::VirtualMachine)/[vEasy::VirtualApp](https://github.com/emergy/vEasy/wiki/vEasy::VirtualApp) | [vEasy::VirtualMachine](https://github.com/emergy/vEasy/wiki/vEasy::VirtualMachine) or [vEasy::VirtualApp](https://github.com/emergy/vEasy/wiki/vEasy::VirtualApp) object. | Yes |
 
 ######Return Values
 
@@ -807,8 +807,8 @@ Configures the child entity to suspend when the virtual app is shut down/powered
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::VirtualApp](https://github.com/aaremiz/vEasy/wiki/vEasy::VirtualApp) to make the function call. | Yes |
-| [vEasy::VirtualMachine](https://github.com/aaremiz/vEasy/wiki/vEasy::VirtualMachine)/[vEasy::VirtualApp](https://github.com/aaremiz/vEasy/wiki/vEasy::VirtualApp) | [vEasy::VirtualMachine](https://github.com/aaremiz/vEasy/wiki/vEasy::VirtualMachine) or [vEasy::VirtualApp](https://github.com/aaremiz/vEasy/wiki/vEasy::VirtualApp) object. | Yes |
+| ref | Reference to the [vEasy::VirtualApp](https://github.com/emergy/vEasy/wiki/vEasy::VirtualApp) to make the function call. | Yes |
+| [vEasy::VirtualMachine](https://github.com/emergy/vEasy/wiki/vEasy::VirtualMachine)/[vEasy::VirtualApp](https://github.com/emergy/vEasy/wiki/vEasy::VirtualApp) | [vEasy::VirtualMachine](https://github.com/emergy/vEasy/wiki/vEasy::VirtualMachine) or [vEasy::VirtualApp](https://github.com/emergy/vEasy/wiki/vEasy::VirtualApp) object. | Yes |
 
 ######Return Values
 
@@ -827,8 +827,8 @@ Configures how long the child entity should wait after the previous child entity
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::VirtualApp](https://github.com/aaremiz/vEasy/wiki/vEasy::VirtualApp) to make the function call. | Yes |
-| [vEasy::VirtualMachine](https://github.com/aaremiz/vEasy/wiki/vEasy::VirtualMachine)/[vEasy::VirtualApp](https://github.com/aaremiz/vEasy/wiki/vEasy::VirtualApp) | [vEasy::VirtualMachine](https://github.com/aaremiz/vEasy/wiki/vEasy::VirtualMachine) or [vEasy::VirtualApp](https://github.com/aaremiz/vEasy/wiki/vEasy::VirtualApp) object. | Yes |
+| ref | Reference to the [vEasy::VirtualApp](https://github.com/emergy/vEasy/wiki/vEasy::VirtualApp) to make the function call. | Yes |
+| [vEasy::VirtualMachine](https://github.com/emergy/vEasy/wiki/vEasy::VirtualMachine)/[vEasy::VirtualApp](https://github.com/emergy/vEasy/wiki/vEasy::VirtualApp) | [vEasy::VirtualMachine](https://github.com/emergy/vEasy/wiki/vEasy::VirtualMachine) or [vEasy::VirtualApp](https://github.com/emergy/vEasy/wiki/vEasy::VirtualApp) object. | Yes |
 | int | Delay value in seconds | Yes |
 
 ######Return Values
@@ -848,8 +848,8 @@ Configures how long the child entity should wait after the previous child entity
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::VirtualApp](https://github.com/aaremiz/vEasy/wiki/vEasy::VirtualApp) to make the function call. | Yes |
-| [vEasy::VirtualMachine](https://github.com/aaremiz/vEasy/wiki/vEasy::VirtualMachine)/[vEasy::VirtualApp](https://github.com/aaremiz/vEasy/wiki/vEasy::VirtualApp) | [vEasy::VirtualMachine](https://github.com/aaremiz/vEasy/wiki/vEasy::VirtualMachine) or [vEasy::VirtualApp](https://github.com/aaremiz/vEasy/wiki/vEasy::VirtualApp) object. | Yes |
+| ref | Reference to the [vEasy::VirtualApp](https://github.com/emergy/vEasy/wiki/vEasy::VirtualApp) to make the function call. | Yes |
+| [vEasy::VirtualMachine](https://github.com/emergy/vEasy/wiki/vEasy::VirtualMachine)/[vEasy::VirtualApp](https://github.com/emergy/vEasy/wiki/vEasy::VirtualApp) | [vEasy::VirtualMachine](https://github.com/emergy/vEasy/wiki/vEasy::VirtualMachine) or [vEasy::VirtualApp](https://github.com/emergy/vEasy/wiki/vEasy::VirtualApp) object. | Yes |
 | int | Delay value in seconds | Yes |
 
 ######Return Values
@@ -869,8 +869,8 @@ Configures the child entity to power on when previous virtual machines VMware To
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::VirtualApp](https://github.com/aaremiz/vEasy/wiki/vEasy::VirtualApp) to make the function call. | Yes |
-| [vEasy::VirtualMachine](https://github.com/aaremiz/vEasy/wiki/vEasy::VirtualMachine)/[vEasy::VirtualApp](https://github.com/aaremiz/vEasy/wiki/vEasy::VirtualApp) | [vEasy::VirtualMachine](https://github.com/aaremiz/vEasy/wiki/vEasy::VirtualMachine) or [vEasy::VirtualApp](https://github.com/aaremiz/vEasy/wiki/vEasy::VirtualApp) object. | Yes |
+| ref | Reference to the [vEasy::VirtualApp](https://github.com/emergy/vEasy/wiki/vEasy::VirtualApp) to make the function call. | Yes |
+| [vEasy::VirtualMachine](https://github.com/emergy/vEasy/wiki/vEasy::VirtualMachine)/[vEasy::VirtualApp](https://github.com/emergy/vEasy/wiki/vEasy::VirtualApp) | [vEasy::VirtualMachine](https://github.com/emergy/vEasy/wiki/vEasy::VirtualMachine) or [vEasy::VirtualApp](https://github.com/emergy/vEasy/wiki/vEasy::VirtualApp) object. | Yes |
 
 ######Return Values
 
@@ -889,8 +889,8 @@ Configures the child entity not to power on when previous virtual machines VMwar
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::VirtualApp](https://github.com/aaremiz/vEasy/wiki/vEasy::VirtualApp) to make the function call. | Yes |
-| [vEasy::VirtualMachine](https://github.com/aaremiz/vEasy/wiki/vEasy::VirtualMachine)/[vEasy::VirtualApp](https://github.com/aaremiz/vEasy/wiki/vEasy::VirtualApp) | [vEasy::VirtualMachine](https://github.com/aaremiz/vEasy/wiki/vEasy::VirtualMachine) or [vEasy::VirtualApp](https://github.com/aaremiz/vEasy/wiki/vEasy::VirtualApp) object. | Yes |
+| ref | Reference to the [vEasy::VirtualApp](https://github.com/emergy/vEasy/wiki/vEasy::VirtualApp) to make the function call. | Yes |
+| [vEasy::VirtualMachine](https://github.com/emergy/vEasy/wiki/vEasy::VirtualMachine)/[vEasy::VirtualApp](https://github.com/emergy/vEasy/wiki/vEasy::VirtualApp) | [vEasy::VirtualMachine](https://github.com/emergy/vEasy/wiki/vEasy::VirtualMachine) or [vEasy::VirtualApp](https://github.com/emergy/vEasy/wiki/vEasy::VirtualApp) object. | Yes |
 
 ######Return Values
 

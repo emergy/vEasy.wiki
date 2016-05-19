@@ -55,34 +55,34 @@ _________
 
 ###new()
 
-Constructor for [vEasy::StandardVirtualSwitch](https://github.com/aaremiz/vEasy/wiki/vEasy::StandardVirtualSwitch) object.
+Constructor for [vEasy::StandardVirtualSwitch](https://github.com/emergy/vEasy/wiki/vEasy::StandardVirtualSwitch) object.
 
 ######Paremeters
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
 | string | Package name, Automatically set. | Yes |
-| [vEasy::HostSystem](https://github.com/aaremiz/vEasy/wiki/vEasy::HostSystem) | Host owning to this switch. | Yes |
+| [vEasy::HostSystem](https://github.com/emergy/vEasy/wiki/vEasy::HostSystem) | Host owning to this switch. | Yes |
 | string | Name of vSwitch | Yes |
 
 ######Return Values
 
 | Type | Description | Value |
 | :--- | :--- | :--- |
-| [vEasy::StandardVirtualSwitch](https://github.com/aaremiz/vEasy/wiki/vEasy::StandardVirtualSwitch) | [vEasy::StandardVirtualSwitch](https://github.com/aaremiz/vEasy/wiki/vEasy::StandardVirtualSwitch) object | ref |
+| [vEasy::StandardVirtualSwitch](https://github.com/emergy/vEasy/wiki/vEasy::StandardVirtualSwitch) | [vEasy::StandardVirtualSwitch](https://github.com/emergy/vEasy/wiki/vEasy::StandardVirtualSwitch) object | ref |
 | int | Failure | 0 |
 
 _________________________
 
 ###DESTROY()
 
-Destructor for [vEasy::StandardVirtualSwitch](https://github.com/aaremiz/vEasy/wiki/vEasy::StandardVirtualSwitch) object.
+Destructor for [vEasy::StandardVirtualSwitch](https://github.com/emergy/vEasy/wiki/vEasy::StandardVirtualSwitch) object.
 
 ######Paremeters
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::StandardVirtualSwitch](https://github.com/aaremiz/vEasy/wiki/vEasy::StandardVirtualSwitch) to make the function call. | Yes |
+| ref | Reference to the [vEasy::StandardVirtualSwitch](https://github.com/emergy/vEasy/wiki/vEasy::StandardVirtualSwitch) to make the function call. | Yes |
 
 ######Return Values
 
@@ -99,7 +99,7 @@ Returns the name of the StandardVirtualSwitch.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::StandardVirtualSwitch](https://github.com/aaremiz/vEasy/wiki/vEasy::StandardVirtualSwitch) to make the function call. | Yes |
+| ref | Reference to the [vEasy::StandardVirtualSwitch](https://github.com/emergy/vEasy/wiki/vEasy::StandardVirtualSwitch) to make the function call. | Yes |
 
 ######Return Values
 
@@ -117,7 +117,7 @@ Returns the vSphere API object HostVirtualSwitchSpec. Mostly used internally.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::StandardVirtualSwitch](https://github.com/aaremiz/vEasy/wiki/vEasy::StandardVirtualSwitch) to make the function call. | Yes |
+| ref | Reference to the [vEasy::StandardVirtualSwitch](https://github.com/emergy/vEasy/wiki/vEasy::StandardVirtualSwitch) to make the function call. | Yes |
 
 ######Return Values
 
@@ -135,7 +135,7 @@ Removes the StandardVirtualSwitch.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::StandardVirtualSwitch](https://github.com/aaremiz/vEasy/wiki/vEasy::StandardVirtualSwitch) to make the function call. | Yes |
+| ref | Reference to the [vEasy::StandardVirtualSwitch](https://github.com/emergy/vEasy/wiki/vEasy::StandardVirtualSwitch) to make the function call. | Yes |
 
 ######Return Values
 
@@ -154,7 +154,7 @@ Internal function. Reconfigures the vSwitch.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::StandardVirtualSwitch](https://github.com/aaremiz/vEasy/wiki/vEasy::StandardVirtualSwitch) to make the function call. | Yes |
+| ref | Reference to the [vEasy::StandardVirtualSwitch](https://github.com/emergy/vEasy/wiki/vEasy::StandardVirtualSwitch) to make the function call. | Yes |
 | HostVirtualSwitchSpec | API object | Yes |
 
 ######Return Values
@@ -174,7 +174,7 @@ Changes the number of ports in vSwitch. Reboot is required to the host afterward
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::StandardVirtualSwitch](https://github.com/aaremiz/vEasy/wiki/vEasy::StandardVirtualSwitch) to make the function call. | Yes |
+| ref | Reference to the [vEasy::StandardVirtualSwitch](https://github.com/emergy/vEasy/wiki/vEasy::StandardVirtualSwitch) to make the function call. | Yes |
 | int | Number of ports | Yes |
 
 ######Return Values
@@ -194,7 +194,7 @@ Changes the MTU used in the vSwitch.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::StandardVirtualSwitch](https://github.com/aaremiz/vEasy/wiki/vEasy::StandardVirtualSwitch) to make the function call. | Yes |
+| ref | Reference to the [vEasy::StandardVirtualSwitch](https://github.com/emergy/vEasy/wiki/vEasy::StandardVirtualSwitch) to make the function call. | Yes |
 | int | MTU | Yes |
 
 ######Return Values
@@ -214,7 +214,7 @@ Adds physical NIC to the vSwitch.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::StandardVirtualSwitch](https://github.com/aaremiz/vEasy/wiki/vEasy::StandardVirtualSwitch) to make the function call. | Yes |
+| ref | Reference to the [vEasy::StandardVirtualSwitch](https://github.com/emergy/vEasy/wiki/vEasy::StandardVirtualSwitch) to make the function call. | Yes |
 | string | Physical NIC name, i.e. vmnic0 | Yes |
 
 ######Return Values
@@ -234,7 +234,7 @@ Removes a physical NIC from the vSwitch.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::StandardVirtualSwitch](https://github.com/aaremiz/vEasy/wiki/vEasy::StandardVirtualSwitch) to make the function call. | Yes |
+| ref | Reference to the [vEasy::StandardVirtualSwitch](https://github.com/emergy/vEasy/wiki/vEasy::StandardVirtualSwitch) to make the function call. | Yes |
 | string | Physical NIC name, i.e. vmnic0 | Yes |
 
 ######Return Values
@@ -254,7 +254,7 @@ Sets physical NIC to active interface in vSwitch.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::StandardVirtualSwitch](https://github.com/aaremiz/vEasy/wiki/vEasy::StandardVirtualSwitch) to make the function call. | Yes |
+| ref | Reference to the [vEasy::StandardVirtualSwitch](https://github.com/emergy/vEasy/wiki/vEasy::StandardVirtualSwitch) to make the function call. | Yes |
 | string | Physical NIC name, i.e. vmnic0 | Yes |
 
 ######Return Values
@@ -274,7 +274,7 @@ Sets physical NIC to standby interface in vSwitch.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::StandardVirtualSwitch](https://github.com/aaremiz/vEasy/wiki/vEasy::StandardVirtualSwitch) to make the function call. | Yes |
+| ref | Reference to the [vEasy::StandardVirtualSwitch](https://github.com/emergy/vEasy/wiki/vEasy::StandardVirtualSwitch) to make the function call. | Yes |
 | string | Physical NIC name, i.e. vmnic0 | Yes |
 
 ######Return Values
@@ -294,7 +294,7 @@ Sets physical NIC to unused interface in vSwitch.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::StandardVirtualSwitch](https://github.com/aaremiz/vEasy/wiki/vEasy::StandardVirtualSwitch) to make the function call. | Yes |
+| ref | Reference to the [vEasy::StandardVirtualSwitch](https://github.com/emergy/vEasy/wiki/vEasy::StandardVirtualSwitch) to make the function call. | Yes |
 | string | Physical NIC name, i.e. vmnic0 | Yes |
 
 ######Return Values
@@ -314,7 +314,7 @@ Function used internally. Changes vSwitch NIC teaming policies.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::StandardVirtualSwitch](https://github.com/aaremiz/vEasy/wiki/vEasy::StandardVirtualSwitch) to make the function call. | Yes |
+| ref | Reference to the [vEasy::StandardVirtualSwitch](https://github.com/emergy/vEasy/wiki/vEasy::StandardVirtualSwitch) to make the function call. | Yes |
 | string | Teaming option name | Yes |
 | string | Teaming option value | Yes |
 
@@ -335,7 +335,7 @@ Enables option that causes vSwitch to notify physical switch if a link fails.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::StandardVirtualSwitch](https://github.com/aaremiz/vEasy/wiki/vEasy::StandardVirtualSwitch) to make the function call. | Yes |
+| ref | Reference to the [vEasy::StandardVirtualSwitch](https://github.com/emergy/vEasy/wiki/vEasy::StandardVirtualSwitch) to make the function call. | Yes |
 
 ######Return Values
 
@@ -354,7 +354,7 @@ Disables option that causes vSwitch to notify physical switch if a link fails.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::StandardVirtualSwitch](https://github.com/aaremiz/vEasy/wiki/vEasy::StandardVirtualSwitch) to make the function call. | Yes |
+| ref | Reference to the [vEasy::StandardVirtualSwitch](https://github.com/emergy/vEasy/wiki/vEasy::StandardVirtualSwitch) to make the function call. | Yes |
 
 ######Return Values
 
@@ -373,7 +373,7 @@ Enables option that causes vSwitch to failback to original physical order after 
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::StandardVirtualSwitch](https://github.com/aaremiz/vEasy/wiki/vEasy::StandardVirtualSwitch) to make the function call. | Yes |
+| ref | Reference to the [vEasy::StandardVirtualSwitch](https://github.com/emergy/vEasy/wiki/vEasy::StandardVirtualSwitch) to make the function call. | Yes |
 
 ######Return Values
 
@@ -392,7 +392,7 @@ Disables option that causes vSwitch to failback to original physical order after
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::StandardVirtualSwitch](https://github.com/aaremiz/vEasy/wiki/vEasy::StandardVirtualSwitch) to make the function call. | Yes |
+| ref | Reference to the [vEasy::StandardVirtualSwitch](https://github.com/emergy/vEasy/wiki/vEasy::StandardVirtualSwitch) to make the function call. | Yes |
 
 ######Return Values
 
@@ -411,7 +411,7 @@ Sets load balancing policy to route based on IP hash.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::StandardVirtualSwitch](https://github.com/aaremiz/vEasy/wiki/vEasy::StandardVirtualSwitch) to make the function call. | Yes |
+| ref | Reference to the [vEasy::StandardVirtualSwitch](https://github.com/emergy/vEasy/wiki/vEasy::StandardVirtualSwitch) to make the function call. | Yes |
 
 ######Return Values
 
@@ -430,7 +430,7 @@ Sets load balancing policy to route based on source mac hash.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::StandardVirtualSwitch](https://github.com/aaremiz/vEasy/wiki/vEasy::StandardVirtualSwitch) to make the function call. | Yes |
+| ref | Reference to the [vEasy::StandardVirtualSwitch](https://github.com/emergy/vEasy/wiki/vEasy::StandardVirtualSwitch) to make the function call. | Yes |
 
 ######Return Values
 
@@ -449,7 +449,7 @@ Sets load balancing policy to route based on source port ID.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::StandardVirtualSwitch](https://github.com/aaremiz/vEasy/wiki/vEasy::StandardVirtualSwitch) to make the function call. | Yes |
+| ref | Reference to the [vEasy::StandardVirtualSwitch](https://github.com/emergy/vEasy/wiki/vEasy::StandardVirtualSwitch) to make the function call. | Yes |
 
 ######Return Values
 
@@ -468,7 +468,7 @@ Set load balacing policy to used explicit failover order.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::StandardVirtualSwitch](https://github.com/aaremiz/vEasy/wiki/vEasy::StandardVirtualSwitch) to make the function call. | Yes |
+| ref | Reference to the [vEasy::StandardVirtualSwitch](https://github.com/emergy/vEasy/wiki/vEasy::StandardVirtualSwitch) to make the function call. | Yes |
 
 ######Return Values
 
@@ -487,7 +487,7 @@ Function used internally. Changes vSwitch secutity options.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::StandardVirtualSwitch](https://github.com/aaremiz/vEasy/wiki/vEasy::StandardVirtualSwitch) to make the function call. | Yes |
+| ref | Reference to the [vEasy::StandardVirtualSwitch](https://github.com/emergy/vEasy/wiki/vEasy::StandardVirtualSwitch) to make the function call. | Yes |
 | string | Security option name | Yes |
 | string | Security option value | Yes |
 
@@ -508,7 +508,7 @@ Enables promiscuous mode. All traffic is seen on the ports.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::StandardVirtualSwitch](https://github.com/aaremiz/vEasy/wiki/vEasy::StandardVirtualSwitch) to make the function call. | Yes |
+| ref | Reference to the [vEasy::StandardVirtualSwitch](https://github.com/emergy/vEasy/wiki/vEasy::StandardVirtualSwitch) to make the function call. | Yes |
 
 ######Return Values
 
@@ -527,7 +527,7 @@ Disables promiscuous mode. Only traffic meant for the specific ports is seen.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::StandardVirtualSwitch](https://github.com/aaremiz/vEasy/wiki/vEasy::StandardVirtualSwitch) to make the function call. | Yes |
+| ref | Reference to the [vEasy::StandardVirtualSwitch](https://github.com/emergy/vEasy/wiki/vEasy::StandardVirtualSwitch) to make the function call. | Yes |
 
 ######Return Values
 
@@ -546,7 +546,7 @@ Allows MAC address changes in vSwitch ports.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::StandardVirtualSwitch](https://github.com/aaremiz/vEasy/wiki/vEasy::StandardVirtualSwitch) to make the function call. | Yes |
+| ref | Reference to the [vEasy::StandardVirtualSwitch](https://github.com/emergy/vEasy/wiki/vEasy::StandardVirtualSwitch) to make the function call. | Yes |
 
 ######Return Values
 
@@ -565,7 +565,7 @@ Disallows MAC address changes in vSwitch ports.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::StandardVirtualSwitch](https://github.com/aaremiz/vEasy/wiki/vEasy::StandardVirtualSwitch) to make the function call. | Yes |
+| ref | Reference to the [vEasy::StandardVirtualSwitch](https://github.com/emergy/vEasy/wiki/vEasy::StandardVirtualSwitch) to make the function call. | Yes |
 
 ######Return Values
 
@@ -584,7 +584,7 @@ Allows virtual network adapter to send network traffic with a different MAC addr
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::StandardVirtualSwitch](https://github.com/aaremiz/vEasy/wiki/vEasy::StandardVirtualSwitch) to make the function call. | Yes |
+| ref | Reference to the [vEasy::StandardVirtualSwitch](https://github.com/emergy/vEasy/wiki/vEasy::StandardVirtualSwitch) to make the function call. | Yes |
 
 ######Return Values
 
@@ -603,7 +603,7 @@ Disallows virtual network adapter to send network traffic with a different MAC a
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::StandardVirtualSwitch](https://github.com/aaremiz/vEasy/wiki/vEasy::StandardVirtualSwitch) to make the function call. | Yes |
+| ref | Reference to the [vEasy::StandardVirtualSwitch](https://github.com/emergy/vEasy/wiki/vEasy::StandardVirtualSwitch) to make the function call. | Yes |
 
 ######Return Values
 
@@ -622,7 +622,7 @@ Adds new portgroup to the vSwitch.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::StandardVirtualSwitch](https://github.com/aaremiz/vEasy/wiki/vEasy::StandardVirtualSwitch) to make the function call. | Yes |
+| ref | Reference to the [vEasy::StandardVirtualSwitch](https://github.com/emergy/vEasy/wiki/vEasy::StandardVirtualSwitch) to make the function call. | Yes |
 | string | Portgroup name | Yes |
 | int | VLAN ID. Default is 0. | No |
 
@@ -643,7 +643,7 @@ Removes portgroup from the vSwitch.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::StandardVirtualSwitch](https://github.com/aaremiz/vEasy/wiki/vEasy::StandardVirtualSwitch) to make the function call. | Yes |
+| ref | Reference to the [vEasy::StandardVirtualSwitch](https://github.com/emergy/vEasy/wiki/vEasy::StandardVirtualSwitch) to make the function call. | Yes |
 | string | Portgroup name | Yes |
 
 ######Return Values
@@ -663,7 +663,7 @@ Sets portgroup to use VLAN ID.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::StandardVirtualSwitch](https://github.com/aaremiz/vEasy/wiki/vEasy::StandardVirtualSwitch) to make the function call. | Yes |
+| ref | Reference to the [vEasy::StandardVirtualSwitch](https://github.com/emergy/vEasy/wiki/vEasy::StandardVirtualSwitch) to make the function call. | Yes |
 | string | Portgroup name | Yes |
 | int | VLAN ID. Default is 0. | No |
 
@@ -684,7 +684,7 @@ Returns VMKernel Port IPv4 address.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::StandardVirtualSwitch](https://github.com/aaremiz/vEasy/wiki/vEasy::StandardVirtualSwitch) to make the function call. | Yes |
+| ref | Reference to the [vEasy::StandardVirtualSwitch](https://github.com/emergy/vEasy/wiki/vEasy::StandardVirtualSwitch) to make the function call. | Yes |
 | string | VMKernel Port name, i.e. vmk0 | Yes |
 
 ######Return Values
@@ -704,7 +704,7 @@ Returns VMKernel Port netmask.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::StandardVirtualSwitch](https://github.com/aaremiz/vEasy/wiki/vEasy::StandardVirtualSwitch) to make the function call. | Yes |
+| ref | Reference to the [vEasy::StandardVirtualSwitch](https://github.com/emergy/vEasy/wiki/vEasy::StandardVirtualSwitch) to make the function call. | Yes |
 | string | VMKernel Port name, i.e. vmk0 | Yes |
 
 ######Return Values
@@ -724,7 +724,7 @@ Adds new VMKernel port to the vSwitch (Automatically creates new portgroup requi
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::StandardVirtualSwitch](https://github.com/aaremiz/vEasy/wiki/vEasy::StandardVirtualSwitch) to make the function call. | Yes |
+| ref | Reference to the [vEasy::StandardVirtualSwitch](https://github.com/emergy/vEasy/wiki/vEasy::StandardVirtualSwitch) to make the function call. | Yes |
 | string | Name of the new Portgroup | Yes |
 | int | VLAN ID | Yes |
 | string | IPv4 address. | No |
@@ -747,7 +747,7 @@ Removes VMKernel port from the vSwitch (this will also automatically remove the 
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::StandardVirtualSwitch](https://github.com/aaremiz/vEasy/wiki/vEasy::StandardVirtualSwitch) to make the function call. | Yes |
+| ref | Reference to the [vEasy::StandardVirtualSwitch](https://github.com/emergy/vEasy/wiki/vEasy::StandardVirtualSwitch) to make the function call. | Yes |
 | string | VMKernel port name, i.e. vmk1 | Yes |
 
 ######Return Values
@@ -767,7 +767,7 @@ Sets static IPv4 address to VMKernel port.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::StandardVirtualSwitch](https://github.com/aaremiz/vEasy/wiki/vEasy::StandardVirtualSwitch) to make the function call. | Yes |
+| ref | Reference to the [vEasy::StandardVirtualSwitch](https://github.com/emergy/vEasy/wiki/vEasy::StandardVirtualSwitch) to make the function call. | Yes |
 | string | VMKernel port name, i.e. vmk1 | Yes |
 | string | IPv4 address. | Yes |
 | string | Netmask | Yes |
@@ -789,7 +789,7 @@ Sets VMKernel port to be used for host management.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::StandardVirtualSwitch](https://github.com/aaremiz/vEasy/wiki/vEasy::StandardVirtualSwitch) to make the function call. | Yes |
+| ref | Reference to the [vEasy::StandardVirtualSwitch](https://github.com/emergy/vEasy/wiki/vEasy::StandardVirtualSwitch) to make the function call. | Yes |
 | string | VMKernel port name, i.e. vmk1. | Yes |
 
 ######Return Values
@@ -809,7 +809,7 @@ Sets VMKernel port to be used for vMotion traffic.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::StandardVirtualSwitch](https://github.com/aaremiz/vEasy/wiki/vEasy::StandardVirtualSwitch) to make the function call. | Yes |
+| ref | Reference to the [vEasy::StandardVirtualSwitch](https://github.com/emergy/vEasy/wiki/vEasy::StandardVirtualSwitch) to make the function call. | Yes |
 | string | VMKernel port name, i.e. vmk1. | Yes |
 
 ######Return Values
@@ -829,7 +829,7 @@ Sets VMKernel port to be used for Fault Tolerance logging.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::StandardVirtualSwitch](https://github.com/aaremiz/vEasy/wiki/vEasy::StandardVirtualSwitch) to make the function call. | Yes |
+| ref | Reference to the [vEasy::StandardVirtualSwitch](https://github.com/emergy/vEasy/wiki/vEasy::StandardVirtualSwitch) to make the function call. | Yes |
 | string | VMKernel port name, i.e. vmk1. | Yes |
 
 ######Return Values
@@ -849,7 +849,7 @@ Sets VMKernel port to be used for VSAN traffic.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::StandardVirtualSwitch](https://github.com/aaremiz/vEasy/wiki/vEasy::StandardVirtualSwitch) to make the function call. | Yes |
+| ref | Reference to the [vEasy::StandardVirtualSwitch](https://github.com/emergy/vEasy/wiki/vEasy::StandardVirtualSwitch) to make the function call. | Yes |
 | string | VMKernel port name, i.e. vmk1. | Yes |
 
 ######Return Values
@@ -869,7 +869,7 @@ Disables VMKernel port's usage for host management.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::StandardVirtualSwitch](https://github.com/aaremiz/vEasy/wiki/vEasy::StandardVirtualSwitch) to make the function call. | Yes |
+| ref | Reference to the [vEasy::StandardVirtualSwitch](https://github.com/emergy/vEasy/wiki/vEasy::StandardVirtualSwitch) to make the function call. | Yes |
 | string | VMKernel port name, i.e. vmk1. | Yes |
 
 ######Return Values
@@ -889,7 +889,7 @@ Disables VMKernel port's usage for vMotion.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::StandardVirtualSwitch](https://github.com/aaremiz/vEasy/wiki/vEasy::StandardVirtualSwitch) to make the function call. | Yes |
+| ref | Reference to the [vEasy::StandardVirtualSwitch](https://github.com/emergy/vEasy/wiki/vEasy::StandardVirtualSwitch) to make the function call. | Yes |
 | string | VMKernel port name, i.e. vmk1. | Yes |
 
 ######Return Values
@@ -909,7 +909,7 @@ Disables VMKernel port's usage for Fault Tolerance logging.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::StandardVirtualSwitch](https://github.com/aaremiz/vEasy/wiki/vEasy::StandardVirtualSwitch) to make the function call. | Yes |
+| ref | Reference to the [vEasy::StandardVirtualSwitch](https://github.com/emergy/vEasy/wiki/vEasy::StandardVirtualSwitch) to make the function call. | Yes |
 | string | VMKernel port name, i.e. vmk1. | Yes |
 
 ######Return Values
@@ -929,7 +929,7 @@ Disables VMKernel port's usage for VSAN.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::StandardVirtualSwitch](https://github.com/aaremiz/vEasy/wiki/vEasy::StandardVirtualSwitch) to make the function call. | Yes |
+| ref | Reference to the [vEasy::StandardVirtualSwitch](https://github.com/emergy/vEasy/wiki/vEasy::StandardVirtualSwitch) to make the function call. | Yes |
 | string | VMKernel port name, i.e. vmk1. | Yes |
 
 ######Return Values

@@ -34,7 +34,7 @@ After that create vEasy::Connect object:
 
 #### vEasy Object Hierarchy
 
-https://github.com/aaremiz/vEasy/blob/master/ObjectHierarchy.png
+https://github.com/emergy/vEasy/blob/master/ObjectHierarchy.png
 
 #### Creating Entity Objects
 
@@ -135,4 +135,4 @@ else
 ```
 
 ####More Info
-More examples are found from the here: [vEasy Examples](https://github.com/aaremiz/vEasy/tree/master/Examples)
+More examples are found from the here: [vEasy Examples](https://github.com/emergy/vEasy/tree/master/Examples)

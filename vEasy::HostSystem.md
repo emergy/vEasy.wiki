@@ -4,7 +4,7 @@ Representation of a single VMware vSphere HostSystem.
 
 ######Extends:
 
-* [vEasy::Entity](https://github.com/aaremiz/vEasy/wiki/vEasy::Entity)
+* [vEasy::Entity](https://github.com/emergy/vEasy/wiki/vEasy::Entity)
 
 
 #####Functions
@@ -52,34 +52,34 @@ _________
 
 ###new()
 
-Constructor for [vEasy::HostSystem](https://github.com/aaremiz/vEasy/wiki/vEasy::HostSystem) object.
+Constructor for [vEasy::HostSystem](https://github.com/emergy/vEasy/wiki/vEasy::HostSystem) object.
 
 ######Paremeters
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
 | string | Package name, Automatically set. | Yes |
-| [vEasy::Connect](https://github.com/aaremiz/vEasy/wiki/vEasy::Connect) | [vEasy::Connect](https://github.com/aaremiz/vEasy/wiki/vEasy::Connect) object | Yes |
+| [vEasy::Connect](https://github.com/emergy/vEasy/wiki/vEasy::Connect) | [vEasy::Connect](https://github.com/emergy/vEasy/wiki/vEasy::Connect) object | Yes |
 | ManagedObjectReference, view to a HostSystem or the name of the Entity. | Entity identification info | Yes |
 
 ######Return Values
 
 | Type | Description | Value |
 | :--- | :--- | :--- |
-| [vEasy::HostSystem](https://github.com/aaremiz/vEasy/wiki/vEasy::HostSystem) | Successfully created object. | ref |
+| [vEasy::HostSystem](https://github.com/emergy/vEasy/wiki/vEasy::HostSystem) | Successfully created object. | ref |
 | boolean | Failure | false |
 
 _________________________
 
 ###DESTROY()
 
-Destructor for [vEasy::HostSystem](https://github.com/aaremiz/vEasy/wiki/vEasy::HostSystem) object.
+Destructor for [vEasy::HostSystem](https://github.com/emergy/vEasy/wiki/vEasy::HostSystem) object.
 
 ######Paremeters
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::HostSystem](https://github.com/aaremiz/vEasy/wiki/vEasy::HostSystem) to make the function call. | Yes |
+| ref | Reference to the [vEasy::HostSystem](https://github.com/emergy/vEasy/wiki/vEasy::HostSystem) to make the function call. | Yes |
 
 ######Return Values
 
@@ -96,7 +96,7 @@ Returns a View to vSphere API object HostNetworkSystem. Mostly used internally.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::HostSystem](https://github.com/aaremiz/vEasy/wiki/vEasy::HostSystem) to make the function call. | Yes |
+| ref | Reference to the [vEasy::HostSystem](https://github.com/emergy/vEasy/wiki/vEasy::HostSystem) to make the function call. | Yes |
 
 ######Return Values
 
@@ -114,13 +114,13 @@ Function that returns Networks related to this host.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::HostSystem](https://github.com/aaremiz/vEasy/wiki/vEasy::HostSystem) to make the function call. | Yes |
+| self | Reference to the [vEasy::HostSystem](https://github.com/emergy/vEasy/wiki/vEasy::HostSystem) to make the function call. | Yes |
 
 ######Return Values
 
 | Type | Description | Value |
 | :--- | :--- | :--- |
-| [vEasy::Network](https://github.com/aaremiz/vEasy/wiki/vEasy::Network)[] | Array reference to [vEasy::Network](https://github.com/aaremiz/vEasy/wiki/vEasy::Network) objects. | ref |
+| [vEasy::Network](https://github.com/emergy/vEasy/wiki/vEasy::Network)[] | Array reference to [vEasy::Network](https://github.com/emergy/vEasy/wiki/vEasy::Network) objects. | ref |
 
 _________________________
 
@@ -132,13 +132,13 @@ Function that returns Datastores related to this host.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::HostSystem](https://github.com/aaremiz/vEasy/wiki/vEasy::HostSystem) to make the function call. | Yes |
+| self | Reference to the [vEasy::HostSystem](https://github.com/emergy/vEasy/wiki/vEasy::HostSystem) to make the function call. | Yes |
 
 ######Return Values
 
 | Type | Description | Value |
 | :--- | :--- | :--- |
-| [vEasy::Datastore](https://github.com/aaremiz/vEasy/wiki/vEasy::Datastore)[] | Array reference to [vEasy::Datastore](https://github.com/aaremiz/vEasy/wiki/vEasy::Datastore) objects. | ref |
+| [vEasy::Datastore](https://github.com/emergy/vEasy/wiki/vEasy::Datastore)[] | Array reference to [vEasy::Datastore](https://github.com/emergy/vEasy/wiki/vEasy::Datastore) objects. | ref |
 
 _________________________
 
@@ -150,13 +150,13 @@ Function that returns VirtualMachines related to this host.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::HostSystem](https://github.com/aaremiz/vEasy/wiki/vEasy::HostSystem) to make the function call. | Yes |
+| self | Reference to the [vEasy::HostSystem](https://github.com/emergy/vEasy/wiki/vEasy::HostSystem) to make the function call. | Yes |
 
 ######Return Values
 
 | Type | Description | Value |
 | :--- | :--- | :--- |
-| [vEasy::VirtualMachine](https://github.com/aaremiz/vEasy/wiki/vEasy::VirtualMachine)[] | Array reference to [vEasy::VirtualMachine](https://github.com/aaremiz/vEasy/wiki/vEasy::VirtualMachine) objects. | ref |
+| [vEasy::VirtualMachine](https://github.com/emergy/vEasy/wiki/vEasy::VirtualMachine)[] | Array reference to [vEasy::VirtualMachine](https://github.com/emergy/vEasy/wiki/vEasy::VirtualMachine) objects. | ref |
 
 _________________________
 
@@ -168,13 +168,13 @@ Returns the hosts root resourcepool. Cluster's root resourcepool is returned if 
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::Cluster](https://github.com/aaremiz/vEasy/wiki/vEasy::Cluster) to make the function call. | Yes |
+| self | Reference to the [vEasy::Cluster](https://github.com/emergy/vEasy/wiki/vEasy::Cluster) to make the function call. | Yes |
 
 ######Return Values
 
 | Type | Description | Value |
 | :--- | :--- | :--- |
-| [vEasy::ResourcePool](https://github.com/aaremiz/vEasy/wiki/vEasy::ResourcePool) | [vEasy::ResourcePool](https://github.com/aaremiz/vEasy/wiki/vEasy::ResourcePool) object. | ref |
+| [vEasy::ResourcePool](https://github.com/emergy/vEasy/wiki/vEasy::ResourcePool) | [vEasy::ResourcePool](https://github.com/emergy/vEasy/wiki/vEasy::ResourcePool) object. | ref |
 
 _________________________
 
@@ -186,13 +186,13 @@ Returns the cluster of the host.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::HostSystem](https://github.com/aaremiz/vEasy/wiki/vEasy::HostSystem) to make the function call. | Yes |
+| ref | Reference to the [vEasy::HostSystem](https://github.com/emergy/vEasy/wiki/vEasy::HostSystem) to make the function call. | Yes |
 
 ######Return Values
 
 | Type | Description | Value |
 | :--- | :--- | :--- |
-| [vEasy::Cluster](https://github.com/aaremiz/vEasy/wiki/vEasy::Cluster) | [vEasy::Cluster](https://github.com/aaremiz/vEasy/wiki/vEasy::Cluster) object | ref |
+| [vEasy::Cluster](https://github.com/emergy/vEasy/wiki/vEasy::Cluster) | [vEasy::Cluster](https://github.com/emergy/vEasy/wiki/vEasy::Cluster) object | ref |
 | boolean | Failure | false |
 
 _________________________
@@ -205,7 +205,7 @@ Returns the date/time when the host last booted up.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::HostSystem](https://github.com/aaremiz/vEasy/wiki/vEasy::HostSystem) to make the function call. | Yes |
+| ref | Reference to the [vEasy::HostSystem](https://github.com/emergy/vEasy/wiki/vEasy::HostSystem) to make the function call. | Yes |
 
 ######Return Values
 
@@ -224,7 +224,7 @@ Returns the connection status of the host
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::HostSystem](https://github.com/aaremiz/vEasy/wiki/vEasy::HostSystem) to make the function call. | Yes |
+| ref | Reference to the [vEasy::HostSystem](https://github.com/emergy/vEasy/wiki/vEasy::HostSystem) to make the function call. | Yes |
 
 ######Return Values
 
@@ -242,7 +242,7 @@ Returns the power status of the host
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::HostSystem](https://github.com/aaremiz/vEasy/wiki/vEasy::HostSystem) to make the function call. | Yes |
+| ref | Reference to the [vEasy::HostSystem](https://github.com/emergy/vEasy/wiki/vEasy::HostSystem) to make the function call. | Yes |
 
 ######Return Values
 
@@ -260,7 +260,7 @@ Returns the host's maintenance mode status of the host.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::HostSystem](https://github.com/aaremiz/vEasy/wiki/vEasy::HostSystem) to make the function call. | Yes |
+| ref | Reference to the [vEasy::HostSystem](https://github.com/emergy/vEasy/wiki/vEasy::HostSystem) to make the function call. | Yes |
 
 ######Return Values
 
@@ -279,7 +279,7 @@ Returns the host's uptime in seconds.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::HostSystem](https://github.com/aaremiz/vEasy/wiki/vEasy::HostSystem) to make the function call. | Yes |
+| ref | Reference to the [vEasy::HostSystem](https://github.com/emergy/vEasy/wiki/vEasy::HostSystem) to make the function call. | Yes |
 
 ######Return Values
 
@@ -298,7 +298,7 @@ Returns the host memory amount in Megabytes.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::HostSystem](https://github.com/aaremiz/vEasy/wiki/vEasy::HostSystem) to make the function call. | Yes |
+| ref | Reference to the [vEasy::HostSystem](https://github.com/emergy/vEasy/wiki/vEasy::HostSystem) to make the function call. | Yes |
 
 ######Return Values
 
@@ -317,7 +317,7 @@ Returns memory usage of the host in Megabytes.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::HostSystem](https://github.com/aaremiz/vEasy/wiki/vEasy::HostSystem) to make the function call. | Yes |
+| ref | Reference to the [vEasy::HostSystem](https://github.com/emergy/vEasy/wiki/vEasy::HostSystem) to make the function call. | Yes |
 
 ######Return Values
 
@@ -336,7 +336,7 @@ Returns CPU capacity of the host in Megahertz.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::HostSystem](https://github.com/aaremiz/vEasy/wiki/vEasy::HostSystem) to make the function call. | Yes |
+| ref | Reference to the [vEasy::HostSystem](https://github.com/emergy/vEasy/wiki/vEasy::HostSystem) to make the function call. | Yes |
 
 ######Return Values
 
@@ -355,7 +355,7 @@ Returns the hosts CPU usage in Megahertz
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::HostSystem](https://github.com/aaremiz/vEasy/wiki/vEasy::HostSystem) to make the function call. | Yes |
+| ref | Reference to the [vEasy::HostSystem](https://github.com/emergy/vEasy/wiki/vEasy::HostSystem) to make the function call. | Yes |
 
 ######Return Values
 
@@ -374,7 +374,7 @@ Returns the IP/FQDN of the vCenter Server managing this host.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::HostSystem](https://github.com/aaremiz/vEasy/wiki/vEasy::HostSystem) to make the function call. | Yes |
+| ref | Reference to the [vEasy::HostSystem](https://github.com/emergy/vEasy/wiki/vEasy::HostSystem) to make the function call. | Yes |
 
 ######Return Values
 
@@ -393,7 +393,7 @@ Sets host in maintenance mode
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::HostSystem](https://github.com/aaremiz/vEasy/wiki/vEasy::HostSystem) to make the function call. | Yes |
+| ref | Reference to the [vEasy::HostSystem](https://github.com/emergy/vEasy/wiki/vEasy::HostSystem) to make the function call. | Yes |
 | boolean | Evacuate powered off VMs to other hosts in the cluster. Default is true. | No |
 | int | Timeout in seconds. Operation will fail if timeout is exceeded. Default is no timeout. | No |
 
@@ -401,7 +401,7 @@ Sets host in maintenance mode
 
 | Type | Description | Value |
 | :--- | :--- | :--- |
-| [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) | [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) object | ref |
+| [vEasy::Task](https://github.com/emergy/vEasy/wiki/vEasy::Task) | [vEasy::Task](https://github.com/emergy/vEasy/wiki/vEasy::Task) object | ref |
 | boolean | Failure | false |
 
 _________________________
@@ -414,14 +414,14 @@ Exits the host from maintenance mode.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::HostSystem](https://github.com/aaremiz/vEasy/wiki/vEasy::HostSystem) to make the function call. | Yes |
+| ref | Reference to the [vEasy::HostSystem](https://github.com/emergy/vEasy/wiki/vEasy::HostSystem) to make the function call. | Yes |
 | int | Timeout in seconds. Operation will fail if timeout is exceeded. Default is no timeout. | No |
 
 ######Return Values
 
 | Type | Description | Value |
 | :--- | :--- | :--- |
-| [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) | [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) object | ref |
+| [vEasy::Task](https://github.com/emergy/vEasy/wiki/vEasy::Task) | [vEasy::Task](https://github.com/emergy/vEasy/wiki/vEasy::Task) object | ref |
 | boolean | Failure | false |
 
 _________________________
@@ -434,13 +434,13 @@ Disconnects host from vCenter and stops sending heartbeats.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::HostSystem](https://github.com/aaremiz/vEasy/wiki/vEasy::HostSystem) to make the function call. | Yes |
+| ref | Reference to the [vEasy::HostSystem](https://github.com/emergy/vEasy/wiki/vEasy::HostSystem) to make the function call. | Yes |
 
 ######Return Values
 
 | Type | Description | Value |
 | :--- | :--- | :--- |
-| [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) | [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) object | ref |
+| [vEasy::Task](https://github.com/emergy/vEasy/wiki/vEasy::Task) | [vEasy::Task](https://github.com/emergy/vEasy/wiki/vEasy::Task) object | ref |
 | boolean | Failure | false |
 
 _________________________
@@ -453,13 +453,13 @@ Reconnects host to vCenter Server and updates agents required by vCenter Server.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::HostSystem](https://github.com/aaremiz/vEasy/wiki/vEasy::HostSystem) to make the function call. | Yes |
+| ref | Reference to the [vEasy::HostSystem](https://github.com/emergy/vEasy/wiki/vEasy::HostSystem) to make the function call. | Yes |
 
 ######Return Values
 
 | Type | Description | Value |
 | :--- | :--- | :--- |
-| [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) | [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) object | ref |
+| [vEasy::Task](https://github.com/emergy/vEasy/wiki/vEasy::Task) | [vEasy::Task](https://github.com/emergy/vEasy/wiki/vEasy::Task) object | ref |
 | boolean | Failure | false |
 
 _________________________
@@ -472,13 +472,13 @@ Reconfigures the host for High Availability.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::HostSystem](https://github.com/aaremiz/vEasy/wiki/vEasy::HostSystem) to make the function call. | Yes |
+| ref | Reference to the [vEasy::HostSystem](https://github.com/emergy/vEasy/wiki/vEasy::HostSystem) to make the function call. | Yes |
 
 ######Return Values
 
 | Type | Description | Value |
 | :--- | :--- | :--- |
-| [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) | [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) object | ref |
+| [vEasy::Task](https://github.com/emergy/vEasy/wiki/vEasy::Task) | [vEasy::Task](https://github.com/emergy/vEasy/wiki/vEasy::Task) object | ref |
 | boolean | Failure | false |
 
 _________________________
@@ -491,14 +491,14 @@ Reboots the host.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::HostSystem](https://github.com/aaremiz/vEasy/wiki/vEasy::HostSystem) to make the function call. | Yes |
+| ref | Reference to the [vEasy::HostSystem](https://github.com/emergy/vEasy/wiki/vEasy::HostSystem) to make the function call. | Yes |
 | boolean | Reboot regardless if the host is not in maintenance mode. Default is false. | No |
 
 ######Return Values
 
 | Type | Description | Value |
 | :--- | :--- | :--- |
-| [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) | [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) object | ref |
+| [vEasy::Task](https://github.com/emergy/vEasy/wiki/vEasy::Task) | [vEasy::Task](https://github.com/emergy/vEasy/wiki/vEasy::Task) object | ref |
 | boolean | Failure | false |
 
 _________________________
@@ -511,14 +511,14 @@ Shuts down the host.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::HostSystem](https://github.com/aaremiz/vEasy/wiki/vEasy::HostSystem) to make the function call. | Yes |
+| ref | Reference to the [vEasy::HostSystem](https://github.com/emergy/vEasy/wiki/vEasy::HostSystem) to make the function call. | Yes |
 | boolean | Shut down regardless if the host is not in maintenance mode. Default is false. | No |
 
 ######Return Values
 
 | Type | Description | Value |
 | :--- | :--- | :--- |
-| [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) | [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) object | ref |
+| [vEasy::Task](https://github.com/emergy/vEasy/wiki/vEasy::Task) | [vEasy::Task](https://github.com/emergy/vEasy/wiki/vEasy::Task) object | ref |
 | boolean | Failure | false |
 
 _________________________
@@ -531,14 +531,14 @@ Puts the host in standby mode.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::HostSystem](https://github.com/aaremiz/vEasy/wiki/vEasy::HostSystem) to make the function call. | Yes |
+| ref | Reference to the [vEasy::HostSystem](https://github.com/emergy/vEasy/wiki/vEasy::HostSystem) to make the function call. | Yes |
 | int | Timeout in seconds. Operation will fail if timeout is exceeded. Default is no timeout. | No |
 
 ######Return Values
 
 | Type | Description | Value |
 | :--- | :--- | :--- |
-| [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) | [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) object | ref |
+| [vEasy::Task](https://github.com/emergy/vEasy/wiki/vEasy::Task) | [vEasy::Task](https://github.com/emergy/vEasy/wiki/vEasy::Task) object | ref |
 | boolean | Failure | false |
 
 _________________________
@@ -551,16 +551,16 @@ Creates a new virtual machine to the root resource pool of the host.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::HostSystem](https://github.com/aaremiz/vEasy/wiki/vEasy::HostSystem) to make the function call. | Yes |
+| ref | Reference to the [vEasy::HostSystem](https://github.com/emergy/vEasy/wiki/vEasy::HostSystem) to make the function call. | Yes |
 | string | Name of the new VM | Yes |
-| [vEasy::Datastore](https://github.com/aaremiz/vEasy/wiki/vEasy::Datastore) | [vEasy::Datastore](https://github.com/aaremiz/vEasy/wiki/vEasy::Datastore) object | Yes |
-| [vEasy::Folder](https://github.com/aaremiz/vEasy/wiki/vEasy::Folder) | [vEasy::Folder](https://github.com/aaremiz/vEasy/wiki/vEasy::Folder). Not mandatory if connected directly to a hostsystem. | No |
+| [vEasy::Datastore](https://github.com/emergy/vEasy/wiki/vEasy::Datastore) | [vEasy::Datastore](https://github.com/emergy/vEasy/wiki/vEasy::Datastore) object | Yes |
+| [vEasy::Folder](https://github.com/emergy/vEasy/wiki/vEasy::Folder) | [vEasy::Folder](https://github.com/emergy/vEasy/wiki/vEasy::Folder). Not mandatory if connected directly to a hostsystem. | No |
 
 ######Return Values
 
 | Type | Description | Value |
 | :--- | :--- | :--- |
-| 1 | [vEasy::VirtualMachine](https://github.com/aaremiz/vEasy/wiki/vEasy::VirtualMachine) object | [vEasy::VirtualMachine](https://github.com/aaremiz/vEasy/wiki/vEasy::VirtualMachine) |
+| 1 | [vEasy::VirtualMachine](https://github.com/emergy/vEasy/wiki/vEasy::VirtualMachine) object | [vEasy::VirtualMachine](https://github.com/emergy/vEasy/wiki/vEasy::VirtualMachine) |
 | boolean | Failure | false |
 
 _________________________
@@ -574,13 +574,13 @@ Creates a new VirtualApp under the root resource pool.
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
 | string | Name of the new virtual app | Yes |
-| [vEasy::Folder](https://github.com/aaremiz/vEasy/wiki/vEasy::Folder) | Folder where the virtual app should be placed. Not mandatory if connected directly to a hostsystem. | No |
+| [vEasy::Folder](https://github.com/emergy/vEasy/wiki/vEasy::Folder) | Folder where the virtual app should be placed. Not mandatory if connected directly to a hostsystem. | No |
 
 ######Return Values
 
 | Type | Description | Value |
 | :--- | :--- | :--- |
-| [vEasy::VirtualApp](https://github.com/aaremiz/vEasy/wiki/vEasy::VirtualApp) | Success: [vEasy::VirtualApp](https://github.com/aaremiz/vEasy/wiki/vEasy::VirtualApp) object. | ref |
+| [vEasy::VirtualApp](https://github.com/emergy/vEasy/wiki/vEasy::VirtualApp) | Success: [vEasy::VirtualApp](https://github.com/emergy/vEasy/wiki/vEasy::VirtualApp) object. | ref |
 | boolean | Failure | false |
 
 _________________________
@@ -593,7 +593,7 @@ Runs rescan on the host for new storage devices.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::HostSystem](https://github.com/aaremiz/vEasy/wiki/vEasy::HostSystem) to make the function call. | Yes |
+| ref | Reference to the [vEasy::HostSystem](https://github.com/emergy/vEasy/wiki/vEasy::HostSystem) to make the function call. | Yes |
 
 ######Return Values
 
@@ -612,7 +612,7 @@ Runs rescan on the host for new VMFS Datastores.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::HostSystem](https://github.com/aaremiz/vEasy/wiki/vEasy::HostSystem) to make the function call. | Yes |
+| ref | Reference to the [vEasy::HostSystem](https://github.com/emergy/vEasy/wiki/vEasy::HostSystem) to make the function call. | Yes |
 
 ######Return Values
 
@@ -631,7 +631,7 @@ Creates new VMFS datastore to a storage device.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::HostSystem](https://github.com/aaremiz/vEasy/wiki/vEasy::HostSystem) to make the function call. | Yes |
+| ref | Reference to the [vEasy::HostSystem](https://github.com/emergy/vEasy/wiki/vEasy::HostSystem) to make the function call. | Yes |
 | string | Name of the device, i.e. naa.12345abcdef | Yes |
 | string | Name the new DS. | Yes |
 
@@ -639,7 +639,7 @@ Creates new VMFS datastore to a storage device.
 
 | Type | Description | Value |
 | :--- | :--- | :--- |
-| [vEasy::Datastore](https://github.com/aaremiz/vEasy/wiki/vEasy::Datastore) | [vEasy::Datastore](https://github.com/aaremiz/vEasy/wiki/vEasy::Datastore) object. | ref |
+| [vEasy::Datastore](https://github.com/emergy/vEasy/wiki/vEasy::Datastore) | [vEasy::Datastore](https://github.com/emergy/vEasy/wiki/vEasy::Datastore) object. | ref |
 | boolean | Failure | false |
 
 _________________________
@@ -652,7 +652,7 @@ Adds new NFS datastore to the host.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::HostSystem](https://github.com/aaremiz/vEasy/wiki/vEasy::HostSystem) to make the function call. | Yes |
+| ref | Reference to the [vEasy::HostSystem](https://github.com/emergy/vEasy/wiki/vEasy::HostSystem) to make the function call. | Yes |
 | string | IP/FQDN of the NFS server | Yes |
 | string | Filesystem path in the NFS server | Yes |
 | string | Name of the new DS | Yes |
@@ -662,7 +662,7 @@ Adds new NFS datastore to the host.
 
 | Type | Description | Value |
 | :--- | :--- | :--- |
-| [vEasy::Datastore](https://github.com/aaremiz/vEasy/wiki/vEasy::Datastore) | [vEasy::Datastore](https://github.com/aaremiz/vEasy/wiki/vEasy::Datastore) object. | ref |
+| [vEasy::Datastore](https://github.com/emergy/vEasy/wiki/vEasy::Datastore) | [vEasy::Datastore](https://github.com/emergy/vEasy/wiki/vEasy::Datastore) object. | ref |
 | boolean | Failure | false |
 
 _________________________
@@ -675,7 +675,7 @@ Returns the DNS servers used by the host.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::HostSystem](https://github.com/aaremiz/vEasy/wiki/vEasy::HostSystem) to make the function call. | Yes |
+| ref | Reference to the [vEasy::HostSystem](https://github.com/emergy/vEasy/wiki/vEasy::HostSystem) to make the function call. | Yes |
 
 ######Return Values
 
@@ -694,7 +694,7 @@ Returns the DNS nameservers used by the host.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::HostSystem](https://github.com/aaremiz/vEasy/wiki/vEasy::HostSystem) to make the function call. | Yes |
+| ref | Reference to the [vEasy::HostSystem](https://github.com/emergy/vEasy/wiki/vEasy::HostSystem) to make the function call. | Yes |
 
 ######Return Values
 
@@ -713,7 +713,7 @@ Returns the domain name of the host.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::HostSystem](https://github.com/aaremiz/vEasy/wiki/vEasy::HostSystem) to make the function call. | Yes |
+| ref | Reference to the [vEasy::HostSystem](https://github.com/emergy/vEasy/wiki/vEasy::HostSystem) to make the function call. | Yes |
 
 ######Return Values
 
@@ -732,7 +732,7 @@ Returns the default gateway of the host.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::HostSystem](https://github.com/aaremiz/vEasy/wiki/vEasy::HostSystem) to make the function call. | Yes |
+| ref | Reference to the [vEasy::HostSystem](https://github.com/emergy/vEasy/wiki/vEasy::HostSystem) to make the function call. | Yes |
 
 ######Return Values
 
@@ -745,20 +745,20 @@ _________________________
 
 ###getStandardVirtualSwitch()
 
-Returns a [vEasy::StandardVirtualSwitch](https://github.com/aaremiz/vEasy/wiki/vEasy::StandardVirtualSwitch) object.
+Returns a [vEasy::StandardVirtualSwitch](https://github.com/emergy/vEasy/wiki/vEasy::StandardVirtualSwitch) object.
 
 ######Paremeters
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::HostSystem](https://github.com/aaremiz/vEasy/wiki/vEasy::HostSystem) to make the function call. | Yes |
+| ref | Reference to the [vEasy::HostSystem](https://github.com/emergy/vEasy/wiki/vEasy::HostSystem) to make the function call. | Yes |
 | string | Name of the switch, i.e. vSwitch0 | Yes |
 
 ######Return Values
 
 | Type | Description | Value |
 | :--- | :--- | :--- |
-| [vEasy::StandardVirtualSwitch](https://github.com/aaremiz/vEasy/wiki/vEasy::StandardVirtualSwitch) | [vEasy::StandardVirtualSwitch](https://github.com/aaremiz/vEasy/wiki/vEasy::StandardVirtualSwitch) object | ref |
+| [vEasy::StandardVirtualSwitch](https://github.com/emergy/vEasy/wiki/vEasy::StandardVirtualSwitch) | [vEasy::StandardVirtualSwitch](https://github.com/emergy/vEasy/wiki/vEasy::StandardVirtualSwitch) object | ref |
 | boolean | Failure | false |
 
 _________________________
@@ -771,7 +771,7 @@ Creates a new standard virtual switch to the host.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::HostSystem](https://github.com/aaremiz/vEasy/wiki/vEasy::HostSystem) to make the function call. | Yes |
+| ref | Reference to the [vEasy::HostSystem](https://github.com/emergy/vEasy/wiki/vEasy::HostSystem) to make the function call. | Yes |
 | string | Name of new switch | Yes |
 | int | Number of ports in the switch. Default is 128. | No |
 
@@ -779,7 +779,7 @@ Creates a new standard virtual switch to the host.
 
 | Type | Description | Value |
 | :--- | :--- | :--- |
-| [vEasy::StandardVirtualSwitch](https://github.com/aaremiz/vEasy/wiki/vEasy::StandardVirtualSwitch) | [vEasy::StandardVirtualSwitch](https://github.com/aaremiz/vEasy/wiki/vEasy::StandardVirtualSwitch) object | ref |
+| [vEasy::StandardVirtualSwitch](https://github.com/emergy/vEasy/wiki/vEasy::StandardVirtualSwitch) | [vEasy::StandardVirtualSwitch](https://github.com/emergy/vEasy/wiki/vEasy::StandardVirtualSwitch) object | ref |
 | boolean | Failure | false |
 
 _________________________

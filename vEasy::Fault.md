@@ -14,7 +14,7 @@ _________
 
 ###new()
 
-Constructor for [vEasy::Fault](https://github.com/aaremiz/vEasy/wiki/vEasy::Fault) object.
+Constructor for [vEasy::Fault](https://github.com/emergy/vEasy/wiki/vEasy::Fault) object.
 
 ######Paremeters
 
@@ -27,20 +27,20 @@ Constructor for [vEasy::Fault](https://github.com/aaremiz/vEasy/wiki/vEasy::Faul
 
 | Type | Description | Value |
 | :--- | :--- | :--- |
-| [vEasy::Fault](https://github.com/aaremiz/vEasy/wiki/vEasy::Fault) | [vEasy::Fault](https://github.com/aaremiz/vEasy/wiki/vEasy::Fault) object | ref |
+| [vEasy::Fault](https://github.com/emergy/vEasy/wiki/vEasy::Fault) | [vEasy::Fault](https://github.com/emergy/vEasy/wiki/vEasy::Fault) object | ref |
 | int | Failure | 0 |
 
 _________________________
 
 ###DESTROY()
 
-Destructor for [vEasy::Fault](https://github.com/aaremiz/vEasy/wiki/vEasy::Fault) object.
+Destructor for [vEasy::Fault](https://github.com/emergy/vEasy/wiki/vEasy::Fault) object.
 
 ######Paremeters
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::Fault](https://github.com/aaremiz/vEasy/wiki/vEasy::Fault) to make the function call. | Yes |
+| self | Reference to the [vEasy::Fault](https://github.com/emergy/vEasy/wiki/vEasy::Fault) to make the function call. | Yes |
 
 ######Return Values
 
@@ -57,7 +57,7 @@ Returns the fault message.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::Fault](https://github.com/aaremiz/vEasy/wiki/vEasy::Fault) to make the function call. | Yes |
+| self | Reference to the [vEasy::Fault](https://github.com/emergy/vEasy/wiki/vEasy::Fault) to make the function call. | Yes |
 
 ######Return Values
 
@@ -75,7 +75,7 @@ Returns the type of the fault.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::Fault](https://github.com/aaremiz/vEasy/wiki/vEasy::Fault) to make the function call. | Yes |
+| self | Reference to the [vEasy::Fault](https://github.com/emergy/vEasy/wiki/vEasy::Fault) to make the function call. | Yes |
 
 ######Return Values
 

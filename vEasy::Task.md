@@ -4,7 +4,7 @@ Representation of vSphere Task.
 
 ######Extends:
 
-* [vEasy::Object](https://github.com/aaremiz/vEasy/wiki/vEasy::Object)
+* [vEasy::Object](https://github.com/emergy/vEasy/wiki/vEasy::Object)
 
 
 #####Functions
@@ -28,34 +28,34 @@ _________
 
 ###new()
 
-Constructor for [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) object.
+Constructor for [vEasy::Task](https://github.com/emergy/vEasy/wiki/vEasy::Task) object.
 
 ######Paremeters
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
 | string | Package name, Automatically set. | Yes |
-| [vEasy::Connect](https://github.com/aaremiz/vEasy/wiki/vEasy::Connect) | [vEasy::Connect](https://github.com/aaremiz/vEasy/wiki/vEasy::Connect) object | Yes |
+| [vEasy::Connect](https://github.com/emergy/vEasy/wiki/vEasy::Connect) | [vEasy::Connect](https://github.com/emergy/vEasy/wiki/vEasy::Connect) object | Yes |
 | ManagedObjectReference or view to a vSphere API Task. | Object identification info | Yes |
 
 ######Return Values
 
 | Type | Description | Value |
 | :--- | :--- | :--- |
-| [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) | Successfully created object. | ref |
+| [vEasy::Task](https://github.com/emergy/vEasy/wiki/vEasy::Task) | Successfully created object. | ref |
 | int | Failure | 0 |
 
 _________________________
 
 ###DESTROY()
 
-Destructor for [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) object.
+Destructor for [vEasy::Task](https://github.com/emergy/vEasy/wiki/vEasy::Task) object.
 
 ######Paremeters
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) to make the function call. | Yes |
+| self | Reference to the [vEasy::Task](https://github.com/emergy/vEasy/wiki/vEasy::Task) to make the function call. | Yes |
 
 ######Return Values
 
@@ -72,7 +72,7 @@ Returns task's status.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) to make the function call. | Yes |
+| self | Reference to the [vEasy::Task](https://github.com/emergy/vEasy/wiki/vEasy::Task) to make the function call. | Yes |
 
 ######Return Values
 
@@ -90,7 +90,7 @@ Returns the progress percentage of the task.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) to make the function call. | Yes |
+| self | Reference to the [vEasy::Task](https://github.com/emergy/vEasy/wiki/vEasy::Task) to make the function call. | Yes |
 
 ######Return Values
 
@@ -108,7 +108,7 @@ Returns the date/time when the task was started.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) to make the function call. | Yes |
+| self | Reference to the [vEasy::Task](https://github.com/emergy/vEasy/wiki/vEasy::Task) to make the function call. | Yes |
 
 ######Return Values
 
@@ -126,7 +126,7 @@ Returns the tasks description.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) to make the function call. | Yes |
+| self | Reference to the [vEasy::Task](https://github.com/emergy/vEasy/wiki/vEasy::Task) to make the function call. | Yes |
 
 ######Return Values
 
@@ -144,7 +144,7 @@ Returns the date/time when the task was completed.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) to make the function call. | Yes |
+| self | Reference to the [vEasy::Task](https://github.com/emergy/vEasy/wiki/vEasy::Task) to make the function call. | Yes |
 
 ######Return Values
 
@@ -163,7 +163,7 @@ Returns the vSphere API fault object if the task has failed.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) to make the function call. | Yes |
+| self | Reference to the [vEasy::Task](https://github.com/emergy/vEasy/wiki/vEasy::Task) to make the function call. | Yes |
 
 ######Return Values
 
@@ -182,7 +182,7 @@ Returns the fault message if the task has failed.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) to make the function call. | Yes |
+| self | Reference to the [vEasy::Task](https://github.com/emergy/vEasy/wiki/vEasy::Task) to make the function call. | Yes |
 
 ######Return Values
 
@@ -201,7 +201,7 @@ Returns the fault type if the task has failed.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) to make the function call. | Yes |
+| self | Reference to the [vEasy::Task](https://github.com/emergy/vEasy/wiki/vEasy::Task) to make the function call. | Yes |
 
 ######Return Values
 
@@ -220,7 +220,7 @@ Waits for the task to complete and returns true if task was successfully complet
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) to make the function call. | Yes |
+| self | Reference to the [vEasy::Task](https://github.com/emergy/vEasy/wiki/vEasy::Task) to make the function call. | Yes |
 | int | Timeout for waiting the task to complete, default is 1800 secs. | No |
 
 ######Return Values
@@ -240,7 +240,7 @@ Waits for the task to complete and returns true if task fails to complete.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) to make the function call. | Yes |
+| self | Reference to the [vEasy::Task](https://github.com/emergy/vEasy/wiki/vEasy::Task) to make the function call. | Yes |
 | int | Timeout for waiting the task to complete, default is 1800 secs. | No |
 
 ######Return Values
@@ -260,7 +260,7 @@ Waits for the task to complete. Tries to cancel task if the timeout value is exc
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) to make the function call. | Yes |
+| self | Reference to the [vEasy::Task](https://github.com/emergy/vEasy/wiki/vEasy::Task) to make the function call. | Yes |
 | int | Timeout for waiting the task to complete, default is 1800 secs. | No |
 
 ######Return Values
@@ -280,7 +280,7 @@ Cancels task if possible.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) to make the function call. | Yes |
+| self | Reference to the [vEasy::Task](https://github.com/emergy/vEasy/wiki/vEasy::Task) to make the function call. | Yes |
 
 ######Return Values
 
